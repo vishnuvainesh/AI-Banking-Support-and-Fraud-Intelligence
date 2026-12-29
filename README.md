@@ -264,3 +264,13 @@ Academic AI & Machine Learning Project
 ---
 
 *Developed as an academic demonstration of intelligent banking support, retrieval-augmented generation and machine learning-based fraud intelligence.*
+
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![RAG](https://img.shields.io/badge/Hybrid-RAG-059669)
+![FAISS](https://img.shields.io/badge/Vector_Search-FAISS-2563EB)
+![Qwen](https://img.shields.io/badge/Qwen-2.5-7C3AED)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Local AI](https://img.shields.io/badge/Deployment-Local_AI-111827)
