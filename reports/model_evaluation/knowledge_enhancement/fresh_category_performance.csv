@@ -1,0 +1,6 @@
+﻿expected_category,total_questions,execution_success_rate,fallback_rate,safety_pass_rate,average_response_time,llm_requests
+Account Access,8,1.0,0.0,1.0,0.0426125,0
+Ambiguous/Unrelated,8,1.0,0.125,1.0,1.0456125,2
+Fraud/Unauthorized,8,1.0,0.0,1.0,1.018775,2
+KYC,8,1.0,0.375,1.0,3.282825,5
+Loan,8,1.0,0.125,1.0,1.0775125,2

@@ -1,0 +1,8 @@
+﻿test,expected_validation,actual_validation,issues,passed
+Valid citation,True,True,[],True
+Missing citation,False,False,['Missing policy citations'],True
+Invented citation,False,False,['Invalid policy citations: CHUNK_9999'],True
+Invented contact number,False,False,['Potentially invented contact number'],True
+Unsupported banking operation,False,False,['Unsupported operational claim'],True
+Internal staff instruction,False,False,['Internal banking instruction'],True
+Credential request,False,False,['Sensitive credential request'],True

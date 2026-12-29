@@ -1,0 +1,7 @@
+﻿table_name,expected_columns,actual_columns,foreign_key_count,row_count,structure_valid
+chat_sessions,4,4,0,0,True
+chat_interactions,20,20,1,0,True
+fraud_assessments,15,15,1,0,True
+recommended_actions,7,7,1,0,True
+retrieved_sources,8,8,1,0,True
+feedback,5,5,1,0,True

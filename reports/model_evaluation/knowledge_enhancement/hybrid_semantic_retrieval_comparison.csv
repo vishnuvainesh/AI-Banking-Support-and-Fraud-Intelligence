@@ -1,0 +1,13 @@
+﻿query,expected_ids,policy_question,baseline_top1,hybrid_top1,baseline_hit_at_1,hybrid_hit_at_1,baseline_hit_at_3,hybrid_hit_at_3,baseline_mrr,hybrid_mrr,baseline_recall_at_3,hybrid_recall_at_3,baseline_precision_at_3,hybrid_precision_at_3,baseline_correct_rejection,hybrid_correct_rejection,baseline_time_ms,hybrid_time_ms
+What is the minimum age for a bank loan?,['POLICY_0068'],True,POLICY_0068,POLICY_0068,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.3333333333333333,0.3333333333333333,,,96.543,122.2823
+How frequently must high-risk customers renew KYC?,['POLICY_0040'],True,POLICY_0040,POLICY_0040,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.3333333333333333,0.3333333333333333,,,97.2026,44.3874
+What is the reversal period for a failed IMPS payment?,['POLICY_0100'],True,POLICY_0100,POLICY_0100,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.3333333333333333,0.3333333333333333,,,20.1868,20.3922
+How much can I borrow for overseas education?,['POLICY_0066'],True,POLICY_0084,POLICY_0084,0.0,0.0,1.0,1.0,0.5,0.5,1.0,1.0,0.3333333333333333,0.3333333333333333,,,11.6275,17.3572
+How long does an unauthorized transaction investigation take?,['POLICY_0013'],True,POLICY_0013,POLICY_0013,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.3333333333333333,0.3333333333333333,,,10.5555,22.7091
+Can I repay a floating-rate loan early without charges?,['POLICY_0091'],True,POLICY_0091,POLICY_0091,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.3333333333333333,0.3333333333333333,,,22.9621,19.3047
+What is the minimum monthly income required for a loan?,['POLICY_0070'],True,POLICY_0070,POLICY_0070,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.3333333333333333,0.3333333333333333,,,10.1351,15.5468
+What documents are required for business loan applications?,"['POLICY_0072', 'POLICY_0074']",True,POLICY_0072,POLICY_0072,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.6666666666666666,0.6666666666666666,,,10.0231,19.5908
+What is tomorrow's weather?,[],False,POLICY_0081,,,,,,,,,,,,False,True,15.0672,23.6294
+Write a Python program to sort a list.,[],False,POLICY_0074,,,,,,,,,,,,False,True,21.6112,17.6246
+Who won the football match yesterday?,[],False,POLICY_0119,,,,,,,,,,,,False,True,14.4079,29.5792
+Recommend a romantic movie.,[],False,POLICY_0002,,,,,,,,,,,,False,True,36.8645,17.0448

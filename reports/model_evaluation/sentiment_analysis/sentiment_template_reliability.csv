@@ -1,0 +1,47 @@
+refined_template,occurrences,unique_labels,labels
+can i get an education loan for my child?,5,5,"Angry, Anxious, Frustrated, Neutral, Urgent"
+i applied for a business loan NUMBER weeks ago and heard nothing,5,3,"Angry, Anxious, Urgent"
+i can't complete video kyc — the link keeps failing,5,2,"Frustrated, Neutral"
+i can't link my aadhaar due to name mismatch,5,3,"Anxious, Confused, Urgent"
+i can't see my recent transactions in the app,5,3,"Anxious, Frustrated, Neutral"
+i forgot my atm pin and can't reset it online,5,4,"Confused, Frustrated, Neutral, Urgent"
+i found a duplicate charge of AMOUNT on my statement,5,4,"Anxious, Frustrated, Neutral, Urgent"
+i got a message that AMOUNT was debited but i didn't shop,5,4,"Angry, Confused, Neutral, Urgent"
+i need to close my account but there are pending charges,5,4,"Angry, Anxious, Confused, Frustrated"
+i need to update my mobile number for kyc,5,4,"Anxious, Frustrated, Neutral, Urgent"
+i never signed up for this subscription but AMOUNT is charged monthly,5,4,"Angry, Confused, Frustrated, Urgent"
+i received an otp but never requested it,5,4,"Angry, Frustrated, Neutral, Urgent"
+i see a transaction of AMOUNT i didn't make on date,5,4,"Confused, Frustrated, Neutral, Urgent"
+i updated my address but kyc is still showing old address,5,3,"Confused, Neutral, Urgent"
+i want to add my wife as a joint account holder,5,4,"Angry, Anxious, Frustrated, Neutral"
+i want to foreclose my car loan,5,4,"Anxious, Confused, Neutral, Urgent"
+i want to restructure my loan due to job loss,5,4,"Anxious, Confused, Frustrated, Neutral"
+i'm unable to login to my net banking account,5,3,"Angry, Anxious, Confused"
+interest rate on my loan seems higher than agreed,5,3,"Angry, Anxious, Neutral"
+multiple small transactions from my account i don't recognize,5,3,"Anxious, Frustrated, Neutral"
+my account is frozen because of kyc but i submitted documents,5,4,"Angry, Anxious, Confused, Urgent"
+my account is showing negative balance but i didn't overdraw,5,2,"Confused, Urgent"
+my card was charged AMOUNT by an unknown merchant,5,4,"Angry, Anxious, Confused, Frustrated"
+my cheque was returned even though i had sufficient balance,5,2,"Confused, Neutral"
+my company account kyc documents were submitted but account is still restricted,5,4,"Anxious, Frustrated, Neutral, Urgent"
+my emi was deducted twice this month,5,4,"Anxious, Confused, Frustrated, Urgent"
+my fixed deposit matured but amount not credited,5,4,"Angry, Frustrated, Neutral, Urgent"
+my loan top-up request has been pending for NUMBER weeks,5,4,"Angry, Anxious, Confused, Frustrated"
+my nri account kyc is expiring next month,5,4,"Angry, Anxious, Confused, Urgent"
+my pan verification is failing on net banking,5,4,"Angry, Anxious, Confused, Neutral"
+my personal loan was approved but i haven't received the amount,5,3,"Anxious, Frustrated, Urgent"
+my salary credit is delayed by NUMBER days,5,3,"Angry, Anxious, Neutral"
+my upi id was used to transfer money without my consent,5,3,"Angry, Confused, Urgent"
+someone used my credit card online without my knowledge,5,3,"Angry, Anxious, Confused"
+there's an atm withdrawal of AMOUNT from LOCATION but i'm in LOCATION,2,2,"Angry, Confused"
+there's an atm withdrawal of AMOUNT from LOCATION but i'm in chandigarh,2,1,Neutral
+there's an atm withdrawal of AMOUNT from LOCATION but i'm in jaipur,1,1,Urgent
+what is the status of my home loan application #tkt128276?,1,1,Neutral
+what is the status of my home loan application #tkt497519?,1,1,Anxious
+what is the status of my home loan application #tkt593152?,1,1,Urgent
+what is the status of my home loan application #tkt904150?,1,1,Anxious
+what is the status of my home loan application #tkt979995?,1,1,Confused
+why is my account marked as dormant?,5,4,"Angry, Anxious, Frustrated, Urgent"
+why is my kyc showing as incomplete even after aadhaar update?,5,3,"Angry, Confused, Frustrated"
+why was my loan application rejected?,5,3,"Anxious, Confused, Urgent"
+why was my neft transfer delayed?,5,3,"Anxious, Confused, Urgent"

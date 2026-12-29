@@ -1,0 +1,6 @@
+﻿query,top_policy_category,top_policy_section,policy_similarity,top_case_query,case_similarity,retrieval_time_ms
+Someone transferred money from my account without permission.,Fraud/Unauthorized,3. CUSTOMER REPORTING PROCESS,0.4054,Someone used my credit card online without my knowledge,0.6536,105.19
+What documents are needed for KYC verification?,KYC,2. CUSTOMER IDENTIFICATION REQUIREMENTS,0.6167,I need to update my mobile number for KYC,0.4204,104.91
+How long does home loan approval take?,Loan,4. PROCESSING TIMELINE,0.5666,What is the status of my home loan application #TKT593152?,0.5834,93.88
+My UPI transaction failed but money was deducted.,Refund/Dispute,1. SCOPE,0.4783,My UPI ID was used to transfer money without my consent,0.6408,39.67
+I cannot access my net banking account.,Fraud/Unauthorized,2. DEFINITIONS,0.3061,I'm unable to login to my net banking account,0.9045,17.43

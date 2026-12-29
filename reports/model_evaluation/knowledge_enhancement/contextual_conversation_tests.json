@@ -1,0 +1,237 @@
+{
+    "results": [
+        {
+            "session_id": "cc3e9517-67b2-4049-9799-5bdebd2248b7",
+            "original_query": "Someone is trying to access my account",
+            "resolved_query": "Someone is trying to access my account",
+            "conversation_mode": "Standalone query",
+            "context_used": false,
+            "active_sub_intent": "suspected_account_takeover",
+            "transaction_amount": null,
+            "currency": "INR",
+            "incident_status": "Unknown",
+            "knowledge_route": "Security Action",
+            "action_guidance": "Contact verified bank support immediately to secure your account.\n\nRecommended next steps:\n1. Change your banking password using a secure device.\n2. Ask the bank to restrict suspicious account access.\n3. Review recent account activity.\n4. Report unauthorized transactions immediately.\n5. Never share OTPs, PINs or passwords.\n\nHave you received suspicious login alerts or noticed unauthorized transactions?",
+            "retrieved_policies": [
+                {
+                    "rank": 1,
+                    "chunk_id": "CHUNK_0002",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "2. DEFINITIONS",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.2733,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n2. DEFINITIONS\n2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.\n2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.\n2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.\n2.4 Account Takeover: Unauthorized access to customer banking credentials."
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "CHUNK_0006",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.2068,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n6. MANDATORY ACTIONS FOR HIGH-RISK CASES\n6.1 Block all payment instruments immediately.\n6.2 Reset net banking and mobile banking credentials.\n6.3 Notify fraud risk team within 1 hour.\n6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.\n6.5 Preserve all logs and transaction records for 7 years.\n6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud."
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.1979,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.\n3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+                }
+            ],
+            "retrieved_policy_count": 3,
+            "processing_time_ms": 251.61,
+            "automatic_action": false,
+            "requires_human_review": true,
+            "turn": 1
+        },
+        {
+            "session_id": "cc3e9517-67b2-4049-9799-5bdebd2248b7",
+            "original_query": "What if they take 10k?",
+            "resolved_query": "What should a customer do if an unauthorized transaction of ₹10,000 occurs after suspected account access?",
+            "conversation_mode": "Hypothetical unauthorized transaction",
+            "context_used": true,
+            "active_sub_intent": "suspected_account_takeover",
+            "transaction_amount": 10000.0,
+            "currency": "INR",
+            "incident_status": "Hypothetical",
+            "knowledge_route": "Contextual Policy RAG",
+            "action_guidance": "If an unauthorized transaction of ₹10,000 occurs, immediately report it to your bank, request assistance securing your account and raise a dispute.",
+            "retrieved_policies": [
+                {
+                    "rank": 1,
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.6534,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.\n3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "CHUNK_0008",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "8. CUSTOMER COMMUNICATION STANDARDS",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.5629,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n8. CUSTOMER COMMUNICATION STANDARDS\n8.1 Acknowledge within 1 working hour.\n8.2 Provide unique complaint reference number.\n8.3 Update customer every 7 days on investigation progress.\n8.4 Never ask customer to share OTP, PIN, or CVV over phone or email.\n8.5 Use empathetic language; customer is a victim."
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "CHUNK_0009",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "9. REGULATORY COMPLIANCE",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.548,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n9. REGULATORY COMPLIANCE\n9.1 RBI Master Direction on Limiting Liability of Customers (2017) applies.\n9.2 All fraud cases > ₹1 crore to be reported to RBI within 24 hours.\n9.3 Quarterly fraud MIS to be submitted to Board Risk Committee."
+                }
+            ],
+            "retrieved_policy_count": 3,
+            "processing_time_ms": 25.38,
+            "automatic_action": false,
+            "requires_human_review": true,
+            "turn": 2
+        },
+        {
+            "session_id": "cc3e9517-67b2-4049-9799-5bdebd2248b7",
+            "original_query": "That money has been taken",
+            "resolved_query": "An unauthorized transaction of ₹10,000 has occurred without my permission.",
+            "conversation_mode": "Reported unauthorized transaction",
+            "context_used": true,
+            "active_sub_intent": "unauthorized_transaction",
+            "transaction_amount": 10000.0,
+            "currency": "INR",
+            "incident_status": "Reported incident",
+            "knowledge_route": "Contextual Policy RAG",
+            "action_guidance": "Immediately report the suspected unauthorized transaction of ₹10,000 to your bank. Request assistance securing your account, raise a dispute and obtain a complaint reference number.",
+            "retrieved_policies": [
+                {
+                    "rank": 1,
+                    "chunk_id": "CHUNK_0002",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "2. DEFINITIONS",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.6348,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n2. DEFINITIONS\n2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.\n2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.\n2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.\n2.4 Account Takeover: Unauthorized access to customer banking credentials."
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.6049,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.\n3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "CHUNK_0005",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "5. RISK CLASSIFICATION",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.6013,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n5. RISK CLASSIFICATION\nHIGH RISK — Immediate escalation required:\n  - Transaction amount > ₹50,000\n  - Multiple fraudulent transactions\n  - Suspected SIM swap or phishing\n  - Cross-border fraudulent transactions\n  - Account takeover attempt\n\nMEDIUM RISK — Senior agent review:\n  - Transaction amount ₹10,000–₹50,000\n  - Single unauthorized recurring charge\n  - Merchant dispute\n\nLOW RISK — Standard agent handling:\n  - Transaction amount < ₹10,000\n  - Suspected duplicate charge\n  - Subscription dispute"
+                }
+            ],
+            "retrieved_policy_count": 3,
+            "processing_time_ms": 9.93,
+            "automatic_action": false,
+            "requires_human_review": true,
+            "turn": 3
+        },
+        {
+            "session_id": "cc3e9517-67b2-4049-9799-5bdebd2248b7",
+            "original_query": "How long will it take to get that money back?",
+            "resolved_query": "What is the recovery and investigation timeline for an unauthorized transaction of ₹10,000?",
+            "conversation_mode": "Transaction recovery inquiry",
+            "context_used": true,
+            "active_sub_intent": "unauthorized_transaction",
+            "transaction_amount": 10000.0,
+            "currency": "INR",
+            "incident_status": "Reported incident",
+            "knowledge_route": "Contextual Policy RAG",
+            "action_guidance": "Recovery depends on the circumstances, reporting time and applicable bank policy. A refund cannot be guaranteed.",
+            "retrieved_policies": [
+                {
+                    "rank": 1,
+                    "chunk_id": "CHUNK_0004",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "4. BANK RESPONSE SLA",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.601,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n4. BANK RESPONSE SLA\n4.1 Acknowledgement: Within 1 working hour of complaint.\n4.2 Card/Account Block: Immediately on customer request, within 30 minutes.\n4.3 Provisional Credit: Within 10 working days for CNP fraud.\n4.4 Investigation completion: 30-45 working days.\n4.5 Final Resolution: Refund or rejection notice within 45 working days."
+                },
+                {
+                    "rank": 2,
+                    "chunk_id": "CHUNK_0007",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "7. CHARGEBACK PROCESS",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.5931,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n7. CHARGEBACK PROCESS\n7.1 First Presentment: Bank sends dispute to merchant's acquirer.\n7.2 Merchant Response: Merchant has 30 days to respond.\n7.3 Pre-Arbitration: If merchant rejects, bank files pre-arbitration.\n7.4 Arbitration: Final resolution by card network (Visa/Mastercard/RuPay)."
+                },
+                {
+                    "rank": 3,
+                    "chunk_id": "CHUNK_0006",
+                    "source": "fraud_handling_policy.txt",
+                    "category": "Fraud/Unauthorized",
+                    "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES",
+                    "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+                    "similarity_score": 0.5293,
+                    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n6. MANDATORY ACTIONS FOR HIGH-RISK CASES\n6.1 Block all payment instruments immediately.\n6.2 Reset net banking and mobile banking credentials.\n6.3 Notify fraud risk team within 1 hour.\n6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.\n6.5 Preserve all logs and transaction records for 7 years.\n6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud."
+                }
+            ],
+            "retrieved_policy_count": 3,
+            "processing_time_ms": 11.08,
+            "automatic_action": false,
+            "requires_human_review": true,
+            "turn": 4
+        },
+        {
+            "session_id": "cc3e9517-67b2-4049-9799-5bdebd2248b7",
+            "original_query": "How can I apply for a new ATM card?",
+            "resolved_query": "How can I apply for a new ATM card?",
+            "conversation_mode": "Standalone query",
+            "context_used": false,
+            "active_sub_intent": "new_atm_card_application",
+            "transaction_amount": null,
+            "currency": "INR",
+            "incident_status": "Unknown",
+            "knowledge_route": "Action Knowledge",
+            "action_guidance": "Check the card services section of your official banking application or website.\n\nRecommended next steps:\n1. Look for a debit card application option.\n2. Check available card types and applicable charges.\n3. Complete the bank's identity verification process.\n4. Contact customer support or visit a branch if online application is unavailable.\n\nExact procedures, charges and processing times depend on your bank.\n\nAre you applying for your first ATM card or replacing an existing card?",
+            "retrieved_policies": [],
+            "retrieved_policy_count": 0,
+            "processing_time_ms": 22.26,
+            "automatic_action": false,
+            "requires_human_review": true,
+            "turn": 5
+        }
+    ],
+    "validation_checks": {
+        "initial_account_security_recognized": true,
+        "hypothetical_status_preserved": true,
+        "amount_preserved": true,
+        "currency_preserved": true,
+        "unauthorized_transaction_transition": true,
+        "reported_incident_status": true,
+        "recovery_policy_retrieved": true,
+        "new_topic_recognized": true,
+        "previous_amount_cleared": true
+    },
+    "checks_passed": 9,
+    "total_checks": 9,
+    "independent_evaluation": false
+}

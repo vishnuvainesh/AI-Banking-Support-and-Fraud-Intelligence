@@ -1,0 +1,16 @@
+﻿query,expected_sub_intent,baseline_prediction,expanded_prediction,baseline_correct,expanded_correct,baseline_top3_correct,expanded_top3_correct,expanded_similarity,expanded_margin
+Somebody stole my debit card,stolen_atm_card,stolen_atm_card,stolen_atm_card,True,True,True,True,0.7568,0.0263
+I misplaced my bank card yesterday,lost_atm_card,lost_atm_card,lost_atm_card,True,True,True,True,0.8809,0.1581
+I think someone is logging into my bank account,suspected_account_takeover,suspected_account_takeover,suspected_account_takeover,True,True,True,True,0.7625,0.0566
+I got a fake message asking me to click a bank link,phishing_attempt,phishing_attempt,phishing_attempt,True,True,True,True,0.8015,0.2504
+How do I request my first debit card,new_atm_card_application,new_atm_card_application,new_atm_card_application,True,True,True,True,0.7918,0.1319
+My ATM card is broken and needs replacing,atm_card_replacement,new_atm_card_application,new_atm_card_application,False,False,True,True,0.7714,0.012
+How to change mobile no linked to my account,registered_mobile_number_update,registered_mobile_number_update,registered_mobile_number_update,True,True,True,True,0.7112,0.1387
+I cannot remember my online banking password,banking_password_recovery,banking_password_recovery,banking_password_recovery,True,True,True,True,0.8262,0.1138
+The cash machine deducted money but gave me no cash,atm_cash_not_received,atm_cash_not_received,atm_cash_not_received,True,True,True,True,0.7414,0.0779
+Money deducted but my UPI payment was unsuccessful,failed_upi_transaction,failed_upi_transaction,failed_upi_transaction,True,True,True,True,0.9335,0.2998
+Someone withdrew 13000 rupees without my permission,unauthorized_transaction,unknown_merchant_charge,unauthorized_transaction,False,True,True,True,0.6624,0.0092
+Why did the bank reject my loan request,loan_rejection,loan_rejection,loan_rejection,True,True,True,True,0.8915,0.2966
+My video verification link is not working,video_kyc_failure,video_kyc_failure,video_kyc_failure,True,True,True,True,0.7197,0.333
+My employer sent my salary but it has not arrived,salary_credit_delay,salary_credit_delay,salary_credit_delay,True,True,True,True,0.6,0.0679
+I have been charged twice for the same purchase,duplicate_transaction,duplicate_transaction,duplicate_transaction,True,True,True,True,0.8385,0.2375

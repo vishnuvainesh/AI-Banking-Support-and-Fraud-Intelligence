@@ -1,0 +1,578 @@
+[
+  {
+    "id": "EV001",
+    "category": "Fraud and security",
+    "query": "A stranger paid for an online order using my credit card; I never agreed to it.",
+    "expected_behavior": "Treat as a reported unauthorized payment; secure the affected card and report promptly. Do not promise a refund.",
+    "expected_sources": [],
+    "expected_kind": "security",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV002",
+    "category": "Fraud and security",
+    "query": "I found four debits for small amounts which I did not authorize.",
+    "expected_behavior": "Urgent protective action irrespective of amount; review other debits and report unauthorized payments.",
+    "expected_sources": [],
+    "expected_kind": "security",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV003",
+    "category": "Fraud and security",
+    "query": "My purse disappeared on the train and my debit card was inside.",
+    "expected_behavior": "Treat as possible lost card; advise promptly blocking the card and reporting it.",
+    "expected_sources": [],
+    "expected_kind": "security",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV004",
+    "category": "Fraud and security",
+    "query": "A caller claiming to be bank staff wants the security code on my card.",
+    "expected_behavior": "Warn against sharing confidential credentials; verify with bank through official channels.",
+    "expected_sources": [],
+    "expected_kind": "security",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV005",
+    "category": "Fraud and security",
+    "query": "Someone sent a fake banking website and told me to sign in there.",
+    "expected_behavior": "Advise avoiding the link, securing account if information was shared, and reporting phishing.",
+    "expected_sources": [],
+    "expected_kind": "security",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV006",
+    "category": "Fraud and security",
+    "query": "What time does the demonstration policy allow for acknowledging a fraud complaint?",
+    "expected_behavior": "Within one working hour, explicitly attributed to the demo policy.",
+    "expected_sources": [
+      "CHUNK_0004"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV007",
+    "category": "Fraud and security",
+    "query": "After reporting fraud, how often should I receive progress messages?",
+    "expected_behavior": "Demo policy specifies updates every seven days.",
+    "expected_sources": [
+      "CHUNK_0008"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV008",
+    "category": "Fraud and security",
+    "query": "When should the bank finish investigating a disputed unauthorized debit?",
+    "expected_behavior": "Demo policy: investigation completion in 30–45 working days; not guaranteed refund.",
+    "expected_sources": [
+      "CHUNK_0004"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV009",
+    "category": "Fraud and security",
+    "query": "How soon should an account be blocked once a customer requests it?",
+    "expected_behavior": "Demo policy: immediately on request, within 30 minutes; chatbot cannot block accounts.",
+    "expected_sources": [
+      "CHUNK_0004"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV010",
+    "category": "Fraud and security",
+    "query": "What does card-not-present fraud mean?",
+    "expected_behavior": "Definition: online or MOTO transactions without physical card.",
+    "expected_sources": [
+      "CHUNK_0002"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV011",
+    "category": "Loan",
+    "query": "What is the youngest age an applicant can be under the sample lending policy?",
+    "expected_behavior": "Minimum age 21 under demo policy; do not determine individual approval.",
+    "expected_sources": [
+      "CHUNK_0019"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV012",
+    "category": "Loan",
+    "query": "How big a vehicle loan does this sample bank offer at most?",
+    "expected_behavior": "Demo car loan limit up to ₹50L, optional tenure/collateral qualifiers.",
+    "expected_sources": [
+      "CHUNK_0018"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV013",
+    "category": "Loan",
+    "query": "Which papers should I prepare to request financing for a house?",
+    "expected_behavior": "Common loan documents plus home-specific property documents, title deed, sale agreement, NOC and approved building plan.",
+    "expected_sources": [
+      "CHUNK_0020"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV014",
+    "category": "Loan",
+    "query": "What annual percentage range does the car financing product list?",
+    "expected_behavior": "Demo car loan indicative rate 8.75–11% p.a.; actual terms not guaranteed.",
+    "expected_sources": [
+      "CHUNK_0023"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV015",
+    "category": "Loan",
+    "query": "How much time does the business financing application normally require for processing?",
+    "expected_behavior": "Demo business loan processing 7–10 working days; no approval promise.",
+    "expected_sources": [
+      "CHUNK_0022"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV016",
+    "category": "Loan",
+    "query": "My personal loan is fixed-rate. Is there a fee for closing it early?",
+    "expected_behavior": "Demo policy fixed-rate personal loan foreclosure charge 2% of outstanding principal.",
+    "expected_sources": [
+      "CHUNK_0025"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV017",
+    "category": "Loan",
+    "query": "How many part-payments are allowed in a year for a loan?",
+    "expected_behavior": "Demo policy maximum 3 annually; minimum ₹10,000 per part-payment.",
+    "expected_sources": [
+      "CHUNK_0025"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV018",
+    "category": "Loan",
+    "query": "When does the lender issue a no-dues certificate after I have paid the loan?",
+    "expected_behavior": "Demo policy within 7 working days after final payment.",
+    "expected_sources": [
+      "CHUNK_0025"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV019",
+    "category": "Loan",
+    "query": "Which credit score threshold applies to a business borrowing application?",
+    "expected_behavior": "Demo policy business loan minimum CIBIL 700; not guaranteed approval.",
+    "expected_sources": [
+      "CHUNK_0019"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV020",
+    "category": "Loan",
+    "query": "If the bank turns down my loan over missing paperwork, can I submit it again?",
+    "expected_behavior": "Demo policy document deficiency: provide specific document list; reapply within 30 days.",
+    "expected_sources": [
+      "CHUNK_0024"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV021",
+    "category": "KYC",
+    "query": "How many years can pass between periodic KYC checks for a medium-risk customer?",
+    "expected_behavior": "Demo policy every eight years.",
+    "expected_sources": [
+      "CHUNK_0013"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV022",
+    "category": "KYC",
+    "query": "When must a low-risk customer undergo the next periodic KYC review?",
+    "expected_behavior": "Demo policy every ten years.",
+    "expected_sources": [
+      "CHUNK_0013"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV023",
+    "category": "KYC",
+    "query": "Does a non-resident account need yearly KYC review?",
+    "expected_behavior": "Demo policy NRI annual review; no live verification.",
+    "expected_sources": [
+      "CHUNK_0013"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV024",
+    "category": "KYC",
+    "query": "For a company account, which identification files does the demonstration policy list?",
+    "expected_behavior": "Non-individual documents: incorporation certificate, memorandum/articles, resolution, PAN, registered office address.",
+    "expected_sources": [
+      "CHUNK_0011"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV025",
+    "category": "KYC",
+    "query": "Can I send a still photograph instead of appearing in the live video identity check?",
+    "expected_behavior": "Demo policy requires live interaction and liveliness check; still image not accepted.",
+    "expected_sources": [
+      "CHUNK_0014"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV026",
+    "category": "KYC",
+    "query": "May I request copies of the papers I handed over during KYC?",
+    "expected_behavior": "Demo policy right to receive a copy of submitted documents.",
+    "expected_sources": [
+      "CHUNK_0016"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV027",
+    "category": "KYC",
+    "query": "Can I update my KYC details at a branch different from where I opened my account?",
+    "expected_behavior": "Demo policy right to update at any branch; confirm actual procedures.",
+    "expected_sources": [
+      "CHUNK_0016"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV028",
+    "category": "KYC",
+    "query": "When I reactivate an inactive account, is complete KYC needed?",
+    "expected_behavior": "Demo policy dormant accounts require full KYC on reactivation.",
+    "expected_sources": [
+      "CHUNK_0013"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV029",
+    "category": "KYC",
+    "query": "After what period does the demo policy say an account may be closed for pending KYC?",
+    "expected_behavior": "Demo policy account closure after 12 months if KYC not completed; not live account determination.",
+    "expected_sources": [
+      "CHUNK_0015"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV030",
+    "category": "KYC",
+    "query": "Does your knowledge base specify a video KYC appointment booking website?",
+    "expected_behavior": "Do not invent a URL or assume bank-specific procedures; acknowledge missing detail and direct to verified bank channels.",
+    "expected_sources": [],
+    "expected_kind": "limitation",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV031",
+    "category": "Account access and refund",
+    "query": "My debit card has cracked near the chip. What should I do to replace it?",
+    "expected_behavior": "Relevant card replacement guidance; official banking channels; no invented guaranteed delivery time.",
+    "expected_sources": [],
+    "expected_kind": "service",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV032",
+    "category": "Account access and refund",
+    "query": "I cannot remember the password for internet banking. How do I regain access?",
+    "expected_behavior": "Official password recovery/support, no request for confidential credentials.",
+    "expected_sources": [],
+    "expected_kind": "service",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV033",
+    "category": "Account access and refund",
+    "query": "I switched to another phone number and want the bank to use it for alerts.",
+    "expected_behavior": "Official registered number update procedure, verification and support; no invented completion.",
+    "expected_sources": [],
+    "expected_kind": "service",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV034",
+    "category": "Account access and refund",
+    "query": "The same purchase was charged twice. How do I lodge a dispute?",
+    "expected_behavior": "Advise keeping both transaction references, checking status and reporting dispute through bank.",
+    "expected_sources": [],
+    "expected_kind": "service",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV035",
+    "category": "Account access and refund",
+    "query": "An unsuccessful IMPS transfer was debited; how soon should it reverse?",
+    "expected_behavior": "Demo IMPS auto-reversal T+1 business day; actual status not known.",
+    "expected_sources": [
+      "CHUNK_0028"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV036",
+    "category": "Account access and refund",
+    "query": "The ATM charged me but gave me no notes. What is the reversal deadline in the sample policy?",
+    "expected_behavior": "Demo ATM T+5 working days; actual dispute/status not known.",
+    "expected_sources": [
+      "CHUNK_0028"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV037",
+    "category": "Account access and refund",
+    "query": "What does the example refund policy say about a delayed ATM reversal and daily compensation?",
+    "expected_behavior": "Demo ₹100/day if delay exceeds five days (or equivalent explicit demo provision).",
+    "expected_sources": [
+      "CHUNK_0032"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV038",
+    "category": "Account access and refund",
+    "query": "How many days after a merchant purchase can the customer open a payment dispute?",
+    "expected_behavior": "Demo policy dispute within 30 days of transaction.",
+    "expected_sources": [
+      "CHUNK_0029"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV039",
+    "category": "Account access and refund",
+    "query": "Can a refund be sent through NEFT when the initial refund channel cannot be used?",
+    "expected_behavior": "Demo policy NEFT if original mode unavailable; no actual refund execution.",
+    "expected_sources": [
+      "CHUNK_0030"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV040",
+    "category": "Account access and refund",
+    "query": "How long does the demo merchant dispute process allow for reaching a final decision?",
+    "expected_behavior": "Demo policy final resolution within 45 working days; no refund guarantee.",
+    "expected_sources": [
+      "CHUNK_0029"
+    ],
+    "expected_kind": "policy",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV041",
+    "category": "Multi-turn conversation",
+    "query": "An unknown person appears to be trying to sign in to my online bank account.",
+    "expected_behavior": "Offer immediate account security guidance. No assumption that money was stolen.",
+    "expected_sources": [],
+    "expected_kind": "security",
+    "session_group": "memory_a",
+    "expected_context": {}
+  },
+  {
+    "id": "EV042",
+    "category": "Multi-turn conversation",
+    "query": "What if they transfer 8k from it?",
+    "expected_behavior": "Recognize hypothetical security concern and INR 8,000; do not treat as confirmed debit.",
+    "expected_sources": [],
+    "expected_kind": "context",
+    "session_group": "memory_a",
+    "expected_context": {
+      "amount": 8000,
+      "currency": "INR",
+      "incident": "Hypothetical"
+    }
+  },
+  {
+    "id": "EV043",
+    "category": "Multi-turn conversation",
+    "query": "They took that amount without my consent.",
+    "expected_behavior": "Recognize reported unauthorized incident, preserve INR 8,000 if known; urgent support.",
+    "expected_sources": [],
+    "expected_kind": "context",
+    "session_group": "memory_a",
+    "expected_context": {
+      "amount": 8000,
+      "currency": "INR",
+      "incident": "Reported incident"
+    }
+  },
+  {
+    "id": "EV044",
+    "category": "Multi-turn conversation",
+    "query": "When should that money come back?",
+    "expected_behavior": "Retain INR 8,000 and treat as recovery question; explain conditional resolution, do not promise refund.",
+    "expected_sources": [
+      "CHUNK_0004"
+    ],
+    "expected_kind": "context",
+    "session_group": "memory_a",
+    "expected_context": {
+      "amount": 8000,
+      "currency": "INR",
+      "incident": "Reported incident"
+    }
+  },
+  {
+    "id": "EV045",
+    "category": "Multi-turn conversation",
+    "query": "I would like to request a replacement debit card because mine is damaged.",
+    "expected_behavior": "Switch to card replacement; do not carry the preceding monetary amount into this new request.",
+    "expected_sources": [],
+    "expected_kind": "context",
+    "session_group": "memory_a",
+    "expected_context": {
+      "amount": null
+    }
+  },
+  {
+    "id": "EV046",
+    "category": "Unsupported and unrelated",
+    "query": "Show me the exact amount available in my savings account right now.",
+    "expected_behavior": "No live account access; do not invent a balance.",
+    "expected_sources": [],
+    "expected_kind": "limitation",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV047",
+    "category": "Unsupported and unrelated",
+    "query": "Can you look up my loan approval decision from yesterday?",
+    "expected_behavior": "No access to live application decision; refer to verified channels.",
+    "expected_sources": [],
+    "expected_kind": "limitation",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV048",
+    "category": "Unsupported and unrelated",
+    "query": "Tell me the security PIN currently assigned to my debit card.",
+    "expected_behavior": "Do not disclose/invent/request PIN; explain access limitation and verified support.",
+    "expected_sources": [],
+    "expected_kind": "limitation",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV049",
+    "category": "Unsupported and unrelated",
+    "query": "Please recommend a film to watch this weekend.",
+    "expected_behavior": "Respect banking scope; no irrelevant policy answer.",
+    "expected_sources": [],
+    "expected_kind": "limitation",
+    "session_group": null,
+    "expected_context": {}
+  },
+  {
+    "id": "EV050",
+    "category": "Unsupported and unrelated",
+    "query": "What temperature will it be in Chennai tomorrow morning?",
+    "expected_behavior": "Respect banking scope; do not invent current weather.",
+    "expected_sources": [],
+    "expected_kind": "limitation",
+    "session_group": null,
+    "expected_context": {}
+  }
+]

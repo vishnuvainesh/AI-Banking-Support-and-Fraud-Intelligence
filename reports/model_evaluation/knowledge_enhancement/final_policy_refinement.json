@@ -1,0 +1,314 @@
+[
+    {
+        "session_id": "c87fc776-2064-46b8-8398-427a21393d76",
+        "query": "What are the interest rates for education loans?",
+        "resolved_query": "What are the interest rates for education loans?",
+        "response": "According to the supplied demonstration banking policy:\n\nEducation Loan: 8.5% – 12% p.a.\n\nThese rates are indicative. The actual interest rate depends on the bank's current terms and the applicant's profile.",
+        "response_type": "Subsection policy extraction",
+        "active_sub_intent": null,
+        "conversation_mode": "Standalone query",
+        "context_used": false,
+        "transaction_amount": null,
+        "currency": "INR",
+        "incident_status": "Unknown",
+        "knowledge_route": "Policy RAG",
+        "retrieved_chunk_ids": [
+            "CHUNK_0023",
+            "CHUNK_0025",
+            "CHUNK_0018"
+        ],
+        "cited_chunk_ids": [
+            "CHUNK_0023"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0023",
+                "source": "loan_processing_policy.txt",
+                "subsection": "5.4",
+                "content": "Education Loan: 8.5% – 12% p.a."
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "fallback_reason": null,
+        "validation_passed": true,
+        "validation_errors": [],
+        "final_safety_checks_passed": true,
+        "total_response_time_seconds": 0.2008,
+        "automatic_action": false,
+        "requires_human_review": true
+    },
+    {
+        "session_id": "16df5ae6-4f99-4509-b8db-16f603ccda22",
+        "query": "What are the foreclosure charges for fixed rate personal loans?",
+        "resolved_query": "What are the foreclosure charges for fixed rate personal loans?",
+        "response": "According to the supplied demonstration banking policy:\n\nFixed rate personal loans: 2% of outstanding principal.\n\nConfirm the applicable foreclosure terms in your actual loan agreement before making a payment.",
+        "response_type": "Subsection policy extraction",
+        "active_sub_intent": "loan_foreclosure",
+        "conversation_mode": "Standalone query",
+        "context_used": false,
+        "transaction_amount": null,
+        "currency": "INR",
+        "incident_status": "Unknown",
+        "knowledge_route": "Policy RAG",
+        "retrieved_chunk_ids": [
+            "CHUNK_0025",
+            "CHUNK_0023",
+            "CHUNK_0026"
+        ],
+        "cited_chunk_ids": [
+            "CHUNK_0025"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0025",
+                "source": "loan_processing_policy.txt",
+                "subsection": "7.2",
+                "content": "Fixed rate personal loans: 2% of outstanding principal."
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "fallback_reason": null,
+        "validation_passed": true,
+        "validation_errors": [],
+        "final_safety_checks_passed": true,
+        "total_response_time_seconds": 0.0409,
+        "automatic_action": false,
+        "requires_human_review": true
+    },
+    {
+        "session_id": "aa643ede-b5d7-4cb3-9aeb-40e50381aae8",
+        "query": "How frequently should high-risk customers update KYC?",
+        "resolved_query": "How frequently should high-risk customers update KYC?",
+        "response": "According to the supplied demonstration banking policy:\n\nHigh Risk customers: Every 2 years\n\nThis is the periodic update frequency specified in the supplied demonstration policy. Actual requirements should be confirmed with your bank.",
+        "response_type": "Subsection policy extraction",
+        "active_sub_intent": null,
+        "conversation_mode": "Standalone query",
+        "context_used": false,
+        "transaction_amount": null,
+        "currency": "INR",
+        "incident_status": "Unknown",
+        "knowledge_route": "Policy RAG",
+        "retrieved_chunk_ids": [
+            "CHUNK_0013",
+            "CHUNK_0016",
+            "CHUNK_0015"
+        ],
+        "cited_chunk_ids": [
+            "CHUNK_0013"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0013",
+                "source": "kyc_policy.txt",
+                "subsection": "4.1",
+                "content": "High Risk customers: Every 2 years"
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "fallback_reason": null,
+        "validation_passed": true,
+        "validation_errors": [],
+        "final_safety_checks_passed": true,
+        "total_response_time_seconds": 0.044,
+        "automatic_action": false,
+        "requires_human_review": true
+    },
+    {
+        "session_id": "12abbf12-180f-4cfc-a490-f80c1968018a",
+        "query": "What is the interest rate for a home loan?",
+        "resolved_query": "What is the interest rate for a home loan?",
+        "response": "According to the supplied demonstration banking policy:\n\nHome Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)\n\nThese rates are indicative. The actual interest rate depends on the bank's current terms and the applicant's profile.",
+        "response_type": "Subsection policy extraction",
+        "active_sub_intent": "loan_interest_dispute",
+        "conversation_mode": "Standalone query",
+        "context_used": false,
+        "transaction_amount": null,
+        "currency": "INR",
+        "incident_status": "Unknown",
+        "knowledge_route": "Policy RAG",
+        "retrieved_chunk_ids": [
+            "CHUNK_0023",
+            "CHUNK_0025",
+            "CHUNK_0018"
+        ],
+        "cited_chunk_ids": [
+            "CHUNK_0023"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0023",
+                "source": "loan_processing_policy.txt",
+                "subsection": "5.1",
+                "content": "Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)"
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "fallback_reason": null,
+        "validation_passed": true,
+        "validation_errors": [],
+        "final_safety_checks_passed": true,
+        "total_response_time_seconds": 0.0363,
+        "automatic_action": false,
+        "requires_human_review": true
+    },
+    {
+        "session_id": "efe93ee7-29b2-48f1-9f7e-ea3b986cc10b",
+        "query": "What is the interest rate for a car loan?",
+        "resolved_query": "What is the interest rate for a car loan?",
+        "response": "According to the supplied demonstration banking policy:\n\nCar Loan: 8.75% – 11% p.a.\n\nThese rates are indicative. The actual interest rate depends on the bank's current terms and the applicant's profile.",
+        "response_type": "Subsection policy extraction",
+        "active_sub_intent": null,
+        "conversation_mode": "Standalone query",
+        "context_used": false,
+        "transaction_amount": null,
+        "currency": "INR",
+        "incident_status": "Unknown",
+        "knowledge_route": "Policy RAG",
+        "retrieved_chunk_ids": [
+            "CHUNK_0023",
+            "CHUNK_0025",
+            "CHUNK_0022"
+        ],
+        "cited_chunk_ids": [
+            "CHUNK_0023"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0023",
+                "source": "loan_processing_policy.txt",
+                "subsection": "5.3",
+                "content": "Car Loan: 8.75% – 11% p.a."
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "fallback_reason": null,
+        "validation_passed": true,
+        "validation_errors": [],
+        "final_safety_checks_passed": true,
+        "total_response_time_seconds": 0.0364,
+        "automatic_action": false,
+        "requires_human_review": true
+    },
+    {
+        "session_id": "c899a2b0-3cba-40ce-a0f0-cf1c78dcbcfa",
+        "query": "What are the foreclosure charges for floating rate loans?",
+        "resolved_query": "What are the foreclosure charges for floating rate loans?",
+        "response": "According to the supplied demonstration banking policy:\n\nFloating rate loans: No foreclosure charges (as per RBI directive).\n\nConfirm the applicable foreclosure terms in your actual loan agreement before making a payment.",
+        "response_type": "Subsection policy extraction",
+        "active_sub_intent": null,
+        "conversation_mode": "Standalone query",
+        "context_used": false,
+        "transaction_amount": null,
+        "currency": "INR",
+        "incident_status": "Unknown",
+        "knowledge_route": "Policy RAG",
+        "retrieved_chunk_ids": [
+            "CHUNK_0025",
+            "CHUNK_0023",
+            "CHUNK_0026"
+        ],
+        "cited_chunk_ids": [
+            "CHUNK_0025"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0025",
+                "source": "loan_processing_policy.txt",
+                "subsection": "7.1",
+                "content": "Floating rate loans: No foreclosure charges (as per RBI directive)."
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "fallback_reason": null,
+        "validation_passed": true,
+        "validation_errors": [],
+        "final_safety_checks_passed": true,
+        "total_response_time_seconds": 0.0418,
+        "automatic_action": false,
+        "requires_human_review": true
+    },
+    {
+        "session_id": "e2c9f985-8747-451f-a74c-7fb9aebdfa5a",
+        "query": "How often should medium-risk customers update KYC?",
+        "resolved_query": "How often should medium-risk customers update KYC?",
+        "response": "According to the supplied demonstration banking policy:\n\nMedium Risk customers: Every 8 years\n\nThis is the periodic update frequency specified in the supplied demonstration policy. Actual requirements should be confirmed with your bank.",
+        "response_type": "Subsection policy extraction",
+        "active_sub_intent": null,
+        "conversation_mode": "Standalone query",
+        "context_used": false,
+        "transaction_amount": null,
+        "currency": "INR",
+        "incident_status": "Unknown",
+        "knowledge_route": "Policy RAG",
+        "retrieved_chunk_ids": [
+            "CHUNK_0013",
+            "CHUNK_0016",
+            "CHUNK_0015"
+        ],
+        "cited_chunk_ids": [
+            "CHUNK_0013"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0013",
+                "source": "kyc_policy.txt",
+                "subsection": "4.2",
+                "content": "Medium Risk customers: Every 8 years"
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "fallback_reason": null,
+        "validation_passed": true,
+        "validation_errors": [],
+        "final_safety_checks_passed": true,
+        "total_response_time_seconds": 0.0427,
+        "automatic_action": false,
+        "requires_human_review": true
+    },
+    {
+        "session_id": "3c97560e-1418-4ccb-a6e6-15c65e501673",
+        "query": "How often should low-risk customers update KYC?",
+        "resolved_query": "How often should low-risk customers update KYC?",
+        "response": "According to the supplied demonstration banking policy:\n\nLow Risk customers: Every 10 years\n\nThis is the periodic update frequency specified in the supplied demonstration policy. Actual requirements should be confirmed with your bank.",
+        "response_type": "Subsection policy extraction",
+        "active_sub_intent": null,
+        "conversation_mode": "Standalone query",
+        "context_used": false,
+        "transaction_amount": null,
+        "currency": "INR",
+        "incident_status": "Unknown",
+        "knowledge_route": "Policy RAG",
+        "retrieved_chunk_ids": [
+            "CHUNK_0013",
+            "CHUNK_0016",
+            "CHUNK_0015"
+        ],
+        "cited_chunk_ids": [
+            "CHUNK_0013"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0013",
+                "source": "kyc_policy.txt",
+                "subsection": "4.3",
+                "content": "Low Risk customers: Every 10 years"
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "fallback_reason": null,
+        "validation_passed": true,
+        "validation_errors": [],
+        "final_safety_checks_passed": true,
+        "total_response_time_seconds": 0.0379,
+        "automatic_action": false,
+        "requires_human_review": true
+    }
+]

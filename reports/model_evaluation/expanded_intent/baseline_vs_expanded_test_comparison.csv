@@ -1,0 +1,3 @@
+Model,Test Accuracy,Correct
+Original MiniLM + SVM,0.7857142857142857,11
+Expanded MPNet + Linear SVM,1.0,14

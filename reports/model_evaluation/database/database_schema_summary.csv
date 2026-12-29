@@ -1,0 +1,7 @@
+﻿table_name,description,column_count,primary_key,foreign_key_count,schema_valid
+chat_sessions,Conversation session management,4,session_id,0,True
+chat_interactions,Customer queries and integrated chatbot outputs,20,interaction_id,1,True
+fraud_assessments,Transaction features and fraud model predictions,15,assessment_id,1,True
+recommended_actions,Customer and staff action recommendations,7,action_id,1,True
+retrieved_sources,Retrieved policy evidence and citation tracking,8,source_id,1,True
+feedback,User response ratings and comments,5,feedback_id,1,True

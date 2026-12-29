@@ -1,0 +1,23 @@
+{
+    "embedding_model": "Existing MPNet",
+    "device": "cuda:0",
+    "customer_knowledge_records": 89,
+    "embedding_dimension": 768,
+    "embedding_shape": [
+        89,
+        768
+    ],
+    "embedding_dtype": "float32",
+    "maximum_sequence_length": 128,
+    "minimum_token_count": 32,
+    "maximum_token_count": 84,
+    "average_token_count": 46.78651685393258,
+    "truncated_records": 0,
+    "normalized_embeddings": true,
+    "embedding_generation_seconds": 0.937,
+    "embedding_memory_kb": 267.0,
+    "similarity_metric": "Cosine similarity",
+    "staff_records_included": false,
+    "original_index_modified": false,
+    "retrieval_accuracy_evaluated": false
+}

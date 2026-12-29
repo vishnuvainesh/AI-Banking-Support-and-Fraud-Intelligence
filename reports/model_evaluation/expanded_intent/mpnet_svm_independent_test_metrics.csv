@@ -1,0 +1,10 @@
+Metric,Score
+Accuracy,1.0
+Balanced Accuracy,1.0
+Macro Precision,1.0
+Macro Recall,1.0
+Macro F1,1.0
+Weighted F1,1.0
+Fraud Recall,1.0
+Embedding Extraction Time (s),3.689331531524658
+Classifier Training Time (s),0.023308277130126953

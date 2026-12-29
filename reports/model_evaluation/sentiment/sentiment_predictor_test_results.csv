@@ -1,0 +1,11 @@
+﻿query,predicted_emotion,emotion_score,inference_time_ms
+I am furious about these unexpected deductions!,Angry,0.6521,414.38
+I'm scared that someone has accessed my bank account.,Anxious,0.8959,13.29
+I am confused about the new KYC requirements.,Confused,0.9355,11.9
+I am fed up with these repeated payment failures.,Frustrated,0.5802,11.53
+How can I check my savings account balance?,Confused,0.3572,16.72
+"Someone transferred ₹20,000 from my account without permission.",Neutral,0.9038,13.87
+I am worried that I won't be able to repay my loan.,Anxious,0.5375,8.68
+My refund has still not arrived after several complaints.,Frustrated,0.5079,10.8
+What is the interest rate for a fixed deposit?,Neutral,0.3874,13.97
+I received an OTP that I did not request.,Neutral,0.7895,9.9

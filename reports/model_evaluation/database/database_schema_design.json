@@ -1,0 +1,14 @@
+{
+    "database_engine": "SQLite",
+    "total_tables": 6,
+    "total_columns": 59,
+    "total_relationships": 5,
+    "schema_validated": true,
+    "validation_environment": "In-memory SQLite",
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "schema_file": "D:\\Project5_GUVI\\database\\schema.sql",
+    "persistent_tables_created": true,
+    "fictional_data_only": true,
+    "automatic_banking_operations": false
+}

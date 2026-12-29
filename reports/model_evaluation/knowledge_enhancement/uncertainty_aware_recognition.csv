@@ -1,0 +1,16 @@
+﻿query,expected_sub_intent,decision,selected_sub_intent,leading_candidate,alternative_candidate,similarity_score,similarity_margin,related_problem_group,correct_if_recognized
+Somebody stole my debit card,stolen_atm_card,Ambiguous,,stolen_atm_card,lost_atm_card,0.7568,0.0263,card_security,False
+I misplaced my bank card yesterday,lost_atm_card,Recognized,lost_atm_card,lost_atm_card,stolen_atm_card,0.8809,0.1581,card_security,True
+I think someone is logging into my bank account,suspected_account_takeover,Recognized,suspected_account_takeover,suspected_account_takeover,phishing_attempt,0.7625,0.0566,account_security,True
+I got a fake message asking me to click a bank link,phishing_attempt,Recognized,phishing_attempt,phishing_attempt,suspected_account_takeover,0.8015,0.2504,account_security,True
+How do I request my first debit card,new_atm_card_application,Recognized,new_atm_card_application,new_atm_card_application,lost_atm_card,0.7918,0.1319,,True
+My ATM card is broken and needs replacing,atm_card_replacement,Ambiguous,,new_atm_card_application,atm_card_replacement,0.7714,0.012,card_services,False
+How to change mobile no linked to my account,registered_mobile_number_update,Recognized,registered_mobile_number_update,registered_mobile_number_update,kyc_mobile_number_update,0.7112,0.1387,mobile_number_update,True
+I cannot remember my online banking password,banking_password_recovery,Recognized,banking_password_recovery,banking_password_recovery,atm_pin_recovery,0.8262,0.1138,,True
+The cash machine deducted money but gave me no cash,atm_cash_not_received,Recognized,atm_cash_not_received,atm_cash_not_received,unauthorized_atm_withdrawal,0.7414,0.0779,,True
+Money deducted but my UPI payment was unsuccessful,failed_upi_transaction,Recognized,failed_upi_transaction,failed_upi_transaction,unauthorized_upi_transfer,0.9335,0.2998,,True
+Someone withdrew 13000 rupees without my permission,unauthorized_transaction,Ambiguous,,unauthorized_transaction,unauthorized_atm_withdrawal,0.6624,0.0092,unauthorized_payments,False
+Why did the bank reject my loan request,loan_rejection,Recognized,loan_rejection,loan_rejection,business_loan_delay,0.8915,0.2966,,True
+My video verification link is not working,video_kyc_failure,Recognized,video_kyc_failure,video_kyc_failure,unexpected_otp,0.7197,0.333,,True
+My employer sent my salary but it has not arrived,salary_credit_delay,Recognized,salary_credit_delay,salary_credit_delay,loan_disbursement_delay,0.6,0.0679,,True
+I have been charged twice for the same purchase,duplicate_transaction,Recognized,duplicate_transaction,duplicate_transaction,unknown_merchant_charge,0.8385,0.2375,,True

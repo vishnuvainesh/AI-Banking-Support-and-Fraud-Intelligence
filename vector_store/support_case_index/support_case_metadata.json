@@ -1,0 +1,1339 @@
+[
+    {
+        "case_id": "CASE_0001",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I see a transaction of ₹999 I didn't make on 25-Apr-2023",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT126225). Refund initiated within 7-10 working days after investigation."
+        ],
+        "ticket_ids": [
+            "TKT-10001"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 0
+    },
+    {
+        "case_id": "CASE_0002",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I see a transaction of ₹500 I didn't make on 16-Sep-2023",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT131244). Refund initiated within 7-10 working days after investigation."
+        ],
+        "ticket_ids": [
+            "TKT-10002"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 1
+    },
+    {
+        "case_id": "CASE_0003",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I see a transaction of ₹25,000 I didn't make on 24-Dec-2023",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT391704). Refund initiated within 7-10 working days after investigation."
+        ],
+        "ticket_ids": [
+            "TKT-10003"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 2
+    },
+    {
+        "case_id": "CASE_0004",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I see a transaction of ₹999 I didn't make on 16-May-2023",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT476417). Refund initiated within 7-10 working days after investigation."
+        ],
+        "ticket_ids": [
+            "TKT-10004"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 3
+    },
+    {
+        "case_id": "CASE_0005",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I see a transaction of ₹25,000 I didn't make on 24-Jan-2023",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT479201). Refund initiated within 7-10 working days after investigation."
+        ],
+        "ticket_ids": [
+            "TKT-10005"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 4
+    },
+    {
+        "case_id": "CASE_0006",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "There's an ATM withdrawal of ₹5,000 from Bangalore but I'm in Ahmedabad",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement."
+        ],
+        "ticket_ids": [
+            "TKT-10006"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 5
+    },
+    {
+        "case_id": "CASE_0007",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "There's an ATM withdrawal of ₹7,500 from Hyderabad but I'm in Chandigarh",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement."
+        ],
+        "ticket_ids": [
+            "TKT-10007"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 6
+    },
+    {
+        "case_id": "CASE_0008",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "There's an ATM withdrawal of ₹2,000 from Hyderabad but I'm in Jaipur",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement."
+        ],
+        "ticket_ids": [
+            "TKT-10008"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 7
+    },
+    {
+        "case_id": "CASE_0009",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "There's an ATM withdrawal of ₹15,000 from Hyderabad but I'm in Chandigarh",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement."
+        ],
+        "ticket_ids": [
+            "TKT-10009"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 8
+    },
+    {
+        "case_id": "CASE_0010",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "There's an ATM withdrawal of ₹500 from Hyderabad but I'm in Ahmedabad",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement."
+        ],
+        "ticket_ids": [
+            "TKT-10010"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 9
+    },
+    {
+        "case_id": "CASE_0011",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I received an OTP but never requested it",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "OTP triggered without user action — possible phishing or SIM swap attempt. Account access temporarily suspended. Customer advised to contact nearest branch."
+        ],
+        "ticket_ids": [
+            "TKT-10011",
+            "TKT-10012",
+            "TKT-10013",
+            "TKT-10014",
+            "TKT-10015"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 10
+    },
+    {
+        "case_id": "CASE_0012",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My card was charged ₹999 by an unknown merchant",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹999 applied. Merchant notified for chargeback."
+        ],
+        "ticket_ids": [
+            "TKT-10016"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 11
+    },
+    {
+        "case_id": "CASE_0013",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My card was charged ₹500 by an unknown merchant",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹500 applied. Merchant notified for chargeback."
+        ],
+        "ticket_ids": [
+            "TKT-10017",
+            "TKT-10019"
+        ],
+        "ticket_count": 2,
+        "resolution_count": 1,
+        "vector_id": 12
+    },
+    {
+        "case_id": "CASE_0014",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My card was charged ₹25,000 by an unknown merchant",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹25,000 applied. Merchant notified for chargeback."
+        ],
+        "ticket_ids": [
+            "TKT-10018"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 13
+    },
+    {
+        "case_id": "CASE_0015",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My card was charged ₹15,000 by an unknown merchant",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹15,000 applied. Merchant notified for chargeback."
+        ],
+        "ticket_ids": [
+            "TKT-10020"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 14
+    },
+    {
+        "case_id": "CASE_0016",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I got a message that ₹15,000 was debited but I didn't shop",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute."
+        ],
+        "ticket_ids": [
+            "TKT-10021"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 15
+    },
+    {
+        "case_id": "CASE_0017",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I got a message that ₹7,500 was debited but I didn't shop",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute."
+        ],
+        "ticket_ids": [
+            "TKT-10022"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 16
+    },
+    {
+        "case_id": "CASE_0018",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I got a message that ₹3,500 was debited but I didn't shop",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute."
+        ],
+        "ticket_ids": [
+            "TKT-10023"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 17
+    },
+    {
+        "case_id": "CASE_0019",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I got a message that ₹1,500 was debited but I didn't shop",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute."
+        ],
+        "ticket_ids": [
+            "TKT-10024"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 18
+    },
+    {
+        "case_id": "CASE_0020",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I got a message that ₹25,000 was debited but I didn't shop",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute."
+        ],
+        "ticket_ids": [
+            "TKT-10025"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 19
+    },
+    {
+        "case_id": "CASE_0021",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "Multiple small transactions from my account I don't recognize",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Pattern of micro-transactions detected — possible card skimming. Card blocked. New card dispatched. FIR lodged on behalf of customer."
+        ],
+        "ticket_ids": [
+            "TKT-10026",
+            "TKT-10027",
+            "TKT-10028",
+            "TKT-10029",
+            "TKT-10030"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 20
+    },
+    {
+        "case_id": "CASE_0022",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "Someone used my credit card online without my knowledge",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Card-not-present fraud detected. Credit card blocked. Dispute filed. Refund processed in 5-7 days after merchant response."
+        ],
+        "ticket_ids": [
+            "TKT-10031",
+            "TKT-10032",
+            "TKT-10033",
+            "TKT-10034",
+            "TKT-10035"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 21
+    },
+    {
+        "case_id": "CASE_0023",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I found a duplicate charge of ₹999 on my statement",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days."
+        ],
+        "ticket_ids": [
+            "TKT-10036"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 22
+    },
+    {
+        "case_id": "CASE_0024",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I found a duplicate charge of ₹25,000 on my statement",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days."
+        ],
+        "ticket_ids": [
+            "TKT-10037"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 23
+    },
+    {
+        "case_id": "CASE_0025",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I found a duplicate charge of ₹2,000 on my statement",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days."
+        ],
+        "ticket_ids": [
+            "TKT-10038"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 24
+    },
+    {
+        "case_id": "CASE_0026",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I found a duplicate charge of ₹7,500 on my statement",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days."
+        ],
+        "ticket_ids": [
+            "TKT-10039"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 25
+    },
+    {
+        "case_id": "CASE_0027",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I found a duplicate charge of ₹1,500 on my statement",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days."
+        ],
+        "ticket_ids": [
+            "TKT-10040"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 26
+    },
+    {
+        "case_id": "CASE_0028",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I never signed up for this subscription but ₹5,000 is charged monthly",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Recurring mandate identified. Mandate cancelled. Last 3 months of charges refunded. Customer informed of opt-out process."
+        ],
+        "ticket_ids": [
+            "TKT-10041"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 27
+    },
+    {
+        "case_id": "CASE_0029",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I never signed up for this subscription but ₹25,000 is charged monthly",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Recurring mandate identified. Mandate cancelled. Last 3 months of charges refunded. Customer informed of opt-out process."
+        ],
+        "ticket_ids": [
+            "TKT-10042"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 28
+    },
+    {
+        "case_id": "CASE_0030",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I never signed up for this subscription but ₹999 is charged monthly",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Recurring mandate identified. Mandate cancelled. Last 3 months of charges refunded. Customer informed of opt-out process."
+        ],
+        "ticket_ids": [
+            "TKT-10043",
+            "TKT-10045"
+        ],
+        "ticket_count": 2,
+        "resolution_count": 1,
+        "vector_id": 29
+    },
+    {
+        "case_id": "CASE_0031",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I never signed up for this subscription but ₹500 is charged monthly",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "Recurring mandate identified. Mandate cancelled. Last 3 months of charges refunded. Customer informed of opt-out process."
+        ],
+        "ticket_ids": [
+            "TKT-10044"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 30
+    },
+    {
+        "case_id": "CASE_0032",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My UPI ID was used to transfer money without my consent",
+        "categories": [
+            "Fraud/Unauthorized"
+        ],
+        "historical_resolutions": [
+            "UPI transaction flagged. Complaint raised with NPCI. Account temporarily restricted. Customer advised to change UPI PIN immediately."
+        ],
+        "ticket_ids": [
+            "TKT-10046",
+            "TKT-10047",
+            "TKT-10048",
+            "TKT-10049",
+            "TKT-10050"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 31
+    },
+    {
+        "case_id": "CASE_0033",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "What is the status of my home loan application #TKT128276?",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Loan application #TKT128276 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days."
+        ],
+        "ticket_ids": [
+            "TKT-10051"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 32
+    },
+    {
+        "case_id": "CASE_0034",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "What is the status of my home loan application #TKT497519?",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Loan application #TKT497519 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days."
+        ],
+        "ticket_ids": [
+            "TKT-10052"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 33
+    },
+    {
+        "case_id": "CASE_0035",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "What is the status of my home loan application #TKT593152?",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Loan application #TKT593152 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days."
+        ],
+        "ticket_ids": [
+            "TKT-10053"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 34
+    },
+    {
+        "case_id": "CASE_0036",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "What is the status of my home loan application #TKT979995?",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Loan application #TKT979995 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days."
+        ],
+        "ticket_ids": [
+            "TKT-10054"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 35
+    },
+    {
+        "case_id": "CASE_0037",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "What is the status of my home loan application #TKT904150?",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Loan application #TKT904150 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days."
+        ],
+        "ticket_ids": [
+            "TKT-10055"
+        ],
+        "ticket_count": 1,
+        "resolution_count": 1,
+        "vector_id": 36
+    },
+    {
+        "case_id": "CASE_0038",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My personal loan was approved but I haven't received the amount",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Loan disbursement scheduled. Delay due to NACH mandate registration. Amount to be credited within 48 hours."
+        ],
+        "ticket_ids": [
+            "TKT-10056",
+            "TKT-10057",
+            "TKT-10058",
+            "TKT-10059",
+            "TKT-10060"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 37
+    },
+    {
+        "case_id": "CASE_0039",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "Why was my loan application rejected?",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Application reviewed. Rejection due to low CIBIL score (540). Recommended: clear existing dues, re-apply after 6 months.",
+            "Application reviewed. Rejection due to low CIBIL score (634). Recommended: clear existing dues, re-apply after 6 months.",
+            "Application reviewed. Rejection due to low CIBIL score (525). Recommended: clear existing dues, re-apply after 6 months.",
+            "Application reviewed. Rejection due to low CIBIL score (640). Recommended: clear existing dues, re-apply after 6 months.",
+            "Application reviewed. Rejection due to low CIBIL score (480). Recommended: clear existing dues, re-apply after 6 months."
+        ],
+        "ticket_ids": [
+            "TKT-10061",
+            "TKT-10062",
+            "TKT-10063",
+            "TKT-10064",
+            "TKT-10065"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 5,
+        "vector_id": 38
+    },
+    {
+        "case_id": "CASE_0040",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I applied for a business loan 3 weeks ago and heard nothing",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Application under enhanced due diligence. Additional documents requested via email. Please submit GST returns for last 2 years."
+        ],
+        "ticket_ids": [
+            "TKT-10066",
+            "TKT-10067",
+            "TKT-10068",
+            "TKT-10069",
+            "TKT-10070"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 39
+    },
+    {
+        "case_id": "CASE_0041",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "Can I get an education loan for my child?",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Education loan schemes available for recognized institutions. Loan up to ₹20L for domestic courses. Connect to nearest branch for application."
+        ],
+        "ticket_ids": [
+            "TKT-10071",
+            "TKT-10072",
+            "TKT-10073",
+            "TKT-10074",
+            "TKT-10075"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 40
+    },
+    {
+        "case_id": "CASE_0042",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My EMI was deducted twice this month",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Duplicate EMI deduction confirmed. Extra amount of ₹15,000 to be refunded within 3 working days.",
+            "Duplicate EMI deduction confirmed. Extra amount of ₹2,000 to be refunded within 3 working days.",
+            "Duplicate EMI deduction confirmed. Extra amount of ₹5,000 to be refunded within 3 working days.",
+            "Duplicate EMI deduction confirmed. Extra amount of ₹10,000 to be refunded within 3 working days."
+        ],
+        "ticket_ids": [
+            "TKT-10076",
+            "TKT-10077",
+            "TKT-10078",
+            "TKT-10079",
+            "TKT-10080"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 4,
+        "vector_id": 41
+    },
+    {
+        "case_id": "CASE_0043",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I want to foreclose my car loan",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Foreclosure request received. Outstanding principal: ₹500. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment.",
+            "Foreclosure request received. Outstanding principal: ₹3,500. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment.",
+            "Foreclosure request received. Outstanding principal: ₹15,000. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment.",
+            "Foreclosure request received. Outstanding principal: ₹25,000. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment."
+        ],
+        "ticket_ids": [
+            "TKT-10081",
+            "TKT-10082",
+            "TKT-10083",
+            "TKT-10084",
+            "TKT-10085"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 4,
+        "vector_id": 42
+    },
+    {
+        "case_id": "CASE_0044",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My loan top-up request has been pending for 2 weeks",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Top-up application under review. Income documents pending verification. Customer to submit latest 3-month salary slips."
+        ],
+        "ticket_ids": [
+            "TKT-10086",
+            "TKT-10087",
+            "TKT-10088",
+            "TKT-10089",
+            "TKT-10090"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 43
+    },
+    {
+        "case_id": "CASE_0045",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "Interest rate on my loan seems higher than agreed",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Loan agreement reviewed. Rate of interest matches agreed terms. Variation due to MCLR reset — customer informed as per RBI guidelines."
+        ],
+        "ticket_ids": [
+            "TKT-10091",
+            "TKT-10092",
+            "TKT-10093",
+            "TKT-10094",
+            "TKT-10095"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 44
+    },
+    {
+        "case_id": "CASE_0046",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I want to restructure my loan due to job loss",
+        "categories": [
+            "Loan"
+        ],
+        "historical_resolutions": [
+            "Moratorium request initiated under RBI COVID restructuring guidelines. EMI holiday of 3 months granted. Interest capitalised during moratorium period."
+        ],
+        "ticket_ids": [
+            "TKT-10096",
+            "TKT-10097",
+            "TKT-10098",
+            "TKT-10099",
+            "TKT-10100"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 45
+    },
+    {
+        "case_id": "CASE_0047",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My account is frozen because of KYC but I submitted documents",
+        "categories": [
+            "KYC"
+        ],
+        "historical_resolutions": [
+            "Documents received but not yet verified. Account unfreezing expected within 48 hours. Customer to re-submit Aadhaar and PAN via net banking portal."
+        ],
+        "ticket_ids": [
+            "TKT-10101",
+            "TKT-10102",
+            "TKT-10103",
+            "TKT-10104",
+            "TKT-10105"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 46
+    },
+    {
+        "case_id": "CASE_0048",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I can't complete video KYC — the link keeps failing",
+        "categories": [
+            "KYC"
+        ],
+        "historical_resolutions": [
+            "Video KYC link re-sent to registered mobile. Alternatively, visit branch with original Aadhaar and PAN."
+        ],
+        "ticket_ids": [
+            "TKT-10106",
+            "TKT-10107",
+            "TKT-10108",
+            "TKT-10109",
+            "TKT-10110"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 47
+    },
+    {
+        "case_id": "CASE_0049",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "Why is my KYC showing as incomplete even after Aadhaar update?",
+        "categories": [
+            "KYC"
+        ],
+        "historical_resolutions": [
+            "Aadhaar-bank linkage verification pending at UIDAI. Manual KYC process initiated. Customer to submit Form 60/61 if PAN not available."
+        ],
+        "ticket_ids": [
+            "TKT-10111",
+            "TKT-10112",
+            "TKT-10113",
+            "TKT-10114",
+            "TKT-10115"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 48
+    },
+    {
+        "case_id": "CASE_0050",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I updated my address but KYC is still showing old address",
+        "categories": [
+            "KYC"
+        ],
+        "historical_resolutions": [
+            "Address update request in processing queue. Physical verification of new address to be done by field officer. ETA: 3-5 working days."
+        ],
+        "ticket_ids": [
+            "TKT-10116",
+            "TKT-10117",
+            "TKT-10118",
+            "TKT-10119",
+            "TKT-10120"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 49
+    },
+    {
+        "case_id": "CASE_0051",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My NRI account KYC is expiring next month",
+        "categories": [
+            "KYC"
+        ],
+        "historical_resolutions": [
+            "NRI KYC renewal initiated. Customer to submit valid passport copy, overseas address proof, and FEMA declaration."
+        ],
+        "ticket_ids": [
+            "TKT-10121",
+            "TKT-10122",
+            "TKT-10123",
+            "TKT-10124",
+            "TKT-10125"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 50
+    },
+    {
+        "case_id": "CASE_0052",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My company account KYC documents were submitted but account is still restricted",
+        "categories": [
+            "KYC"
+        ],
+        "historical_resolutions": [
+            "Corporate KYC under compliance review. Board resolution and latest MCA filings required. Account to be unblocked within 5 working days."
+        ],
+        "ticket_ids": [
+            "TKT-10126",
+            "TKT-10127",
+            "TKT-10128",
+            "TKT-10129",
+            "TKT-10130"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 51
+    },
+    {
+        "case_id": "CASE_0053",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I can't link my Aadhaar due to name mismatch",
+        "categories": [
+            "KYC"
+        ],
+        "historical_resolutions": [
+            "Name mismatch between bank records and Aadhaar identified. Branch visit required with gazette notification or court affidavit for name correction."
+        ],
+        "ticket_ids": [
+            "TKT-10131",
+            "TKT-10132",
+            "TKT-10133",
+            "TKT-10134",
+            "TKT-10135"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 52
+    },
+    {
+        "case_id": "CASE_0054",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "Why is my account marked as dormant?",
+        "categories": [
+            "KYC"
+        ],
+        "historical_resolutions": [
+            "Account dormant due to no transactions in 24 months. Reactivation requires KYC re-submission and minimum transaction at branch."
+        ],
+        "ticket_ids": [
+            "TKT-10136",
+            "TKT-10137",
+            "TKT-10138",
+            "TKT-10139",
+            "TKT-10140"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 53
+    },
+    {
+        "case_id": "CASE_0055",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My PAN verification is failing on net banking",
+        "categories": [
+            "KYC"
+        ],
+        "historical_resolutions": [
+            "PAN verification failure traced to Income Tax database discrepancy. Customer advised to visit nearest Income Tax office to rectify mismatch."
+        ],
+        "ticket_ids": [
+            "TKT-10141",
+            "TKT-10142",
+            "TKT-10143",
+            "TKT-10144",
+            "TKT-10145"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 54
+    },
+    {
+        "case_id": "CASE_0056",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I need to update my mobile number for KYC",
+        "categories": [
+            "KYC"
+        ],
+        "historical_resolutions": [
+            "Mobile number update request received. OTP sent to old number for confirmation. If old number unavailable, branch visit with ID proof required."
+        ],
+        "ticket_ids": [
+            "TKT-10146",
+            "TKT-10147",
+            "TKT-10148",
+            "TKT-10149",
+            "TKT-10150"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 55
+    },
+    {
+        "case_id": "CASE_0057",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I'm unable to login to my net banking account",
+        "categories": [
+            "Account Access"
+        ],
+        "historical_resolutions": [
+            "Net banking access suspended after 3 failed login attempts. Account unlocked. New IPIN to be generated via ATM or branch."
+        ],
+        "ticket_ids": [
+            "TKT-10151",
+            "TKT-10152",
+            "TKT-10153",
+            "TKT-10154",
+            "TKT-10155"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 56
+    },
+    {
+        "case_id": "CASE_0058",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My account is showing negative balance but I didn't overdraw",
+        "categories": [
+            "Account Access"
+        ],
+        "historical_resolutions": [
+            "Negative balance due to system fee applied at month-end. Reversal processed. Customer opted out of overdraft facility."
+        ],
+        "ticket_ids": [
+            "TKT-10156",
+            "TKT-10157",
+            "TKT-10158",
+            "TKT-10159",
+            "TKT-10160"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 57
+    },
+    {
+        "case_id": "CASE_0059",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I forgot my ATM PIN and can't reset it online",
+        "categories": [
+            "Account Access"
+        ],
+        "historical_resolutions": [
+            "ATM PIN reset link sent to registered email. Alternatively, regenerate PIN via IVR by pressing *2 after balance enquiry."
+        ],
+        "ticket_ids": [
+            "TKT-10161",
+            "TKT-10162",
+            "TKT-10163",
+            "TKT-10164",
+            "TKT-10165"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 58
+    },
+    {
+        "case_id": "CASE_0060",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My salary credit is delayed by 3 days",
+        "categories": [
+            "Account Access"
+        ],
+        "historical_resolutions": [
+            "Employer's payroll batch delayed — affecting multiple accounts. Salary credited. Customer advised to contact HR for future delays."
+        ],
+        "ticket_ids": [
+            "TKT-10166",
+            "TKT-10167",
+            "TKT-10168",
+            "TKT-10169",
+            "TKT-10170"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 59
+    },
+    {
+        "case_id": "CASE_0061",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I need to close my account but there are pending charges",
+        "categories": [
+            "Account Access"
+        ],
+        "historical_resolutions": [
+            "Account closure request received. Pending charges: ₹5,000. Statement emailed. Account will be closed after charge settlement within 7 days.",
+            "Account closure request received. Pending charges: ₹10,000. Statement emailed. Account will be closed after charge settlement within 7 days.",
+            "Account closure request received. Pending charges: ₹3,500. Statement emailed. Account will be closed after charge settlement within 7 days."
+        ],
+        "ticket_ids": [
+            "TKT-10171",
+            "TKT-10172",
+            "TKT-10173",
+            "TKT-10174",
+            "TKT-10175"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 3,
+        "vector_id": 60
+    },
+    {
+        "case_id": "CASE_0062",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My fixed deposit matured but amount not credited",
+        "categories": [
+            "Account Access"
+        ],
+        "historical_resolutions": [
+            "FD maturity amount of ₹25,000 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest.",
+            "FD maturity amount of ₹3,500 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest.",
+            "FD maturity amount of ₹10,000 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest.",
+            "FD maturity amount of ₹15,000 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest."
+        ],
+        "ticket_ids": [
+            "TKT-10176",
+            "TKT-10177",
+            "TKT-10178",
+            "TKT-10179",
+            "TKT-10180"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 4,
+        "vector_id": 61
+    },
+    {
+        "case_id": "CASE_0063",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I want to add my wife as a joint account holder",
+        "categories": [
+            "Account Access"
+        ],
+        "historical_resolutions": [
+            "Joint account request initiated. Both holders to visit branch with PAN, Aadhaar, and photographs for mandate form signing."
+        ],
+        "ticket_ids": [
+            "TKT-10181",
+            "TKT-10182",
+            "TKT-10183",
+            "TKT-10184",
+            "TKT-10185"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 62
+    },
+    {
+        "case_id": "CASE_0064",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "My cheque was returned even though I had sufficient balance",
+        "categories": [
+            "Account Access"
+        ],
+        "historical_resolutions": [
+            "Cheque return investigated. Signature mismatch detected. New cheque book issued. Customer advised to submit fresh signature card at branch."
+        ],
+        "ticket_ids": [
+            "TKT-10186",
+            "TKT-10187",
+            "TKT-10188",
+            "TKT-10189",
+            "TKT-10190"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 63
+    },
+    {
+        "case_id": "CASE_0065",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "Why was my NEFT transfer delayed?",
+        "categories": [
+            "Account Access"
+        ],
+        "historical_resolutions": [
+            "NEFT transfer queued in last batch of the day. Amount credited next working day. Customer informed of NEFT cut-off timings."
+        ],
+        "ticket_ids": [
+            "TKT-10191",
+            "TKT-10192",
+            "TKT-10193",
+            "TKT-10194",
+            "TKT-10195"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 64
+    },
+    {
+        "case_id": "CASE_0066",
+        "source": "01_support_tickets.csv",
+        "source_type": "historical_support_case",
+        "query": "I can't see my recent transactions in the app",
+        "categories": [
+            "Account Access"
+        ],
+        "historical_resolutions": [
+            "App sync issue identified. Cache cleared from backend. Customer advised to log out and log back in. Transactions visible after refresh."
+        ],
+        "ticket_ids": [
+            "TKT-10196",
+            "TKT-10197",
+            "TKT-10198",
+            "TKT-10199",
+            "TKT-10200"
+        ],
+        "ticket_count": 5,
+        "resolution_count": 1,
+        "vector_id": 65
+    }
+]

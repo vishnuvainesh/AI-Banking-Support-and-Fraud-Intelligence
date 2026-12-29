@@ -1,0 +1,31 @@
+﻿query_text,expected_emotion,source,DistilRoBERTa_prediction,DistilRoBERTa_score,RoBERTa GoEmotions_prediction,RoBERTa GoEmotions_score
+How do I update my registered mobile number?,Neutral,Synthetic evaluation example,Neutral,0.780990481376648,Confused,0.3248845934867859
+I am not sure which account type I should select.,Confused,Synthetic evaluation example,Neutral,0.895440936088562,Confused,0.9062303304672241
+I am disappointed that the banking app keeps crashing.,Frustrated,Synthetic evaluation example,Frustrated,0.8476887345314026,Frustrated,0.8402349352836609
+I am confused about the difference between NEFT and RTGS.,Confused,Synthetic evaluation example,Neutral,0.623048722743988,Confused,0.9343027472496033
+I am nervous because I cannot access my money.,Anxious,Synthetic evaluation example,Anxious,0.994183361530304,Anxious,0.6053439378738403
+I am afraid my banking credentials have been stolen.,Anxious,Synthetic evaluation example,Anxious,0.9876812696456909,Anxious,0.8782199025154114
+What are the charges for an international transfer?,Neutral,Synthetic evaluation example,Neutral,0.731564462184906,Neutral,0.3620333671569824
+What is the minimum balance for a savings account?,Neutral,Synthetic evaluation example,Neutral,0.8828737139701843,Neutral,0.37335076928138733
+I don't understand why my available balance is different.,Confused,Synthetic evaluation example,Confused,0.9025949239730835,Confused,0.9351174831390381
+I am furious that you charged me without permission!,Angry,Synthetic evaluation example,Angry,0.9898695349693298,Angry,0.8026958107948303
+I am outraged that my complaint was ignored.,Angry,Synthetic evaluation example,Angry,0.9890566468238831,Angry,0.7657941579818726
+I don't understand what this transaction status means.,Confused,Synthetic evaluation example,Confused,0.8083341121673584,Confused,0.9290797114372253
+I am angry because you blocked my card for no reason.,Angry,Synthetic evaluation example,Angry,0.9873679280281067,Angry,0.8334980607032776
+I am confused about the documents required for KYC.,Confused,Synthetic evaluation example,Neutral,0.5370610356330872,Confused,0.9338935017585754
+I am panicking because my account balance suddenly dropped.,Anxious,Synthetic evaluation example,Anxious,0.9507330060005188,Anxious,0.6024976372718811
+I am frustrated that my loan application keeps getting delayed.,Frustrated,Synthetic evaluation example,Angry,0.9508779048919678,Frustrated,0.6312543153762817
+This is unacceptable! Return my money immediately.,Angry,Synthetic evaluation example,Angry,0.9259337782859802,Frustrated,0.7089954018592834
+I am extremely angry about these hidden bank charges.,Angry,Synthetic evaluation example,Angry,0.9871628880500793,Angry,0.8455027937889099
+How can I download my bank statement?,Neutral,Synthetic evaluation example,Neutral,0.33757615089416504,Neutral,0.3958265781402588
+Your bank has made another mistake and I am furious.,Angry,Synthetic evaluation example,Angry,0.9833463430404663,Angry,0.8186963200569153
+I have contacted support five times and nothing has changed.,Frustrated,Synthetic evaluation example,Neutral,0.523277997970581,Frustrated,0.5456658005714417
+What documents are required for a personal loan?,Neutral,Synthetic evaluation example,Neutral,0.8734654784202576,Neutral,0.4063975512981415
+I am tired of trying to complete my KYC again and again.,Frustrated,Synthetic evaluation example,Frustrated,0.8655996918678284,Frustrated,0.37229904532432556
+How can I open a fixed deposit account?,Neutral,Synthetic evaluation example,Neutral,0.42286479473114014,Confused,0.4433358311653137
+I am fed up with waiting for my refund.,Frustrated,Synthetic evaluation example,Frustrated,0.8277402520179749,Frustrated,0.5241965055465698
+I am worried about the unknown transaction in my account.,Anxious,Synthetic evaluation example,Anxious,0.9888124465942383,Anxious,0.5500133037567139
+I am really worried about missing my loan payment.,Anxious,Synthetic evaluation example,Anxious,0.9705040454864502,Anxious,0.5429304838180542
+I cannot understand how my loan interest is calculated.,Confused,Synthetic evaluation example,Confused,0.6548858284950256,Confused,0.9176844954490662
+This repeated login problem is really frustrating.,Frustrated,Synthetic evaluation example,Frustrated,0.39984357357025146,Frustrated,0.7344161868095398
+I am scared someone might steal my savings.,Anxious,Synthetic evaluation example,Anxious,0.9942792654037476,Anxious,0.8940945863723755

@@ -1,0 +1,67 @@
+clean_query,occurrences,unique_labels,sentiment_labels,average_agreement,majority_tie,conflicting_labels
+can i get an education loan for my child?,5,5,"Angry, Anxious, Frustrated, Neutral, Urgent",0.2,True,True
+i applied for a business loan 3 weeks ago and heard nothing,5,3,"Angry, Anxious, Urgent",0.4,True,True
+i can't complete video kyc — the link keeps failing,5,2,"Frustrated, Neutral",0.8,False,True
+i can't link my aadhaar due to name mismatch,5,3,"Anxious, Confused, Urgent",0.6,False,True
+i can't see my recent transactions in the app,5,3,"Anxious, Frustrated, Neutral",0.4,True,True
+i forgot my atm pin and can't reset it online,5,4,"Confused, Frustrated, Neutral, Urgent",0.4,False,True
+"i found a duplicate charge of ₹1,500 on my statement",1,1,Neutral,1.0,False,False
+"i found a duplicate charge of ₹2,000 on my statement",1,1,Urgent,1.0,False,False
+"i found a duplicate charge of ₹25,000 on my statement",1,1,Frustrated,1.0,False,False
+"i found a duplicate charge of ₹7,500 on my statement",1,1,Urgent,1.0,False,False
+i found a duplicate charge of ₹999 on my statement,1,1,Anxious,1.0,False,False
+"i got a message that ₹1,500 was debited but i didn't shop",1,1,Angry,1.0,False,False
+"i got a message that ₹15,000 was debited but i didn't shop",1,1,Neutral,1.0,False,False
+"i got a message that ₹25,000 was debited but i didn't shop",1,1,Confused,1.0,False,False
+"i got a message that ₹3,500 was debited but i didn't shop",1,1,Confused,1.0,False,False
+"i got a message that ₹7,500 was debited but i didn't shop",1,1,Urgent,1.0,False,False
+i need to close my account but there are pending charges,5,4,"Angry, Anxious, Confused, Frustrated",0.4,False,True
+i need to update my mobile number for kyc,5,4,"Anxious, Frustrated, Neutral, Urgent",0.4,False,True
+"i never signed up for this subscription but ₹25,000 is charged monthly",1,1,Frustrated,1.0,False,False
+"i never signed up for this subscription but ₹5,000 is charged monthly",1,1,Urgent,1.0,False,False
+i never signed up for this subscription but ₹500 is charged monthly,1,1,Angry,1.0,False,False
+i never signed up for this subscription but ₹999 is charged monthly,2,2,"Angry, Confused",0.5,True,True
+i received an otp but never requested it,5,4,"Angry, Frustrated, Neutral, Urgent",0.4,False,True
+"i see a transaction of ₹25,000 i didn't make on 24-dec-2023",1,1,Neutral,1.0,False,False
+"i see a transaction of ₹25,000 i didn't make on 24-jan-2023",1,1,Frustrated,1.0,False,False
+i see a transaction of ₹500 i didn't make on 16-sep-2023,1,1,Neutral,1.0,False,False
+i see a transaction of ₹999 i didn't make on 16-may-2023,1,1,Confused,1.0,False,False
+i see a transaction of ₹999 i didn't make on 25-apr-2023,1,1,Urgent,1.0,False,False
+i updated my address but kyc is still showing old address,5,3,"Confused, Neutral, Urgent",0.4,True,True
+i want to add my wife as a joint account holder,5,4,"Angry, Anxious, Frustrated, Neutral",0.4,False,True
+i want to foreclose my car loan,5,4,"Anxious, Confused, Neutral, Urgent",0.4,False,True
+i want to restructure my loan due to job loss,5,4,"Anxious, Confused, Frustrated, Neutral",0.4,False,True
+i'm unable to login to my net banking account,5,3,"Angry, Anxious, Confused",0.6,False,True
+interest rate on my loan seems higher than agreed,5,3,"Angry, Anxious, Neutral",0.6,False,True
+multiple small transactions from my account i don't recognize,5,3,"Anxious, Frustrated, Neutral",0.4,True,True
+my account is frozen because of kyc but i submitted documents,5,4,"Angry, Anxious, Confused, Urgent",0.4,False,True
+my account is showing negative balance but i didn't overdraw,5,2,"Confused, Urgent",0.8,False,True
+"my card was charged ₹15,000 by an unknown merchant",1,1,Angry,1.0,False,False
+"my card was charged ₹25,000 by an unknown merchant",1,1,Anxious,1.0,False,False
+my card was charged ₹500 by an unknown merchant,2,2,"Confused, Frustrated",0.5,True,True
+my card was charged ₹999 by an unknown merchant,1,1,Frustrated,1.0,False,False
+my cheque was returned even though i had sufficient balance,5,2,"Confused, Neutral",0.8,False,True
+my company account kyc documents were submitted but account is still restricted,5,4,"Anxious, Frustrated, Neutral, Urgent",0.4,False,True
+my emi was deducted twice this month,5,4,"Anxious, Confused, Frustrated, Urgent",0.4,False,True
+my fixed deposit matured but amount not credited,5,4,"Angry, Frustrated, Neutral, Urgent",0.4,False,True
+my loan top-up request has been pending for 2 weeks,5,4,"Angry, Anxious, Confused, Frustrated",0.4,False,True
+my nri account kyc is expiring next month,5,4,"Angry, Anxious, Confused, Urgent",0.4,False,True
+my pan verification is failing on net banking,5,4,"Angry, Anxious, Confused, Neutral",0.4,False,True
+my personal loan was approved but i haven't received the amount,5,3,"Anxious, Frustrated, Urgent",0.6,False,True
+my salary credit is delayed by 3 days,5,3,"Angry, Anxious, Neutral",0.6,False,True
+my upi id was used to transfer money without my consent,5,3,"Angry, Confused, Urgent",0.4,True,True
+someone used my credit card online without my knowledge,5,3,"Angry, Anxious, Confused",0.4,True,True
+"there's an atm withdrawal of ₹15,000 from hyderabad but i'm in chandigarh",1,1,Neutral,1.0,False,False
+"there's an atm withdrawal of ₹2,000 from hyderabad but i'm in jaipur",1,1,Urgent,1.0,False,False
+"there's an atm withdrawal of ₹5,000 from bangalore but i'm in ahmedabad",1,1,Confused,1.0,False,False
+there's an atm withdrawal of ₹500 from hyderabad but i'm in ahmedabad,1,1,Angry,1.0,False,False
+"there's an atm withdrawal of ₹7,500 from hyderabad but i'm in chandigarh",1,1,Neutral,1.0,False,False
+what is the status of my home loan application #tkt128276?,1,1,Neutral,1.0,False,False
+what is the status of my home loan application #tkt497519?,1,1,Anxious,1.0,False,False
+what is the status of my home loan application #tkt593152?,1,1,Urgent,1.0,False,False
+what is the status of my home loan application #tkt904150?,1,1,Anxious,1.0,False,False
+what is the status of my home loan application #tkt979995?,1,1,Confused,1.0,False,False
+why is my account marked as dormant?,5,4,"Angry, Anxious, Frustrated, Urgent",0.4,False,True
+why is my kyc showing as incomplete even after aadhaar update?,5,3,"Angry, Confused, Frustrated",0.6,False,True
+why was my loan application rejected?,5,3,"Anxious, Confused, Urgent",0.4,True,True
+why was my neft transfer delayed?,5,3,"Anxious, Confused, Urgent",0.6,False,True

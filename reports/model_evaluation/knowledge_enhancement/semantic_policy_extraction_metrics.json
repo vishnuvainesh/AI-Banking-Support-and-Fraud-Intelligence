@@ -1,0 +1,20 @@
+{
+    "original_chunks": 32,
+    "extracted_records": 120,
+    "parent_chunk_coverage": 1.0,
+    "source_content_verification": 1.0,
+    "average_words_per_record": 11.033333333333333,
+    "category_distribution": {
+        "Loan": 35,
+        "Fraud/Unauthorized": 33,
+        "KYC": 29,
+        "Refund/Dispute": 23
+    },
+    "audience_distribution": {
+        "Customer-facing": 70,
+        "Mixed audience": 32,
+        "Internal staff": 18
+    },
+    "audience_review_required": true,
+    "original_index_modified": false
+}

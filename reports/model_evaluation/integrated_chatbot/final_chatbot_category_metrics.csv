@@ -1,0 +1,5 @@
+﻿category,questions,mean_semantic_similarity,mean_response_time,fallback_rate,citation_coverage,hit_at_3
+Account Access,3,0.389,0.1466,1.0,0.0,
+Fraud,6,0.6092,1.7341,0.1667,0.8333,0.6667
+KYC,5,0.5782,2.1647,0.0,1.0,1.0
+Loan,6,0.6841,0.7721,0.1667,0.8333,1.0

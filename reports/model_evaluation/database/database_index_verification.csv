@@ -1,0 +1,9 @@
+﻿index_name,table_name,indexed_columns
+idx_interactions_created,chat_interactions,created_at
+idx_interactions_intent,chat_interactions,predicted_intent
+idx_interactions_risk,chat_interactions,risk_level
+idx_interactions_session_created,chat_interactions,"session_id, created_at"
+idx_feedback_interaction,feedback,interaction_id
+idx_fraud_prediction,fraud_assessments,fraud_prediction
+idx_actions_interaction,recommended_actions,interaction_id
+idx_sources_chunk,retrieved_sources,chunk_id

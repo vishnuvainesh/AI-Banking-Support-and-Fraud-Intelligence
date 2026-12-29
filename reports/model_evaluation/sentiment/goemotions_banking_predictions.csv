@@ -1,0 +1,67 @@
+query_text,refined_urgency,predicted_emotion,emotion_score,prediction_status
+Can I get an education loan for my child?,Low,Unclear,0.22869645059108734,Needs review
+I applied for a business loan 3 weeks ago and heard nothing,Medium,Frustrated,0.5051403045654297,Pretrained prediction - unverified
+I can't complete video KYC — the link keeps failing,Medium,Frustrated,0.4827536344528198,Pretrained prediction - unverified
+I can't link my Aadhaar due to name mismatch,Medium,Frustrated,0.6067871451377869,Pretrained prediction - unverified
+I can't see my recent transactions in the app,Medium,Neutral,0.8039070963859558,Pretrained prediction - unverified
+I forgot my ATM PIN and can't reset it online,Medium,Neutral,0.4233303666114807,Pretrained prediction - unverified
+"I found a duplicate charge of ₹1,500 on my statement",Low,Neutral,0.930463433265686,Pretrained prediction - unverified
+"I found a duplicate charge of ₹2,000 on my statement",Low,Neutral,0.9225455522537231,Pretrained prediction - unverified
+"I found a duplicate charge of ₹25,000 on my statement",Low,Neutral,0.9276294708251953,Pretrained prediction - unverified
+"I found a duplicate charge of ₹7,500 on my statement",Low,Neutral,0.9318190813064575,Pretrained prediction - unverified
+I found a duplicate charge of ₹999 on my statement,Low,Neutral,0.9342558979988098,Pretrained prediction - unverified
+"I got a message that ₹1,500 was debited but I didn't shop",Critical,Neutral,0.5883879661560059,Pretrained prediction - unverified
+"I got a message that ₹15,000 was debited but I didn't shop",Critical,Neutral,0.5466199517250061,Pretrained prediction - unverified
+"I got a message that ₹25,000 was debited but I didn't shop",Critical,Neutral,0.5511475801467896,Pretrained prediction - unverified
+"I got a message that ₹3,500 was debited but I didn't shop",Critical,Neutral,0.5797309875488281,Pretrained prediction - unverified
+"I got a message that ₹7,500 was debited but I didn't shop",Critical,Neutral,0.5700374841690063,Pretrained prediction - unverified
+I need to close my account but there are pending charges,Medium,Neutral,0.7113332152366638,Pretrained prediction - unverified
+I need to update my mobile number for KYC,Low,Neutral,0.8831685781478882,Pretrained prediction - unverified
+"I never signed up for this subscription but ₹25,000 is charged monthly",High,Frustrated,0.5848127007484436,Pretrained prediction - unverified
+"I never signed up for this subscription but ₹5,000 is charged monthly",High,Frustrated,0.5920509099960327,Pretrained prediction - unverified
+I never signed up for this subscription but ₹500 is charged monthly,High,Frustrated,0.6192936897277832,Pretrained prediction - unverified
+I never signed up for this subscription but ₹999 is charged monthly,High,Frustrated,0.6151536703109741,Pretrained prediction - unverified
+I received an OTP but never requested it,High,Neutral,0.8342841863632202,Pretrained prediction - unverified
+"I see a transaction of ₹25,000 I didn't make on 24-Dec-2023",Critical,Neutral,0.7878998517990112,Pretrained prediction - unverified
+"I see a transaction of ₹25,000 I didn't make on 24-Jan-2023",Critical,Neutral,0.8096626400947571,Pretrained prediction - unverified
+I see a transaction of ₹500 I didn't make on 16-Sep-2023,Critical,Neutral,0.7999215722084045,Pretrained prediction - unverified
+I see a transaction of ₹999 I didn't make on 16-May-2023,Critical,Neutral,0.8158206343650818,Pretrained prediction - unverified
+I see a transaction of ₹999 I didn't make on 25-Apr-2023,Critical,Neutral,0.7927365303039551,Pretrained prediction - unverified
+I updated my address but KYC is still showing old address,Low,Neutral,0.7792431116104126,Pretrained prediction - unverified
+I want to add my wife as a joint account holder,Low,Unclear,0.2262694090604782,Needs review
+I want to foreclose my car loan,Low,Neutral,0.3850589990615845,Pretrained prediction - unverified
+I want to restructure my loan due to job loss,Low,Unclear,0.13360260426998138,Needs review
+I'm unable to login to my net banking account,Medium,Frustrated,0.49796009063720703,Pretrained prediction - unverified
+Interest rate on my loan seems higher than agreed,Medium,Neutral,0.44478991627693176,Pretrained prediction - unverified
+Multiple small transactions from my account I don't recognize,High,Confused,0.4409143924713135,Pretrained prediction - unverified
+My account is frozen because of KYC but I submitted documents,Low,Neutral,0.9282799959182739,Pretrained prediction - unverified
+My account is showing negative balance but I didn't overdraw,High,Frustrated,0.33562687039375305,Pretrained prediction - unverified
+"My card was charged ₹15,000 by an unknown merchant",Critical,Neutral,0.8852103352546692,Pretrained prediction - unverified
+"My card was charged ₹25,000 by an unknown merchant",Critical,Neutral,0.8900243043899536,Pretrained prediction - unverified
+My card was charged ₹500 by an unknown merchant,Critical,Neutral,0.8792830109596252,Pretrained prediction - unverified
+My card was charged ₹999 by an unknown merchant,Critical,Neutral,0.8764954209327698,Pretrained prediction - unverified
+My cheque was returned even though I had sufficient balance,Low,Neutral,0.7116681933403015,Pretrained prediction - unverified
+My company account KYC documents were submitted but account is still restricted,Low,Neutral,0.89427649974823,Pretrained prediction - unverified
+My EMI was deducted twice this month,Medium,Neutral,0.6580648422241211,Pretrained prediction - unverified
+My fixed deposit matured but amount not credited,Medium,Neutral,0.8695469498634338,Pretrained prediction - unverified
+My loan top-up request has been pending for 2 weeks,Medium,Neutral,0.8974901437759399,Pretrained prediction - unverified
+My NRI account KYC is expiring next month,Low,Neutral,0.9576402902603149,Pretrained prediction - unverified
+My PAN verification is failing on net banking,Low,Frustrated,0.6921648979187012,Pretrained prediction - unverified
+My personal loan was approved but I haven't received the amount,Low,Neutral,0.416235089302063,Pretrained prediction - unverified
+My salary credit is delayed by 3 days,Medium,Frustrated,0.5255197286605835,Pretrained prediction - unverified
+My UPI ID was used to transfer money without my consent,Critical,Neutral,0.9277593493461609,Pretrained prediction - unverified
+Someone used my credit card online without my knowledge,Critical,Neutral,0.914317786693573,Pretrained prediction - unverified
+"There's an ATM withdrawal of ₹15,000 from Hyderabad but I'm in Chandigarh",Critical,Neutral,0.941011369228363,Pretrained prediction - unverified
+"There's an ATM withdrawal of ₹2,000 from Hyderabad but I'm in Jaipur",Critical,Neutral,0.938271701335907,Pretrained prediction - unverified
+"There's an ATM withdrawal of ₹5,000 from Bangalore but I'm in Ahmedabad",Critical,Neutral,0.9317319989204407,Pretrained prediction - unverified
+There's an ATM withdrawal of ₹500 from Hyderabad but I'm in Ahmedabad,Critical,Neutral,0.9371458292007446,Pretrained prediction - unverified
+"There's an ATM withdrawal of ₹7,500 from Hyderabad but I'm in Chandigarh",Critical,Neutral,0.9405170679092407,Pretrained prediction - unverified
+What is the status of my home loan application #TKT128276?,Low,Neutral,0.29319867491722107,Pretrained prediction - unverified
+What is the status of my home loan application #TKT497519?,Low,Neutral,0.29205459356307983,Pretrained prediction - unverified
+What is the status of my home loan application #TKT593152?,Low,Neutral,0.29318490624427795,Pretrained prediction - unverified
+What is the status of my home loan application #TKT904150?,Low,Neutral,0.2871430218219757,Pretrained prediction - unverified
+What is the status of my home loan application #TKT979995?,Low,Neutral,0.28750085830688477,Pretrained prediction - unverified
+Why is my account marked as dormant?,Low,Confused,0.5127211213111877,Pretrained prediction - unverified
+Why is my KYC showing as incomplete even after Aadhaar update?,Low,Confused,0.6034731268882751,Pretrained prediction - unverified
+Why was my loan application rejected?,Low,Frustrated,0.3750804662704468,Pretrained prediction - unverified
+Why was my NEFT transfer delayed?,Medium,Confused,0.3676534593105316,Pretrained prediction - unverified

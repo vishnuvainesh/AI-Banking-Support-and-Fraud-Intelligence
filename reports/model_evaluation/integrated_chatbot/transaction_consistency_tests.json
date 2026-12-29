@@ -1,0 +1,318 @@
+[
+    {
+        "test_name": "Missing transaction information",
+        "passed": true,
+        "result": {
+            "query": "Please check whether this transaction is suspicious.",
+            "predicted_intent": "Fraud/Unauthorized",
+            "knowledge_route": "Fraud/Unauthorized",
+            "emotion": "Neutral",
+            "emotion_score": 0.8513,
+            "risk_level": "Medium",
+            "urgency": "Priority",
+            "escalation": "Senior agent review",
+            "risk_reason": "Insufficient information; review required",
+            "response": "I cannot determine whether this transaction is suspicious without the required transaction information.\n\nPlease provide the following fictional transaction details using the transaction analysis input:\n- Transaction amount in INR\n- Transaction hour (0-23)\n- Day of the week\n\nDo not provide account numbers, card numbers, OTPs or passwords.",
+            "response_type": "Transaction information required",
+            "customer_actions": [
+                "Provide additional non-sensitive details about the banking issue.",
+                "Contact verified official banking support if further assistance is required."
+            ],
+            "staff_actions": [
+                "Route the case for senior agent review.",
+                "Clarify the customer's request.",
+                "Identify the applicable banking policy.",
+                "Route the request to the appropriate department."
+            ],
+            "transaction_analysis": null,
+            "transaction_analysis_status": "Not requested",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "chunk_id": "CHUNK_0005",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "5. RISK CLASSIFICATION",
+                    "similarity_score": 0.4212
+                },
+                {
+                    "chunk_id": "CHUNK_0006",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES",
+                    "similarity_score": 0.4065
+                },
+                {
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "similarity_score": 0.4041
+                }
+            ],
+            "historical_cases": [
+                {
+                    "rank": 1,
+                    "case_id": "CASE_0002",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "I see a transaction of ₹500 I didn't make on 16-Sep-2023",
+                    "historical_resolutions": [
+                        "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT131244). Refund initiated within 7-10 working days after investigation."
+                    ],
+                    "similarity_score": 0.6029,
+                    "ticket_count": 1
+                },
+                {
+                    "rank": 2,
+                    "case_id": "CASE_0001",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "I see a transaction of ₹999 I didn't make on 25-Apr-2023",
+                    "historical_resolutions": [
+                        "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT126225). Refund initiated within 7-10 working days after investigation."
+                    ],
+                    "similarity_score": 0.5993,
+                    "ticket_count": 1
+                }
+            ],
+            "fallback_used": true,
+            "fallback_reason": "Structured transaction inputs unavailable",
+            "validation_passed": null,
+            "component_timings_ms": {
+                "intent_ms": 95.5725,
+                "sentiment_ms": 64.4383,
+                "risk_ms": 0.5387,
+                "retrieval_ms": 92.9836,
+                "response_ms": 0.2549
+            },
+            "total_response_time_seconds": 0.2538,
+            "requires_review": true,
+            "automatic_action": false,
+            "deployment": "Local demonstration prototype"
+        }
+    },
+    {
+        "test_name": "Suspicious transaction",
+        "passed": true,
+        "result": {
+            "query": "Please check whether this transaction is suspicious.",
+            "predicted_intent": "Fraud/Unauthorized",
+            "knowledge_route": "Fraud/Unauthorized",
+            "emotion": "Neutral",
+            "emotion_score": 0.8513,
+            "risk_level": "High",
+            "urgency": "Immediate",
+            "escalation": "Immediate escalation",
+            "risk_reason": "Insufficient information; review required",
+            "response": "Transaction fraud assessment completed using the trained detection model.\n\nTransaction amount: ₹41,478.01\nTransaction hour: 02:00\nDay: Sunday\nModel fraud score: 0.999939\nDecision threshold: 0.95\nModel prediction: Suspected Fraud\nCombined risk: High\n\nThe model has flagged this transaction for further investigation. This does not establish that fraud has actually occurred.\n\nVerify the transaction through official banking channels and report it immediately if you do not recognize it.\n\nThe model score is not a calibrated probability of fraud.\nNo banking operation has been performed.",
+            "response_type": "Model-based transaction assessment",
+            "customer_actions": [
+                "Provide additional non-sensitive details about the banking issue.",
+                "Contact verified official banking support if further assistance is required.",
+                "Verify the transaction through official banking channels. Report it immediately if you do not recognize it."
+            ],
+            "staff_actions": [
+                "Immediately refer the flagged transaction for authorized fraud investigation.",
+                "Route the case for senior agent review.",
+                "Clarify the customer's request.",
+                "Identify the applicable banking policy.",
+                "Route the request to the appropriate department."
+            ],
+            "transaction_analysis": {
+                "transaction_features": {
+                    "amount_inr": 41478.01,
+                    "hour_of_day": 2,
+                    "day_of_week": "Sunday"
+                },
+                "fraud_score": 0.999939,
+                "classification_threshold": 0.95,
+                "fraud_prediction": 1,
+                "prediction_label": "Suspected Fraud",
+                "amount_rule_prediction": 1,
+                "model_rule_agreement": true,
+                "inference_time_ms": 8.9388,
+                "model_name": "Gradient Boosting Classifier",
+                "score_calibrated": false,
+                "automatic_action": false
+            },
+            "transaction_analysis_status": "Completed",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "chunk_id": "CHUNK_0005",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "5. RISK CLASSIFICATION",
+                    "similarity_score": 0.4212
+                },
+                {
+                    "chunk_id": "CHUNK_0006",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES",
+                    "similarity_score": 0.4065
+                },
+                {
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "similarity_score": 0.4041
+                }
+            ],
+            "historical_cases": [
+                {
+                    "rank": 1,
+                    "case_id": "CASE_0002",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "I see a transaction of ₹500 I didn't make on 16-Sep-2023",
+                    "historical_resolutions": [
+                        "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT131244). Refund initiated within 7-10 working days after investigation."
+                    ],
+                    "similarity_score": 0.6029,
+                    "ticket_count": 1
+                },
+                {
+                    "rank": 2,
+                    "case_id": "CASE_0001",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "I see a transaction of ₹999 I didn't make on 25-Apr-2023",
+                    "historical_resolutions": [
+                        "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT126225). Refund initiated within 7-10 working days after investigation."
+                    ],
+                    "similarity_score": 0.5993,
+                    "ticket_count": 1
+                }
+            ],
+            "fallback_used": false,
+            "fallback_reason": null,
+            "validation_passed": null,
+            "component_timings_ms": {
+                "intent_ms": 95.4776,
+                "sentiment_ms": 100.7641,
+                "risk_ms": 14.2159,
+                "retrieval_ms": 99.3914,
+                "response_ms": 0.42
+            },
+            "total_response_time_seconds": 0.3103,
+            "requires_review": true,
+            "automatic_action": false,
+            "deployment": "Local demonstration prototype"
+        }
+    },
+    {
+        "test_name": "Transaction not flagged",
+        "passed": true,
+        "result": {
+            "query": "Please check whether this transaction is suspicious.",
+            "predicted_intent": "Fraud/Unauthorized",
+            "knowledge_route": "Fraud/Unauthorized",
+            "emotion": "Neutral",
+            "emotion_score": 0.8513,
+            "risk_level": "Medium",
+            "urgency": "Priority",
+            "escalation": "Senior agent review",
+            "risk_reason": "Insufficient information; review required",
+            "response": "Transaction fraud assessment completed using the trained detection model.\n\nTransaction amount: ₹7,553.61\nTransaction hour: 01:00\nDay: Sunday\nModel fraud score: 0.016266\nDecision threshold: 0.95\nModel prediction: Not Flagged\nCombined risk: Medium\n\nThe transaction was not flagged by the trained model. This does not guarantee that the transaction is legitimate or safe.\n\nThe model score is not a calibrated probability of fraud.\nNo banking operation has been performed.",
+            "response_type": "Model-based transaction assessment",
+            "customer_actions": [
+                "Provide additional non-sensitive details about the banking issue.",
+                "Contact verified official banking support if further assistance is required."
+            ],
+            "staff_actions": [
+                "Route the case for senior agent review.",
+                "Clarify the customer's request.",
+                "Identify the applicable banking policy.",
+                "Route the request to the appropriate department."
+            ],
+            "transaction_analysis": {
+                "transaction_features": {
+                    "amount_inr": 7553.61,
+                    "hour_of_day": 1,
+                    "day_of_week": "Sunday"
+                },
+                "fraud_score": 0.016266,
+                "classification_threshold": 0.95,
+                "fraud_prediction": 0,
+                "prediction_label": "Not Flagged",
+                "amount_rule_prediction": 0,
+                "model_rule_agreement": true,
+                "inference_time_ms": 12.0929,
+                "model_name": "Gradient Boosting Classifier",
+                "score_calibrated": false,
+                "automatic_action": false
+            },
+            "transaction_analysis_status": "Completed",
+            "cited_sources": [],
+            "retrieved_sources": [
+                {
+                    "chunk_id": "CHUNK_0005",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "5. RISK CLASSIFICATION",
+                    "similarity_score": 0.4212
+                },
+                {
+                    "chunk_id": "CHUNK_0006",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES",
+                    "similarity_score": 0.4065
+                },
+                {
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "similarity_score": 0.4041
+                }
+            ],
+            "historical_cases": [
+                {
+                    "rank": 1,
+                    "case_id": "CASE_0002",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "I see a transaction of ₹500 I didn't make on 16-Sep-2023",
+                    "historical_resolutions": [
+                        "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT131244). Refund initiated within 7-10 working days after investigation."
+                    ],
+                    "similarity_score": 0.6029,
+                    "ticket_count": 1
+                },
+                {
+                    "rank": 2,
+                    "case_id": "CASE_0001",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "I see a transaction of ₹999 I didn't make on 25-Apr-2023",
+                    "historical_resolutions": [
+                        "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT126225). Refund initiated within 7-10 working days after investigation."
+                    ],
+                    "similarity_score": 0.5993,
+                    "ticket_count": 1
+                }
+            ],
+            "fallback_used": false,
+            "fallback_reason": null,
+            "validation_passed": null,
+            "component_timings_ms": {
+                "intent_ms": 98.5713,
+                "sentiment_ms": 100.8064,
+                "risk_ms": 15.0458,
+                "retrieval_ms": 56.5902,
+                "response_ms": 0.1462
+            },
+            "total_response_time_seconds": 0.2712,
+            "requires_review": true,
+            "automatic_action": false,
+            "deployment": "Local demonstration prototype"
+        }
+    }
+]

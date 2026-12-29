@@ -1,0 +1,2 @@
+﻿total_chunks,embedding_dimension,normalized,dtype,average_vector_norm,generation_time_seconds,device
+32,768,True,float32,1.0,1.3873,cuda

@@ -1,0 +1,234 @@
+[
+    {
+        "name": "banking_intent_classifier",
+        "type": "component",
+        "available": true
+    },
+    {
+        "name": "banking_sentiment_predictor",
+        "type": "component",
+        "available": true
+    },
+    {
+        "name": "banking_retriever",
+        "type": "component",
+        "available": true
+    },
+    {
+        "name": "banking_risk_assessor",
+        "type": "component",
+        "available": true
+    },
+    {
+        "name": "banking_response_generator",
+        "type": "component",
+        "available": true
+    },
+    {
+        "name": "shared_embedding_model",
+        "type": "component",
+        "available": true
+    },
+    {
+        "name": "determine_knowledge_route",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query, intent, risk_result)",
+        "dependencies": [
+            "fraud_policy_category",
+            "intent_policy_mapping",
+            "kyc_policy_category",
+            "loan_policy_category",
+            "refund_policy_category",
+            "refund_query_patterns"
+        ]
+    },
+    {
+        "name": "retrieve_intent_aware_knowledge",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query, intent=None, risk_result=None, policy_top_k=3, case_top_k=2)",
+        "dependencies": [
+            "banking_intent_classifier",
+            "banking_retriever",
+            "banking_risk_assessor",
+            "determine_knowledge_route",
+            "refund_query_patterns",
+            "time",
+            "total_case_vectors",
+            "total_policy_vectors"
+        ]
+    },
+    {
+        "name": "retrieve_corrected_knowledge",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query, intent=None, risk_result=None)",
+        "dependencies": [
+            "banking_intent_classifier",
+            "banking_retriever",
+            "banking_risk_assessor",
+            "copy",
+            "original_knowledge_retrieval",
+            "re"
+        ]
+    },
+    {
+        "name": "build_policy_generation_context",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(retrieval_result)",
+        "dependencies": [
+            "banking_response_generator"
+        ]
+    },
+    {
+        "name": "validate_improved_response",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(response, policy_results, finish_reason='stop')",
+        "dependencies": [
+            "re",
+            "unsafe_response_patterns"
+        ]
+    },
+    {
+        "name": "build_safe_fallback",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query, retrieval_result, risk_result, reason)",
+        "dependencies": []
+    },
+    {
+        "name": "is_account_specific_status",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query)",
+        "dependencies": []
+    },
+    {
+        "name": "extract_policy_answer",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query, retrieval_result)",
+        "dependencies": [
+            "evidence_rules",
+            "re"
+        ]
+    },
+    {
+        "name": "build_grounded_fraud_response",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(retrieval_result, risk_result)",
+        "dependencies": [
+            "re"
+        ]
+    },
+    {
+        "name": "generate_structured_candidate",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query, retrieval_result)",
+        "dependencies": [
+            "SERVER_URL",
+            "active_model_id",
+            "build_policy_generation_context",
+            "json",
+            "requests",
+            "time",
+            "validate_improved_response"
+        ]
+    },
+    {
+        "name": "build_customer_policy_context",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(retrieval_result)",
+        "dependencies": [
+            "copy",
+            "internal_evidence_patterns"
+        ]
+    },
+    {
+        "name": "generate_customer_structured_response",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query, retrieval_result)",
+        "dependencies": [
+            "build_customer_policy_context",
+            "generate_structured_candidate"
+        ]
+    },
+    {
+        "name": "_original_integrated_response",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query, intent, risk_result, retrieval_result)",
+        "dependencies": [
+            "build_grounded_fraud_response",
+            "build_safe_fallback",
+            "extract_policy_answer",
+            "generate_customer_structured_response",
+            "is_account_specific_status",
+            "re",
+            "validate_improved_response"
+        ]
+    },
+    {
+        "name": "is_transaction_assessment_request",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query)",
+        "dependencies": []
+    },
+    {
+        "name": "build_transaction_assessment_response",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(risk_result)",
+        "dependencies": []
+    },
+    {
+        "name": "generate_integrated_response",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query, intent, risk_result, retrieval_result)",
+        "dependencies": [
+            "_original_integrated_response",
+            "build_transaction_assessment_response",
+            "is_transaction_assessment_request"
+        ]
+    },
+    {
+        "name": "integrated_banking_chatbot",
+        "type": "function",
+        "available": true,
+        "source_available": true,
+        "signature": "(query, transaction=None)",
+        "dependencies": [
+            "banking_intent_classifier",
+            "banking_risk_assessor",
+            "banking_sentiment_predictor",
+            "generate_integrated_response",
+            "retrieve_corrected_knowledge",
+            "time"
+        ]
+    }
+]

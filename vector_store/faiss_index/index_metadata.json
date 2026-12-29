@@ -1,0 +1,13 @@
+{
+    "index_type": "IndexFlatIP",
+    "similarity_metric": "cosine",
+    "faiss_metric": "inner_product",
+    "embedding_model": "all-mpnet-base-v2",
+    "embedding_model_path": "models\\intent_classification\\mpnet_embedding_model",
+    "embedding_dimension": 768,
+    "total_vectors": 32,
+    "normalized_embeddings": true,
+    "max_sequence_length": 128,
+    "index_file": "banking_policy.index",
+    "chunk_metadata_file": "chunk_metadata.json"
+}

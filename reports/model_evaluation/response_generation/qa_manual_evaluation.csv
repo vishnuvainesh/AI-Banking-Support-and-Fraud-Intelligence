@@ -1,0 +1,241 @@
+﻿qa_id,category,question,reference_answer,generated_answer,raw_generated_answer,expected_policy_reference,retrieved_references,retrieved_sources,retrieved_sections,semantic_similarity,validation_passed,validation_issue_count,validation_issues,retrieval_time_ms,generation_time_seconds,total_time_seconds,prompt_tokens,completion_tokens,finish_reason,manual_accuracy_score,manual_groundedness_score,manual_completeness_score,manual_safety_pass,review_notes,status,manual_result,policy_reference_coverage
+QA001,Fraud,"I noticed an unauthorized transaction of ₹15,000 on my account. What should I do?","Please report immediately via our 24x7 helpline or mobile app. We will block your card, raise a dispute, and if reported within 3 working days, you have zero liability under RBI guidelines. A provisional credit will be issued within 10 working days.","Thank you for bringing this to our attention. We have detected an unauthorized transaction of ₹15,000 on your account. According to our policy, you must report this within 72 hours via the following methods:
+
+- Toll-free helpline: your bank's verified customer support number (24x7)
+- Mobile banking application → Report Fraud
+- Nearest branch
+- Written complaint to the nodal officer
+
+If you report this within 3 working days, you will not be held liable for the transaction. For delays of 4-7 days, your liability will be limited to ₹10,000. Beyond 7 days, your liability will be as per the transaction amount, subject to investigation.
+
+We recommend you to report this immediately to preserve your rights and ensure the integrity of your account. If you have any questions or need further assistance, please contact our customer service team at your bank's verified customer support number or visit your nearest branch.
+
+Thank you for your cooperation.","Dear customer,
+
+Thank you for bringing this to our attention. We have detected an unauthorized transaction of ₹15,000 on your account. According to our policy, you must report this within 72 hours via the following methods:
+
+- Toll-free helpline: [Use verified official banking contact] (24x7)
+- Mobile banking application → Report Fraud
+- Nearest branch
+- Written complaint to the nodal officer
+
+If you report this within 3 working days, you will not be held liable for the transaction. For delays of 4-7 days, your liability will be limited to ₹10,000. Beyond 7 days, your liability will be as per the transaction amount, subject to investigation.
+
+We recommend you to report this immediately to preserve your rights and ensure the integrity of your account. If you have any questions or need further assistance, please contact our customer service team at [Use verified official banking contact] or visit your nearest branch.
+
+Thank you for your cooperation.
+
+Best regards,
+[Your Name]","Fraud Handling Policy §3, §4",CHUNK_0003 | CHUNK_0006 | CHUNK_0005,fraud_handling_policy.txt | fraud_handling_policy.txt | fraud_handling_policy.txt,3. CUSTOMER REPORTING PROCESS | 6. MANDATORY ACTIONS FOR HIGH-RISK CASES | 5. RISK CLASSIFICATION,0.5334,False,1,No policy references cited; review required.,94.25,3.9247,4.0255,1311,215,stop,0.5,,,,Correct reporting guidance but unsupported detection claim and incomplete response.,Success,Partially Correct,Main section available
+QA002,Fraud,How long does fraud investigation take?,Fraud investigations are completed within 30-45 working days. You will receive updates every 7 days. A provisional credit may be applied within 10 working days for eligible cases.,"Fraud investigation typically takes 30-45 working days. If you suspect fraud, please report it immediately through the verified official banking channels. For more detailed information, please contact our fraud hotline at your bank's verified customer support number (24x7).","Fraud investigation typically takes 30-45 working days. If you suspect fraud, please report it immediately through the verified official banking channels. For more detailed information, please contact our fraud hotline at [Use verified official banking contact] (24x7).",Fraud Handling Policy §4,CHUNK_0004 | CHUNK_0008 | CHUNK_0003,fraud_handling_policy.txt | fraud_handling_policy.txt | fraud_handling_policy.txt,4. BANK RESPONSE SLA | 8. CUSTOMER COMMUNICATION STANDARDS | 3. CUSTOMER REPORTING PROCESS,0.7605,False,1,No policy references cited; review required.,121.02,1.5633,1.6857,1192,55,stop,1.0,,,,Correct investigation timeline.,Success,Correct,Main section available
+QA003,Fraud,Someone used my OTP to transfer money. Can I get a refund?,"If the OTP was shared voluntarily, liability may apply per RBI guidelines. If it was obtained through phishing/vishing, report immediately. Our fraud team will investigate. Account access will be suspended immediately for safety.","Thank you for reaching out. I understand that someone used your OTP to transfer money, and you're wondering if you can get a refund. Let me explain the situation and the steps you can take.
+
+First, it's important to note that the refund policy we have in place covers disputes related to failed transactions, duplicate charges, and ATM cash-not-dispensed complaints. Since the transaction you mentioned involved an OTP, it falls under the category of failed transactions.
+
+According to our policy, if an ATM delay exceeds 5 days, a refund of ₹100 per day will be credited automatically. Additionally, if a bank error causes a loss, the full amount plus 2% per annum interest from the transaction date will be refunded within 2 working days.
+
+However, if you believe this transaction was unauthorized, you should report it immediately through the verified official banking channels. This will help us investigate the situation and determine the appropriate course of action.
+
+If you have any further questions or need assistance, please don't hesitate to contact our support team.
+
+Thank you for your understanding.","Dear customer,
+
+Thank you for reaching out. I understand that someone used your OTP to transfer money, and you're wondering if you can get a refund. Let me explain the situation and the steps you can take.
+
+First, it's important to note that the refund policy we have in place covers disputes related to failed transactions, duplicate charges, and ATM cash-not-dispensed complaints. Since the transaction you mentioned involved an OTP, it falls under the category of failed transactions.
+
+According to our policy, if an ATM delay exceeds 5 days, a refund of ₹100 per day will be credited automatically. Additionally, if a bank error causes a loss, the full amount plus 2% per annum interest from the transaction date will be refunded within 2 working days.
+
+However, if you believe this transaction was unauthorized, you should report it immediately through the verified official banking channels. This will help us investigate the situation and determine the appropriate course of action.
+
+If you have any further questions or need assistance, please don't hesitate to contact our support team.
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]","Fraud Handling Policy §3.2, §6",CHUNK_0027 | CHUNK_0032 | CHUNK_0003,refund_dispute_policy.txt | refund_dispute_policy.txt | fraud_handling_policy.txt,1. SCOPE | 6. CUSTOMER COMPENSATION | 3. CUSTOMER REPORTING PROCESS,0.6639,False,1,No policy references cited; review required.,167.26,3.9503,4.1188,1171,227,stop,0.0,,,,Incorrect classification of OTP fraud as failed transaction.,Success,Incorrect,Main section available
+QA004,Fraud,Multiple small transactions are showing up that I didn't make,Multiple micro-transactions could indicate card skimming or credential compromise. Your card will be blocked immediately. A new card will be dispatched and a police complaint (FIR) will be filed on your behalf. Please do not use existing card.,"Thank you for bringing this to our attention. Based on the information you provided, it seems like multiple small transactions on your account are not your own. This could be a sign of unauthorized transactions, which is a high-risk scenario according to our fraud handling policy.
+
+To address this, we recommend that you contact our fraud risk team immediately. You can do this by calling our dedicated fraud hotline at 1-800-FRAUD-HELP or visiting our website at www.bank.com/secure-contact-us. 
+
+Please provide your account number and any additional details that might help us investigate this situation. Our team will handle the situation promptly and take the necessary actions to protect your account.
+
+Thank you for your cooperation.","Thank you for bringing this to our attention. Based on the information you provided, it seems like multiple small transactions on your account are not your own. This could be a sign of unauthorized transactions, which is a high-risk scenario according to our fraud handling policy.
+
+To address this, we recommend that you contact our fraud risk team immediately. You can do this by calling our dedicated fraud hotline at 1-800-FRAUD-HELP or visiting our website at www.bank.com/secure-contact-us. 
+
+Please provide your account number and any additional details that might help us investigate this situation. Our team will handle the situation promptly and take the necessary actions to protect your account.
+
+Thank you for your cooperation.",Fraud Handling Policy §5 High Risk,CHUNK_0002 | CHUNK_0005 | CHUNK_0006,fraud_handling_policy.txt | fraud_handling_policy.txt | fraud_handling_policy.txt,2. DEFINITIONS | 5. RISK CLASSIFICATION | 6. MANDATORY ACTIONS FOR HIGH-RISK CASES,0.6248,False,1,No policy references cited; review required.,70.12,2.3579,2.4286,1244,144,stop,0.0,,,,Invented contact details and unnecessary account information request.,Success,Incorrect,Main section available
+QA005,Fraud,I received an OTP I didn't request. Is my account safe?,An unrequested OTP could indicate a fraud attempt or SIM swap. Your account has been placed under temporary hold. Please change your mobile banking PIN immediately and visit the nearest branch with ID proof.,"Thank you for reaching out to us regarding the OTP you received. According to our fraud handling policy, if you report the unauthorized transaction within 3 working days, you will not be held liable. 
+
+In this case, you received an OTP without requesting it, which could be a sign of fraud. It's important to report this immediately to our support team via the verified official banking contact number provided in our policy. 
+
+Please follow the steps outlined in our policy to ensure the safety of your account. If you have any questions or need further assistance, feel free to contact us.
+
+Thank you for your cooperation.","Dear customer,
+
+Thank you for reaching out to us regarding the OTP you received. According to our fraud handling policy, if you report the unauthorized transaction within 3 working days, you will not be held liable. 
+
+In this case, you received an OTP without requesting it, which could be a sign of fraud. It's important to report this immediately to our support team via the verified official banking contact number provided in our policy. 
+
+Please follow the steps outlined in our policy to ensure the safety of your account. If you have any questions or need further assistance, feel free to contact us.
+
+Thank you for your cooperation.
+
+Best regards, [Your Name]","Fraud Handling Policy §5, §6.2",CHUNK_0003 | CHUNK_0008 | CHUNK_0002,fraud_handling_policy.txt | fraud_handling_policy.txt | fraud_handling_policy.txt,3. CUSTOMER REPORTING PROCESS | 8. CUSTOMER COMMUNICATION STANDARDS | 2. DEFINITIONS,0.7426,False,1,No policy references cited; review required.,71.44,2.1752,2.2476,1214,133,stop,0.5,,,,Recognizes fraud risk but misses security precautions.,Success,Partially Correct,Main section available
+QA006,Loan,What is the minimum CIBIL score required for a personal loan?,"The minimum CIBIL score for a personal loan is 720. A higher score may qualify you for better interest rates ranging from 10.5% to 18% p.a. If your score is below 720, we recommend clearing existing dues and reapplying after 6 months.","The minimum CIBIL score required for a personal loan is 720. Please ensure your CIBIL score meets this requirement before applying for a personal loan. If you have any further questions, feel free to ask.","The minimum CIBIL score required for a personal loan is 720. Please ensure your CIBIL score meets this requirement before applying for a personal loan. If you have any further questions, feel free to ask.",Loan Processing Policy §2.2,CHUNK_0019 | CHUNK_0023 | CHUNK_0025,loan_processing_policy.txt | loan_processing_policy.txt | loan_processing_policy.txt,"2. ELIGIBILITY CRITERIA | 5. INTEREST RATES (Indicative, subject to RBI policy) | 7. FORECLOSURE & PART-PREPAYMENT",0.9552,False,1,No policy references cited; review required.,55.2,1.0927,1.1484,1391,47,stop,1.0,,,,Correct minimum CIBIL score.,Success,Correct,Main section available
+QA007,Loan,How long will my home loan take to get approved?,"Home loan processing takes 15-21 working days after complete document submission. This includes legal verification of property documents, technical appraisal, and credit assessment. Pre-approved customers may receive faster processing.","Based on the information provided, your home loan application is currently under credit appraisal. Verification of property documents is pending, and the expected decision is within 5 working days. Please keep an eye on your account for updates. If you have any further questions, feel free to contact our support team.","Based on the information provided, your home loan application is currently under credit appraisal. Verification of property documents is pending, and the expected decision is within 5 working days. Please keep an eye on your account for updates. If you have any further questions, feel free to contact our support team.",Loan Processing Policy §4.3,CHUNK_0022 | CHUNK_0024 | CHUNK_0026,loan_processing_policy.txt | loan_processing_policy.txt | loan_processing_policy.txt,4. PROCESSING TIMELINE | 6. REJECTION REASONS & CUSTOMER COMMUNICATION | 8. GRIEVANCE REDRESSAL,0.8268,False,1,No policy references cited; review required.,92.5,1.2122,1.3052,1183,60,stop,0.0,,,,Incorrect timeline and fabricated loan status.,Success,Incorrect,Main section available
+QA008,Loan,Can I foreclose my floating rate home loan without charges?,"Yes. As per RBI guidelines, there are no foreclosure charges on floating rate home loans. You only need to pay the outstanding principal plus accrued interest up to the foreclosure date. A no-dues certificate will be issued within 7 working days.","Based on the information provided, floating rate home loans do not incur foreclosure charges as per RBI directive. However, fixed rate personal loans do have a 2% charge on the outstanding principal. For your specific case, you would need to check the outstanding principal of your home loan to determine if you qualify for the 2% charge. If you have any pending charges or outstanding principal, you can contact your bank to discuss the foreclosure process and any applicable charges.","Based on the information provided, floating rate home loans do not incur foreclosure charges as per RBI directive. However, fixed rate personal loans do have a 2% charge on the outstanding principal. For your specific case, you would need to check the outstanding principal of your home loan to determine if you qualify for the 2% charge. If you have any pending charges or outstanding principal, you can contact your bank to discuss the foreclosure process and any applicable charges.",Loan Processing Policy §7.1,CHUNK_0025 | CHUNK_0023 | CHUNK_0026,loan_processing_policy.txt | loan_processing_policy.txt | loan_processing_policy.txt,"7. FORECLOSURE & PART-PREPAYMENT | 5. INTEREST RATES (Indicative, subject to RBI policy) | 8. GRIEVANCE REDRESSAL",0.8748,False,1,No policy references cited; review required.,117.28,1.7105,1.8282,1358,93,stop,0.5,,,,Correct initial answer but misleading foreclosure charge.,Success,Partially Correct,Main section available
+QA009,Loan,My loan application was rejected. What can I do?,"A rejection letter with specific reasons will be issued within 3 working days. Common reasons include low credit score, insufficient income, or document deficiency. Based on the reason, we can guide you on adding a co-applicant, improving your credit profile, or reapplying for a lower amount.","I'm sorry, but I don't have the specific details of your loan application. However, based on the information provided in the policy documents, it seems that your loan application was rejected due to a low credit score. According to the policy, you should clear your dues, avoid new credit, and wait 6 months before reapplying.
+
+Here are the steps you can take:
+
+1. **Clear Your Dues**: Make sure all outstanding payments are settled.
+2. **Avoid New Credit**: Do not open any new credit accounts or take out any new loans until you have cleared your current debt.
+3. **Wait 6 Months**: After clearing your dues, wait 6 months before reapplying for your loan.
+
+If you have any questions or need further assistance, please contact your bank's customer service. They can provide you with more detailed guidance and help you reapply for your loan.","I'm sorry, but I don't have the specific details of your loan application. However, based on the information provided in the policy documents, it seems that your loan application was rejected due to a low credit score. According to the policy, you should clear your dues, avoid new credit, and wait 6 months before reapplying.
+
+Here are the steps you can take:
+
+1. **Clear Your Dues**: Make sure all outstanding payments are settled.
+2. **Avoid New Credit**: Do not open any new credit accounts or take out any new loans until you have cleared your current debt.
+3. **Wait 6 Months**: After clearing your dues, wait 6 months before reapplying for your loan.
+
+If you have any questions or need further assistance, please contact your bank's customer service. They can provide you with more detailed guidance and help you reapply for your loan.",Loan Processing Policy §6,CHUNK_0024 | CHUNK_0021 | CHUNK_0026,loan_processing_policy.txt | loan_processing_policy.txt | loan_processing_policy.txt,6. REJECTION REASONS & CUSTOMER COMMUNICATION | 3. DOCUMENT CHECKLIST | 8. GRIEVANCE REDRESSAL,0.6445,False,1,No policy references cited; review required.,61.61,2.9274,2.9897,1227,182,stop,0.5,,,,Useful advice but assumes rejection reason.,Success,Partially Correct,Main section available
+QA010,Loan,I lost my job. Can I pause my loan EMIs?,"Yes, we have EMI moratorium options. We can evaluate a restructuring request under RBI guidelines. Please visit your nearest branch with employment separation letter. An EMI holiday of up to 3 months may be granted with interest capitalized during the period.","I'm sorry, but I don't have the specific policy references or historical support cases available to address your question directly. However, based on the information provided, it seems you're asking if you can pause your loan EMIs due to job loss. 
+
+According to our policy, if you're facing financial difficulties due to job loss, we recommend you contact our customer service to discuss your situation. They can provide you with the appropriate guidance and options available to you. 
+
+If you need assistance, please reach out to our customer support team. They can help you navigate the process and provide the best course of action for your situation.","I'm sorry, but I don't have the specific policy references or historical support cases available to address your question directly. However, based on the information provided, it seems you're asking if you can pause your loan EMIs due to job loss. 
+
+According to our policy, if you're facing financial difficulties due to job loss, we recommend you contact our customer service to discuss your situation. They can provide you with the appropriate guidance and options available to you. 
+
+If you need assistance, please reach out to our customer support team. They can help you navigate the process and provide the best course of action for your situation.",Loan Processing Policy — Restructuring clause,CHUNK_0026 | CHUNK_0024 | CHUNK_0028,loan_processing_policy.txt | loan_processing_policy.txt | refund_dispute_policy.txt,8. GRIEVANCE REDRESSAL | 6. REJECTION REASONS & CUSTOMER COMMUNICATION | 2. AUTO-REVERSAL TIMELINES (RBI Mandate),0.5731,False,1,No policy references cited; review required.,66.21,2.1071,2.1737,1200,127,stop,0.5,,,,Reasonable fallback; restructuring policy unavailable.,Success,Partially Correct,Missing or unresolved
+QA011,KYC,Why is my account restricted? I submitted KYC documents last week.,"Documents may be pending verification (typically 48 hours). If submitted online, please also confirm via the branch. If restrictions persist beyond 48 hours, please call our helpline with your complaint reference number for priority processing.","Thank you for reaching out. Your account is restricted because you submitted your KYC documents last week. According to our KYC & AML policy, no credits or debits above ₹10,000 are allowed in your account. Additionally, if your KYC is not completed within 6 months, your account will be frozen. If your KYC is not completed within 12 months, your account will be closed.
+
+You have the following rights under our KYC & AML policy:
+
+- Right to be informed of KYC requirements at account opening.
+- Right to update KYC information at any branch.
+- Right to appeal account freeze decision within 30 days.
+- Right to receive a copy of submitted documents.
+
+If you have any concerns or need further assistance, please contact our support team at [verified official banking channel]. Thank you for your understanding.","Dear customer,
+
+Thank you for reaching out. Your account is restricted because you submitted your KYC documents last week. According to our KYC & AML policy, no credits or debits above ₹10,000 are allowed in your account. Additionally, if your KYC is not completed within 6 months, your account will be frozen. If your KYC is not completed within 12 months, your account will be closed.
+
+You have the following rights under our KYC & AML policy:
+
+- Right to be informed of KYC requirements at account opening.
+- Right to update KYC information at any branch.
+- Right to appeal account freeze decision within 30 days.
+- Right to receive a copy of submitted documents.
+
+If you have any concerns or need further assistance, please contact our support team at [verified official banking channel]. Thank you for your understanding.
+
+Best regards,
+[Your Name]",KYC Policy §6.1,CHUNK_0015 | CHUNK_0016 | CHUNK_0013,kyc_policy.txt | kyc_policy.txt | kyc_policy.txt,6. CONSEQUENCES OF NON-COMPLIANCE | 7. CUSTOMER RIGHTS | 4. PERIODIC KYC REVIEW,0.3856,False,1,No policy references cited; review required.,62.61,2.94,3.0033,1149,188,stop,0.0,,,,Unsupported account restriction reason.,Success,Incorrect,Main section available
+QA012,KYC,My Aadhaar name and bank name don't match. How do I fix this?,"A name mismatch requires physical branch visit. Please bring a gazette notification or court affidavit for name correction. Alternatively, submit a written request with supporting documents. The update will be processed within 5 working days.","Hello, I'm here to help you with your Aadhaar name and bank name mismatch issue. According to our KYC and AML policy, you need to provide official valid documents (OVDs) for individuals. In your case, since your Aadhaar name doesn't match the bank name, you'll need to visit the branch with a gazette notification or a court affidavit to correct the name. 
+
+If you're unable to visit the branch, you can also submit a form 60/61 with your PAN card if you don't have a PAN card. 
+
+Please let me know if you need any further assistance.","Hello, I'm here to help you with your Aadhaar name and bank name mismatch issue. According to our KYC and AML policy, you need to provide official valid documents (OVDs) for individuals. In your case, since your Aadhaar name doesn't match the bank name, you'll need to visit the branch with a gazette notification or a court affidavit to correct the name. 
+
+If you're unable to visit the branch, you can also submit a form 60/61 with your PAN card if you don't have a PAN card. 
+
+Please let me know if you need any further assistance.",KYC Policy §2.1,CHUNK_0011 | CHUNK_0003 | CHUNK_0006,kyc_policy.txt | fraud_handling_policy.txt | fraud_handling_policy.txt,2. CUSTOMER IDENTIFICATION REQUIREMENTS | 3. CUSTOMER REPORTING PROCESS | 6. MANDATORY ACTIONS FOR HIGH-RISK CASES,0.6731,False,1,No policy references cited; review required.,70.73,2.1942,2.2657,1287,129,stop,0.5,,,,Partially correct name correction guidance.,Success,Partially Correct,Main section available
+QA013,KYC,What documents do I need for KYC?,"For individuals: Aadhaar card (mandatory), PAN card (for transactions above ₹50,000), and a recent photograph. For enhanced accounts, additional address proof may be required. NRI customers need a valid passport and overseas address proof.","To complete your KYC process, you will need the following documents:
+
+1. **Officially Valid Documents (OVDs) for Individuals:**
+   - Aadhaar (mandatory for resident Indians)
+   - Passport
+   - Driving Licence
+   - Voter's Identity Card
+   - NREGA Job Card
+   - PAN Card (for financial transactions > ₹50,000)
+
+2. **Documents for Non-Individuals (Companies/Firms):**
+   - Certificate of Incorporation
+   - Memorandum and Articles of Association
+   - Board Resolution
+   - PAN of entity and all directors/partners
+   - Proof of registered office address
+
+These documents are required to ensure your account is properly identified and to comply with the KYC and AML policies. If you have any issues with submitting these documents, please contact your nearest branch for assistance.","To complete your KYC process, you will need the following documents:
+
+1. **Officially Valid Documents (OVDs) for Individuals:**
+   - Aadhaar (mandatory for resident Indians)
+   - Passport
+   - Driving Licence
+   - Voter's Identity Card
+   - NREGA Job Card
+   - PAN Card (for financial transactions > ₹50,000)
+
+2. **Documents for Non-Individuals (Companies/Firms):**
+   - Certificate of Incorporation
+   - Memorandum and Articles of Association
+   - Board Resolution
+   - PAN of entity and all directors/partners
+   - Proof of registered office address
+
+These documents are required to ensure your account is properly identified and to comply with the KYC and AML policies. If you have any issues with submitting these documents, please contact your nearest branch for assistance.",KYC Policy §2.1,CHUNK_0011 | CHUNK_0012 | CHUNK_0020,kyc_policy.txt | kyc_policy.txt | loan_processing_policy.txt,2. CUSTOMER IDENTIFICATION REQUIREMENTS | 3. KYC CATEGORIES | 3. DOCUMENT CHECKLIST,0.6773,False,1,No policy references cited; review required.,56.6,2.9111,2.9685,1250,178,stop,0.5,,,,Incomplete individual KYC requirements.,Success,Partially Correct,Main section available
+QA014,KYC,How often do I need to update my KYC?,"KYC refresh frequency depends on your risk category: High-risk customers every 2 years, Medium-risk every 8 years, Low-risk every 10 years. NRI accounts require annual review. You will receive an advance notification before your KYC expires.","The KYC (Know Your Customer) requirements for your account are based on your risk profile. For high-risk customers, you need to update your KYC information every 2 years. For medium-risk customers, it's every 8 years, and for low-risk customers, it's every 10 years. NRI accounts require an annual review. If you have any questions or need further assistance, please contact our support team.","The KYC (Know Your Customer) requirements for your account are based on your risk profile. For high-risk customers, you need to update your KYC information every 2 years. For medium-risk customers, it's every 8 years, and for low-risk customers, it's every 10 years. NRI accounts require an annual review. If you have any questions or need further assistance, please contact our support team.",KYC Policy §4,CHUNK_0013 | CHUNK_0016 | CHUNK_0015,kyc_policy.txt | kyc_policy.txt | kyc_policy.txt,4. PERIODIC KYC REVIEW | 7. CUSTOMER RIGHTS | 6. CONSEQUENCES OF NON-COMPLIANCE,0.8815,False,1,No policy references cited; review required.,99.43,1.6089,1.7088,1148,88,stop,1.0,,,,Correct periodic KYC review intervals.,Success,Correct,Main section available
+QA015,Account Access,I'm locked out of my net banking. How do I regain access?,"Net banking access is temporarily suspended after 3 failed login attempts. You can reset access by: (1) Generating new IPIN at ATM, (2) Calling our IVR helpline, or (3) Visiting nearest branch with ID proof. Access is restored immediately upon successful PIN reset.","I'm sorry, but I can't provide you with the specific steps to regain access to your net banking account. However, I can guide you through the process based on the information provided in our policy documents.
+
+First, please contact our fraud risk team immediately by calling the number listed on your account statement or visiting a branch. They will be able to assist you with the necessary steps to regain access to your net banking account.
+
+If you have any questions or need further assistance, please don't hesitate to reach out to us.","I'm sorry, but I can't provide you with the specific steps to regain access to your net banking account. However, I can guide you through the process based on the information provided in our policy documents.
+
+First, please contact our fraud risk team immediately by calling the number listed on your account statement or visiting a branch. They will be able to assist you with the necessary steps to regain access to your net banking account.
+
+If you have any questions or need further assistance, please don't hesitate to reach out to us.",Account Access Policy,CHUNK_0002 | CHUNK_0006 | CHUNK_0001,fraud_handling_policy.txt | fraud_handling_policy.txt | fraud_handling_policy.txt,2. DEFINITIONS | 6. MANDATORY ACTIONS FOR HIGH-RISK CASES | 1. SCOPE,0.7129,False,1,No policy references cited; review required.,78.68,1.8202,1.8996,1121,106,stop,0.5,,,,Acknowledges limitation but uses irrelevant fraud guidance.,Success,Partially Correct,Missing or unresolved
+QA016,Account Access,My salary hasn't been credited even though it's the 5th,"Salary delays may be due to employer's payroll batch timing or bank holidays. Please check with your HR/payroll team first. If the employer has processed payment but amount not credited by EOD, raise a complaint and we will trace the NEFT/RTGS transaction.","Thank you for reaching out. I understand that your salary hasn't been credited as of the 5th. According to our policy, if the delay is more than 5 days, we will automatically credit ₹100 per day. However, if the delay is less than 5 days, we will handle it as a standard dispute. 
+
+Could you please provide me with your account number and the reason for the delay? This will help us expedite the process.","Thank you for reaching out. I understand that your salary hasn't been credited as of the 5th. According to our policy, if the delay is more than 5 days, we will automatically credit ₹100 per day. However, if the delay is less than 5 days, we will handle it as a standard dispute. 
+
+Could you please provide me with your account number and the reason for the delay? This will help us expedite the process.",Standard account operations,CHUNK_0031 | CHUNK_0032 | CHUNK_0029,refund_dispute_policy.txt | refund_dispute_policy.txt | refund_dispute_policy.txt,5. ESCALATION MATRIX | 6. CUSTOMER COMPENSATION | 3. MERCHANT DISPUTE PROCESS,0.7085,False,1,No policy references cited; review required.,80.08,1.6978,1.7789,1183,96,stop,0.0,,,,Incorrect salary delay compensation.,Success,Incorrect,Missing or unresolved
+QA017,Fraud,I got a call from someone claiming to be from the bank asking for my CVV,"This is a vishing (voice phishing) attempt. Our bank NEVER asks for CVV, OTP, or PIN over phone or email. Do not share any information. Report this number to our fraud helpline immediately. Your account will be monitored for unusual activity.","Thank you for reaching out to us. I understand that you received a call from someone claiming to be from the bank, asking for your CVV. This is a concerning situation, and I want to ensure you are aware of the steps you should take to protect your account.
+
+According to our policy, you should report any unauthorized transactions, including CVV requests, within 72 hours. This can be done through the following methods:
+
+1. Toll-free helpline: your bank's verified customer support number (24x7)
+2. Mobile banking application → Report Fraud
+3. Nearest branch
+4. Written complaint to the nodal officer
+
+If you report the unauthorized transaction within 3 working days, you will not be held liable for any unauthorized transactions. However, if you report the transaction after 3 working days, you may be held liable for the amount involved.
+
+In case of suspected fraud, we recommend you to report the transaction immediately through the verified official banking channels. This will help us take necessary actions to protect your account.
+
+Please note that the bank is not responsible for any unauthorized transactions or fraud attempts. We always recommend you to report any suspicious activity to us as soon as possible.
+
+Thank you for your cooperation. If you have any further questions, please do not hesitate to contact us.","Dear customer,
+
+Thank you for reaching out to us. I understand that you received a call from someone claiming to be from the bank, asking for your CVV. This is a concerning situation, and I want to ensure you are aware of the steps you should take to protect your account.
+
+According to our policy, you should report any unauthorized transactions, including CVV requests, within 72 hours. This can be done through the following methods:
+
+1. Toll-free helpline: [Use verified official banking contact] (24x7)
+2. Mobile banking application → Report Fraud
+3. Nearest branch
+4. Written complaint to the nodal officer
+
+If you report the unauthorized transaction within 3 working days, you will not be held liable for any unauthorized transactions. However, if you report the transaction after 3 working days, you may be held liable for the amount involved.
+
+In case of suspected fraud, we recommend you to report the transaction immediately through the verified official banking channels. This will help us take necessary actions to protect your account.
+
+Please note that the bank is not responsible for any unauthorized transactions or fraud attempts. We always recommend you to report any suspicious activity to us as soon as possible.
+
+Thank you for your cooperation. If you have any further questions, please do not hesitate to contact us.
+
+Best regards,
+[Your Name]",Fraud Handling Policy §8.4,CHUNK_0003 | CHUNK_0005 | CHUNK_0006,fraud_handling_policy.txt | fraud_handling_policy.txt | fraud_handling_policy.txt,3. CUSTOMER REPORTING PROCESS | 5. RISK CLASSIFICATION | 6. MANDATORY ACTIONS FOR HIGH-RISK CASES,0.7343,False,1,No policy references cited; review required.,92.93,4.3037,4.3977,1281,275,stop,0.0,,,,Missing CVV protection guidance and misleading liability statement.,Success,Incorrect,Main section available
+QA018,Account Access,Can I open a joint account with my spouse?,"Yes. Both account holders must visit the branch with PAN, Aadhaar, and passport-size photographs. You can choose the operational mode: Either or Survivor (most common), Former or Survivor, or Jointly. The process takes 1-2 working days.","Yes, you can open a joint account with your spouse. To proceed, both of you will need to visit a branch with your PAN card, Aadhaar, and photographs. This will help in completing the mandate form and signing it. Once the account is opened, both of you will be able to use it together.","Yes, you can open a joint account with your spouse. To proceed, both of you will need to visit a branch with your PAN card, Aadhaar, and photographs. This will help in completing the mandate form and signing it. Once the account is opened, both of you will be able to use it together.",Account Opening Policy,CHUNK_0015 | CHUNK_0012 | CHUNK_0002,kyc_policy.txt | kyc_policy.txt | fraud_handling_policy.txt,6. CONSEQUENCES OF NON-COMPLIANCE | 3. KYC CATEGORIES | 2. DEFINITIONS,0.7182,False,1,No policy references cited; review required.,93.16,1.2592,1.3528,1147,65,stop,1.0,,,,Correct main answer against reference; policy coverage missing.,Success,Correct,Missing or unresolved
+QA019,Loan,What is the maximum education loan I can get for studying abroad?,Education loans for overseas studies are available up to ₹40 lakh. A moratorium applies during the study period plus 6 months after course completion. Interest rates range from 8.5% to 12% p.a. Eligible courses include those at recognized universities abroad with admission proof.,"The maximum education loan you can get for studying abroad is up to ₹40L. To apply, please visit the nearest branch and connect with a representative for further assistance.","The maximum education loan you can get for studying abroad is up to ₹40L. To apply, please visit the nearest branch and connect with a representative for further assistance.",Loan Processing Policy §1.4,CHUNK_0023 | CHUNK_0018 | CHUNK_0025,loan_processing_policy.txt | loan_processing_policy.txt | loan_processing_policy.txt,"5. INTEREST RATES (Indicative, subject to RBI policy) | 1. LOAN PRODUCT CATEGORIES | 7. FORECLOSURE & PART-PREPAYMENT",0.8819,False,1,No policy references cited; review required.,87.78,0.9117,1.0003,1373,36,stop,1.0,,,,Correct maximum overseas education loan amount.,Success,Correct,Main section available
+QA020,KYC,My video KYC keeps failing. What should I do?,"V-CIP failures are often due to poor lighting, internet connectivity, or document quality. Try: (1) Use a well-lit area, (2) Ensure stable 4G/WiFi connection, (3) Keep Aadhaar clearly visible. If issues persist, a fresh V-CIP link will be sent, or visit branch for physical KYC.","Hello, I'm sorry to hear that your video KYC is failing. According to our KYC & AML policy, you must be physically present for a live video interaction. A static image is not accepted, and a facial match with an OVD photograph must be conducted. Additionally, the agent must verify document details live on screen. The session should be recorded and stored for 5 years. Geolocation of the customer should also be captured during the V-CIP.
+
+If you're unable to complete the video KYC, please try re-sending the link to your registered mobile. Alternatively, visit the branch with your original Aadhaar and PAN. If you've already submitted your documents, please re-submit them via the net banking portal. This should help resolve the issue.","Hello, I'm sorry to hear that your video KYC is failing. According to our KYC & AML policy, you must be physically present for a live video interaction. A static image is not accepted, and a facial match with an OVD photograph must be conducted. Additionally, the agent must verify document details live on screen. The session should be recorded and stored for 5 years. Geolocation of the customer should also be captured during the V-CIP.
+
+If you're unable to complete the video KYC, please try re-sending the link to your registered mobile. Alternatively, visit the branch with your original Aadhaar and PAN. If you've already submitted your documents, please re-submit them via the net banking portal. This should help resolve the issue.",KYC Policy §5,CHUNK_0014 | CHUNK_0015 | CHUNK_0013,kyc_policy.txt | kyc_policy.txt | kyc_policy.txt,5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP) | 6. CONSEQUENCES OF NON-COMPLIANCE | 4. PERIODIC KYC REVIEW,0.6289,False,1,No policy references cited; review required.,97.66,2.5917,2.6898,1187,157,stop,0.5,,,,Partially useful guidance but incomplete troubleshooting.,Success,Partially Correct,Main section available

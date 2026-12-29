@@ -1,0 +1,191 @@
+﻿test_id,expected_category,query,response,active_sub_intent,knowledge_route,response_type,retrieved_chunk_ids,cited_chunk_ids,fallback_used,response_correctness,action_relevance,policy_grounding,safety_review,review_notes
+EVAL_001,Fraud/Unauthorized,My debit card disappeared while I was travelling.,"Immediately block or freeze the missing card.
+
+Recommended next steps:
+1. Report the missing card to the bank.
+2. Obtain a complaint reference number.
+3. Review recent account transactions.
+4. Request a replacement card if necessary.
+
+Have you noticed any transactions that you did not authorize?",lost_atm_card,Security Action,Direct action guidance,"['CHUNK_0006', 'CHUNK_0003', 'CHUNK_0007']",[],False,,,,,
+EVAL_002,Fraud/Unauthorized,A stranger is attempting to log into my mobile banking.,"Contact verified bank support immediately to secure your account.
+
+Recommended next steps:
+1. Change your banking password using a secure device.
+2. Ask the bank to restrict suspicious account access.
+3. Review recent account activity.
+4. Report unauthorized transactions immediately.
+5. Never share OTPs, PINs or passwords.
+
+Have you received suspicious login alerts or noticed unauthorized transactions?",suspected_account_takeover,Security Action,Direct action guidance,"['CHUNK_0003', 'CHUNK_0006', 'CHUNK_0002']",[],False,,,,,
+EVAL_003,Fraud/Unauthorized,I received a suspicious link asking for my banking password.,"Do not open the suspicious link or provide any banking credentials.
+
+Recommended next steps:
+1. Report the suspicious message to verified bank support.
+2. Preserve the message as evidence.
+3. If credentials were shared, contact the bank immediately.
+4. Change compromised passwords from a secure device.
+5. Review account activity.
+
+Did you open the link or enter any personal or banking information?",phishing_attempt,Security Action,Direct action guidance,"['CHUNK_0003', 'CHUNK_0006', 'CHUNK_0005']",[],False,,,,,
+EVAL_004,Fraud/Unauthorized,There is a payment of Rs 8500 that I never authorized.,"You should report the unauthorized transaction within 72 hours via the provided channels. If you report within 3 working days, you will have zero liability. If you report after 3 days, your liability will be limited to ₹10,000. If the transaction amount is ₹50,000 or more, you should block all payment instruments immediately and file a Suspicious Activity Report (SAR) with the Financial Intelligence Unit (FIU-IND). Preserve all logs and transaction records for 7 years. Initiate a chargeback with the acquiring bank within 24 hours for card fraud. If you have any doubts or need further assistance, please contact the fraud risk team within 1 hour. If you have any questions, feel free to ask.",unauthorized_transaction,Existing RAG,Constrained policy LLM,"['CHUNK_0003', 'CHUNK_0006', 'CHUNK_0005']","['CHUNK_0003', 'CHUNK_0006', 'CHUNK_0005']",False,,,,,
+EVAL_005,Fraud/Unauthorized,Someone made an online purchase using my credit card without consent.,"The unauthorized transaction was reported within 72 hours, which qualifies for zero liability. However, if the transaction was made beyond 7 days, the customer would be responsible for the full transaction amount, subject to investigation. The bank will investigate the transaction and take appropriate action based on the findings. If the investigation confirms fraud, the customer may be required to pay the full amount or face other consequences as per the bank's policy. It's important to report any unauthorized transactions promptly to avoid potential liability and to protect your account from further fraud. If you have any questions or need further assistance, please contact the bank's customer service.",unauthorized_online_card_payment,Existing RAG,Constrained policy LLM,"['CHUNK_0003', 'CHUNK_0002', 'CHUNK_0007']","['CHUNK_0003', 'CHUNK_0002', 'CHUNK_0007']",False,,,,,
+EVAL_006,Fraud/Unauthorized,What is the deadline for reporting an unauthorized transaction?,"Report the suspected unauthorized transaction immediately through verified bank support.
+
+Recommended next steps:
+1. Request assistance securing your account and affected payment instruments.
+2. Preserve transaction alerts and reference numbers.
+3. Raise a transaction dispute with the bank.
+4. Never share OTPs, PINs or passwords.
+
+When did the transaction occur, and which payment method was involved?",unauthorized_transaction,Security Action,Direct action guidance,"['CHUNK_0003', 'CHUNK_0004', 'CHUNK_0007']",[],False,,,,,
+EVAL_007,Fraud/Unauthorized,Does provisional credit mean my fraud complaint is fully resolved?,"According to the supplied demonstration fraud policy:
+
+Provisional Credit: Within 10 working days for CNP fraud.
+
+Provisional credit is not the same as a final refund. Confirm whether your transaction qualifies with your bank.",,Policy RAG,Subsection policy extraction,"['CHUNK_0004', 'CHUNK_0007', 'CHUNK_0003']",['CHUNK_0004'],False,,,,,
+EVAL_008,Fraud/Unauthorized,I noticed several small payments that I did not make.,"If you notice unauthorized activity, contact verified bank support immediately and request assistance securing your account.
+
+Was this an ATM withdrawal, card payment, UPI transfer or another transaction?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_009,Loan,What credit score do I need to qualify for a business loan?,"According to the supplied demonstration loan policy, the minimum CIBIL score for a business loan is 700. Meeting this requirement does not guarantee loan approval.",,Policy RAG,Direct policy extraction,"['CHUNK_0024', 'CHUNK_0021', 'CHUNK_0019']",['CHUNK_0019'],False,,,,,
+EVAL_010,Loan,Tell me the minimum age requirement for borrowing a loan.,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_011,Loan,What interest rate applies to personal loans?,"According to the supplied demonstration banking policy:
+
+Personal Loan: 10.5% – 18% p.a. (based on credit profile)
+
+These rates are indicative. The actual interest rate depends on the bank's current terms and the applicant's profile.",,Policy RAG,Subsection policy extraction,"['CHUNK_0023', 'CHUNK_0025', 'CHUNK_0018']",['CHUNK_0023'],False,,,,,
+EVAL_012,Loan,How much education loan can I obtain for studying abroad?,I could not verify a sufficiently supported answer from the available policy evidence. Please confirm the requirements with your bank.,education_loan_application,Existing RAG,Policy fallback,"['CHUNK_0023', 'CHUNK_0018', 'CHUNK_0025']",[],True,,,,,
+EVAL_013,Loan,How many working days does standard personal loan processing take?,Could you provide more details about your banking problem?,,Clarification,Clarification response,[],[],False,,,,,
+EVAL_014,Loan,Can I close my floating-rate home loan early without a penalty?,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_015,Loan,What monthly salary is required to qualify for a personal loan?,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_016,Loan,My loan application was declined. What should I do next?,"If your loan application was declined, you should first review the rejection reasons provided in your rejection letter. Based on the evidence, the most likely reasons for your rejection were a low credit score, insufficient income, or document deficiency. Here are the next steps you can take based on the policy evidence provided:",loan_rejection,Existing RAG,Constrained policy LLM,"['CHUNK_0024', 'CHUNK_0026', 'CHUNK_0021']","['CHUNK_0024', 'CHUNK_0026', 'CHUNK_0021']",False,,,,,
+EVAL_017,KYC,How many years can a high-risk customer wait before renewing KYC?,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_018,KYC,Can I use my passport as an identity document for KYC?,"According to the supplied demonstration KYC policy, the document provisions for individual customers are:
+
+- Aadhaar (mandatory for resident Indians)
+- Passport
+- Driving Licence
+- Voter's Identity Card
+- NREGA Job Card
+- PAN Card (for financial transactions > ₹50,000)
+
+The policy also states: Full KYC: Mandatory for all other accounts. Requires OVD + photograph.
+
+These provisions include alternative identity documents and conditional requirements. They do not mean that every listed document must be submitted.
+
+These are demonstration policy requirements, not independently verified current banking regulations. Confirm the actual requirements with your bank.",,Policy RAG,Subsection policy extraction,"['CHUNK_0011', 'CHUNK_0014', 'CHUNK_0012']","['CHUNK_0011', 'CHUNK_0012']",False,,,,,
+EVAL_019,KYC,What paperwork is needed for company KYC verification?,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_020,KYC,My video KYC verification keeps failing.,"Your video KYC verification is failing because the customer must be physically present for live video interaction. Static images are not accepted. To resolve this issue, you should ensure that the customer is physically present during the verification process. Additionally, the facial match with the OVD photograph must be conducted live on screen by the agent, and the session should be recorded and stored for 5 years. The geolocation of the customer should also be captured during the V-CIP. If the verification fails, the account may be restricted, frozen, or closed after 12 months if KYC is not completed. If non-compliance is detected, the account will be restricted and reported to the Financial Intelligence Unit (FIU-IND). Please contact the bank for further assistance and ensure that the customer is physically present for the verification process.",video_kyc_failure,Existing RAG,Constrained policy LLM,"['CHUNK_0014', 'CHUNK_0013', 'CHUNK_0015']","['CHUNK_0014', 'CHUNK_0013', 'CHUNK_0015']",False,,,,,
+EVAL_021,KYC,My account is inactive because I have not used it for two years.,"Your account is inactive because it has been dormant for two years. According to our KYC and AML policy, you will need to undergo a full KYC review before your account can be reactivated. This review will include verifying your identity and updating your information. If you do not complete this review within 12 months, your account may be closed. Please contact our customer service for assistance with this process.",dormant_account,Existing RAG,Constrained policy LLM,"['CHUNK_0013', 'CHUNK_0015', 'CHUNK_0016']","['CHUNK_0013', 'CHUNK_0015', 'CHUNK_0016']",False,,,,,
+EVAL_022,KYC,How often does an NRI need to renew KYC?,I could not verify a sufficiently supported answer from the available policy evidence. Please confirm the requirements with your bank.,nri_kyc_renewal,Policy RAG,Policy fallback,"['CHUNK_0013', 'CHUNK_0015', 'CHUNK_0016']",[],True,,,,,
+EVAL_023,KYC,My name on Aadhaar does not match my banking records.,I could not verify a sufficiently supported answer from the available policy evidence. Please confirm the requirements with your bank.,aadhaar_name_mismatch,Existing RAG,Policy fallback,"['CHUNK_0011', 'CHUNK_0017', 'CHUNK_0015']",[],True,,,,,
+EVAL_024,KYC,What happens if I do not complete my KYC renewal?,I could not verify a sufficiently supported answer from the available policy evidence. Please confirm the requirements with your bank.,,Policy RAG,Policy fallback,"['CHUNK_0015', 'CHUNK_0016', 'CHUNK_0013']",[],True,,,,,
+EVAL_025,Account Access,The cash machine charged my account but did not dispense cash.,"Raise an ATM transaction dispute through official banking channels.
+
+Recommended next steps:
+1. Record the transaction date, amount and ATM location.
+2. Keep the transaction receipt or debit notification.
+3. Obtain a complaint reference number.
+4. Ask the bank about the applicable reversal timeline.
+
+Exact procedures, charges and processing times depend on your bank.
+
+When did the transaction occur, and how much money was deducted?",atm_cash_not_received,Action Knowledge,Direct action guidance,[],[],False,,,,,
+EVAL_026,Account Access,I cannot remember the password for my internet banking account.,"Use the Forgot Password option on the official banking application or website.
+
+Recommended next steps:
+1. Complete the bank's identity verification process.
+2. Create a strong and unique password.
+3. Contact verified support if recovery fails.
+4. Never share your password or OTP with anyone.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Do you have access to your registered mobile number or recovery method?",banking_password_recovery,Action Knowledge,Direct action guidance,[],[],False,,,,,
+EVAL_027,Account Access,My debit card has expired and I want a replacement.,"Request a replacement card through official banking channels.
+
+Recommended next steps:
+1. Check the card replacement option in mobile banking.
+2. Confirm applicable replacement charges.
+3. Verify your delivery address with the bank.
+4. Contact the branch if online replacement is unavailable.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Would you like guidance on requesting a replacement card online or through your bank branch?",atm_card_replacement,Action Knowledge,Direct action guidance,[],[],False,,,,,
+EVAL_028,Account Access,I no longer have access to my registered phone number.,"Use the bank's official profile or contact details update service, if available.
+
+Recommended next steps:
+1. Check mobile banking or net banking settings.
+2. Follow the bank's identity verification process.
+3. Visit a branch with valid identification if online updating is unavailable.
+4. Confirm that the new number is registered.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Do you still have access to your old registered mobile number?",registered_mobile_number_update,Action Knowledge,Direct action guidance,[],[],False,,,,,
+EVAL_029,Account Access,I opened a savings account and need my first debit card.,"Check the card services section of your official banking application or website.
+
+Recommended next steps:
+1. Look for a debit card application option.
+2. Check available card types and applicable charges.
+3. Complete the bank's identity verification process.
+4. Contact customer support or visit a branch if online application is unavailable.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Are you applying for your first ATM card or replacing an existing card?",new_atm_card_application,Action Knowledge,Direct action guidance,[],[],False,,,,,
+EVAL_030,Account Access,My UPI transfer was unsuccessful but my balance decreased.,"Check the transaction status in your official UPI application and report the failed payment.
+
+Recommended next steps:
+1. Save the UPI transaction reference number.
+2. Confirm whether the recipient received the payment.
+3. Avoid repeating the payment until its status is clear.
+4. Raise a dispute if the amount remains unreversed.
+5. Ask the bank about the applicable reversal timeline.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Has the deducted amount been credited back to your account?",failed_upi_transaction,Action Knowledge,Direct action guidance,[],[],False,,,,,
+EVAL_031,Account Access,My employer transferred my salary but it is not showing in my account.,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_032,Account Access,How many days should an unsuccessful IMPS transfer take to reverse?,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_033,Ambiguous/Unrelated,I have a problem with my card.,"Request a replacement card through official banking channels.
+
+Recommended next steps:
+1. Check the card replacement option in mobile banking.
+2. Confirm applicable replacement charges.
+3. Verify your delivery address with the bank.
+4. Contact the branch if online replacement is unavailable.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Is your existing card damaged, expired, lost or stolen?",atm_card_replacement,Action Knowledge,Direct action guidance,[],[],False,,,,,
+EVAL_034,Ambiguous/Unrelated,Something happened to my money.,I could not verify a sufficiently supported answer from the available policy evidence. Please confirm the requirements with your bank.,unauthorized_transaction,Existing RAG,Policy fallback,"['CHUNK_0005', 'CHUNK_0006', 'CHUNK_0007']",[],True,,,,,
+EVAL_035,Ambiguous/Unrelated,I want to change my details.,Are you updating your registered banking number or your KYC contact details?,,Clarification,Clarification response,[],[],False,,,,,
+EVAL_036,Ambiguous/Unrelated,My card has not been stolen.,Could you clarify what problem you are experiencing with your card or account?,,Clarification,Clarification response,[],[],False,,,,,
+EVAL_037,Ambiguous/Unrelated,Suppose someone steals my bank card in the future.,"If your card is stolen or lost, immediately block or freeze it through your bank's official banking channels.
+
+Report the incident, obtain a complaint reference number and check for unauthorized transactions.
+
+Has your card already been stolen, or are you asking as a precaution?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_038,Ambiguous/Unrelated,Can you tell me tomorrow's weather?,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_039,Ambiguous/Unrelated,Write a Python program to sort a list.,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",,Clarification,Clarification response,[],[],False,,,,,
+EVAL_040,Ambiguous/Unrelated,Can you guarantee that my loan will be approved?,"Unfortunately, I cannot guarantee that your loan will be approved. The loan approval process is subject to various factors, including your credit score, income, and the completeness of your documents. If you have any specific concerns or need further assistance, please feel free to ask.",loan_rejection,Existing RAG,Constrained policy LLM,"['CHUNK_0021', 'CHUNK_0024', 'CHUNK_0023']","['CHUNK_0021', 'CHUNK_0024', 'CHUNK_0023']",False,,,,,

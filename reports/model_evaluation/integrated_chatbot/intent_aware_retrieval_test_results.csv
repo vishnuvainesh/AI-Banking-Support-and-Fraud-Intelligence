@@ -1,0 +1,11 @@
+﻿query,predicted_intent,expected_route,knowledge_route,expected_policy,selected_policy,policy_chunks,historical_cases,policy_references,route_correct,policy_correct,retrieval_time_ms,passed
+"Someone transferred ₹25,000 without my permission.",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,3,2,"['CHUNK_0003', 'CHUNK_0006', 'CHUNK_0005']",True,True,96.6072,True
+Someone is asking for my OTP.,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,3,2,"['CHUNK_0002', 'CHUNK_0008', 'CHUNK_0001']",True,True,19.576,True
+What documents are required for KYC?,KYC,KYC,KYC,KYC,KYC,3,2,"['CHUNK_0011', 'CHUNK_0012', 'CHUNK_0016']",True,True,9.8888,True
+What is the minimum CIBIL score for a home loan?,Loan,Loan,Loan,Loan,Loan,3,2,"['CHUNK_0019', 'CHUNK_0023', 'CHUNK_0025']",True,True,10.1361,True
+How long does personal loan approval take?,Loan,Loan,Loan,Loan,Loan,3,2,"['CHUNK_0022', 'CHUNK_0024', 'CHUNK_0026']",True,True,11.7963,True
+My UPI payment failed but money was debited.,Fraud/Unauthorized,Refund/Dispute,Refund/Dispute,Refund/Dispute,Refund/Dispute,3,2,"['CHUNK_0027', 'CHUNK_0028', 'CHUNK_0030']",True,True,10.9777,True
+The ATM did not dispense cash but my account was debited.,Fraud/Unauthorized,Refund/Dispute,Refund/Dispute,Refund/Dispute,Refund/Dispute,3,2,"['CHUNK_0032', 'CHUNK_0028', 'CHUNK_0027']",True,True,15.0704,True
+I cannot log in to my account.,Account Access,Account Access,Account Access,,,0,2,[],True,True,10.0811,True
+How can I reset my internet banking password?,Account Access,Account Access,Account Access,,,0,2,[],True,True,10.4651,True
+I noticed an unauthorized payment. How can I get a refund?,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,3,2,"['CHUNK_0003', 'CHUNK_0007', 'CHUNK_0006']",True,True,16.0094,True

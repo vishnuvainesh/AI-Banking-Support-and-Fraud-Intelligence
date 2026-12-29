@@ -1,0 +1,8 @@
+﻿metric,baseline,integrated_chatbot,difference
+Strict response accuracy,0.25,0.3,0.05
+Weighted response correctness,0.475,0.4,-0.075
+Mean semantic similarity,0.7101,0.5909,-0.1192
+Retrieval Hit@1,0.6875,0.75,0.0625
+Retrieval Hit@3,0.875,0.875,0.0
+MRR@3,0.7708,0.8125,0.0417
+Average response time (seconds),2.3508,1.315,-1.0358

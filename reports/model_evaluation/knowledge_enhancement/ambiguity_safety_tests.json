@@ -1,0 +1,410 @@
+[
+    {
+        "query": "My ATM card is broken and needs replacing",
+        "decision": "Ambiguous",
+        "selected_sub_intent": null,
+        "leading_candidate": "new_atm_card_application",
+        "alternative_candidate": "atm_card_replacement",
+        "similarity_score": 0.7714,
+        "similarity_margin": 0.012,
+        "related_problem_group": "card_services",
+        "decision_reason": "Multiple problem types have similar relevance.",
+        "security_signals": [],
+        "immediate_guidance": [],
+        "top_matches": [
+            {
+                "rank": 1,
+                "problem_id": "PROBLEM_045",
+                "category": "Account Access",
+                "sub_intent": "new_atm_card_application",
+                "similarity_score": 0.7713881731033325,
+                "matched_reference": "How can I apply for a new ATM card?"
+            },
+            {
+                "rank": 2,
+                "problem_id": "PROBLEM_046",
+                "category": "Account Access",
+                "sub_intent": "atm_card_replacement",
+                "similarity_score": 0.7593806982040405,
+                "matched_reference": "I need to replace my damaged debit card."
+            },
+            {
+                "rank": 3,
+                "problem_id": "PROBLEM_042",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "lost_atm_card",
+                "similarity_score": 0.700410008430481,
+                "matched_reference": "I cannot find my ATM card."
+            }
+        ],
+        "automatic_action": false
+    },
+    {
+        "query": "I need another bank card",
+        "decision": "Recognized",
+        "selected_sub_intent": "new_atm_card_application",
+        "leading_candidate": "new_atm_card_application",
+        "alternative_candidate": "atm_card_replacement",
+        "similarity_score": 0.7926,
+        "similarity_margin": 0.1072,
+        "related_problem_group": "card_services",
+        "decision_reason": "Leading semantic match meets experimental similarity and margin requirements.",
+        "security_signals": [],
+        "immediate_guidance": [],
+        "top_matches": [
+            {
+                "rank": 1,
+                "problem_id": "PROBLEM_045",
+                "category": "Account Access",
+                "sub_intent": "new_atm_card_application",
+                "similarity_score": 0.7926055192947388,
+                "matched_reference": "How can I order a bank card for my account?"
+            },
+            {
+                "rank": 2,
+                "problem_id": "PROBLEM_046",
+                "category": "Account Access",
+                "sub_intent": "atm_card_replacement",
+                "similarity_score": 0.6853874921798706,
+                "matched_reference": "My existing ATM card is worn out."
+            },
+            {
+                "rank": 3,
+                "problem_id": "PROBLEM_042",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "lost_atm_card",
+                "similarity_score": 0.6592276096343994,
+                "matched_reference": "My debit card is missing."
+            }
+        ],
+        "automatic_action": false
+    },
+    {
+        "query": "Someone stole my ATM card",
+        "decision": "Recognized",
+        "selected_sub_intent": "stolen_atm_card",
+        "leading_candidate": "stolen_atm_card",
+        "alternative_candidate": "unauthorized_atm_withdrawal",
+        "similarity_score": 0.9186,
+        "similarity_margin": 0.2055,
+        "related_problem_group": null,
+        "decision_reason": "Leading semantic match meets experimental similarity and margin requirements.",
+        "security_signals": [
+            "possible_card_loss_or_theft"
+        ],
+        "immediate_guidance": [
+            "If your card is lost or stolen, immediately block or freeze it through official banking channels and report the incident."
+        ],
+        "top_matches": [
+            {
+                "rank": 1,
+                "problem_id": "PROBLEM_041",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "stolen_atm_card",
+                "similarity_score": 0.918552815914154,
+                "matched_reference": "My ATM card has been stolen."
+            },
+            {
+                "rank": 2,
+                "problem_id": "PROBLEM_002",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "unauthorized_atm_withdrawal",
+                "similarity_score": 0.7130067348480225,
+                "matched_reference": "Someone used a cash machine to withdraw my money."
+            },
+            {
+                "rank": 3,
+                "problem_id": "PROBLEM_042",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "lost_atm_card",
+                "similarity_score": 0.6862656474113464,
+                "matched_reference": "I cannot find my ATM card."
+            }
+        ],
+        "automatic_action": false
+    },
+    {
+        "query": "Someone withdrew 13000 rupees without my permission",
+        "decision": "Ambiguous",
+        "selected_sub_intent": null,
+        "leading_candidate": "unauthorized_transaction",
+        "alternative_candidate": "unauthorized_atm_withdrawal",
+        "similarity_score": 0.6624,
+        "similarity_margin": 0.0092,
+        "related_problem_group": "unauthorized_payments",
+        "decision_reason": "Multiple problem types have similar relevance.",
+        "security_signals": [
+            "possible_unauthorized_activity"
+        ],
+        "immediate_guidance": [
+            "If you notice unauthorized activity, contact verified bank support immediately and request assistance securing your account."
+        ],
+        "top_matches": [
+            {
+                "rank": 1,
+                "problem_id": "PROBLEM_001",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "unauthorized_transaction",
+                "similarity_score": 0.6624225378036499,
+                "matched_reference": "Money has been taken from my account without consent."
+            },
+            {
+                "rank": 2,
+                "problem_id": "PROBLEM_002",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "unauthorized_atm_withdrawal",
+                "similarity_score": 0.6532528400421143,
+                "matched_reference": "Cash was withdrawn using my debit card without consent."
+            },
+            {
+                "rank": 3,
+                "problem_id": "PROBLEM_004",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "unknown_merchant_charge",
+                "similarity_score": 0.5536088943481445,
+                "matched_reference": "My card was charged ₹999 by an unknown merchant"
+            }
+        ],
+        "automatic_action": false
+    },
+    {
+        "query": "I cannot access my account",
+        "decision": "Recognized",
+        "selected_sub_intent": "net_banking_login_failure",
+        "leading_candidate": "net_banking_login_failure",
+        "alternative_candidate": "suspected_account_takeover",
+        "similarity_score": 0.6749,
+        "similarity_margin": 0.0905,
+        "related_problem_group": null,
+        "decision_reason": "Leading semantic match meets experimental similarity and margin requirements.",
+        "security_signals": [],
+        "immediate_guidance": [],
+        "top_matches": [
+            {
+                "rank": 1,
+                "problem_id": "PROBLEM_031",
+                "category": "Account Access",
+                "sub_intent": "net_banking_login_failure",
+                "similarity_score": 0.6749411225318909,
+                "matched_reference": "I'm unable to login to my net banking account"
+            },
+            {
+                "rank": 2,
+                "problem_id": "PROBLEM_043",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "suspected_account_takeover",
+                "similarity_score": 0.5844006538391113,
+                "matched_reference": "Someone is trying to access my account."
+            },
+            {
+                "rank": 3,
+                "problem_id": "PROBLEM_048",
+                "category": "Account Access",
+                "sub_intent": "banking_password_recovery",
+                "similarity_score": 0.5534441471099854,
+                "matched_reference": "I have forgotten my banking login credentials."
+            }
+        ],
+        "automatic_action": false
+    },
+    {
+        "query": "How can I change my phone number",
+        "decision": "Recognized",
+        "selected_sub_intent": "registered_mobile_number_update",
+        "leading_candidate": "registered_mobile_number_update",
+        "alternative_candidate": "kyc_mobile_number_update",
+        "similarity_score": 0.7831,
+        "similarity_margin": 0.062,
+        "related_problem_group": "mobile_number_update",
+        "decision_reason": "Leading semantic match meets experimental similarity and margin requirements.",
+        "security_signals": [],
+        "immediate_guidance": [],
+        "top_matches": [
+            {
+                "rank": 1,
+                "problem_id": "PROBLEM_047",
+                "category": "Account Access",
+                "sub_intent": "registered_mobile_number_update",
+                "similarity_score": 0.7831097841262817,
+                "matched_reference": "How can I change my registered mobile number?"
+            },
+            {
+                "rank": 2,
+                "problem_id": "PROBLEM_030",
+                "category": "KYC",
+                "sub_intent": "kyc_mobile_number_update",
+                "similarity_score": 0.7210712432861328,
+                "matched_reference": "I need to change my phone number for KYC verification."
+            },
+            {
+                "rank": 3,
+                "problem_id": "PROBLEM_045",
+                "category": "Account Access",
+                "sub_intent": "new_atm_card_application",
+                "similarity_score": 0.3195410966873169,
+                "matched_reference": "How can I apply for a new ATM card?"
+            }
+        ],
+        "automatic_action": false
+    },
+    {
+        "query": "What is the weather today?",
+        "decision": "Uncertain",
+        "selected_sub_intent": null,
+        "leading_candidate": "home_loan_status",
+        "alternative_candidate": "unauthorized_atm_withdrawal",
+        "similarity_score": 0.1547,
+        "similarity_margin": 0.0437,
+        "related_problem_group": null,
+        "decision_reason": "Insufficient semantic relevance.",
+        "security_signals": [],
+        "immediate_guidance": [],
+        "top_matches": [
+            {
+                "rank": 1,
+                "problem_id": "PROBLEM_011",
+                "category": "Loan",
+                "sub_intent": "home_loan_status",
+                "similarity_score": 0.15466012060642242,
+                "matched_reference": "What is the status of my home loan application #TKT128276?"
+            },
+            {
+                "rank": 2,
+                "problem_id": "PROBLEM_002",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "unauthorized_atm_withdrawal",
+                "similarity_score": 0.11095763742923737,
+                "matched_reference": "I noticed an unauthorized cash machine transaction."
+            },
+            {
+                "rank": 3,
+                "problem_id": "PROBLEM_042",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "lost_atm_card",
+                "similarity_score": 0.10305964946746826,
+                "matched_reference": "I accidentally left my bank card somewhere."
+            }
+        ],
+        "automatic_action": false
+    },
+    {
+        "query": "Hello",
+        "decision": "Uncertain",
+        "selected_sub_intent": null,
+        "leading_candidate": "phishing_attempt",
+        "alternative_candidate": "suspected_account_takeover",
+        "similarity_score": 0.2067,
+        "similarity_margin": 0.0016,
+        "related_problem_group": "account_security",
+        "decision_reason": "Insufficient semantic relevance.",
+        "security_signals": [],
+        "immediate_guidance": [],
+        "top_matches": [
+            {
+                "rank": 1,
+                "problem_id": "PROBLEM_044",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "phishing_attempt",
+                "similarity_score": 0.2066994458436966,
+                "matched_reference": "Someone is pretending to be my bank."
+            },
+            {
+                "rank": 2,
+                "problem_id": "PROBLEM_043",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "suspected_account_takeover",
+                "similarity_score": 0.2050533890724182,
+                "matched_reference": "An unknown person is attempting to sign in."
+            },
+            {
+                "rank": 3,
+                "problem_id": "PROBLEM_004",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "unknown_merchant_charge",
+                "similarity_score": 0.16918158531188965,
+                "matched_reference": "An unfamiliar merchant charged my card."
+            }
+        ],
+        "automatic_action": false
+    },
+    {
+        "query": "Can you book a movie ticket?",
+        "decision": "Uncertain",
+        "selected_sub_intent": null,
+        "leading_candidate": "lost_atm_card",
+        "alternative_candidate": "new_atm_card_application",
+        "similarity_score": 0.2273,
+        "similarity_margin": 0.0019,
+        "related_problem_group": null,
+        "decision_reason": "Insufficient semantic relevance.",
+        "security_signals": [],
+        "immediate_guidance": [],
+        "top_matches": [
+            {
+                "rank": 1,
+                "problem_id": "PROBLEM_042",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "lost_atm_card",
+                "similarity_score": 0.22732684016227722,
+                "matched_reference": "I accidentally left my bank card somewhere."
+            },
+            {
+                "rank": 2,
+                "problem_id": "PROBLEM_045",
+                "category": "Account Access",
+                "sub_intent": "new_atm_card_application",
+                "similarity_score": 0.2253839671611786,
+                "matched_reference": "How can I order a bank card for my account?"
+            },
+            {
+                "rank": 3,
+                "problem_id": "PROBLEM_015",
+                "category": "Loan",
+                "sub_intent": "education_loan_application",
+                "similarity_score": 0.16124239563941956,
+                "matched_reference": "Can I get an education loan for my child?"
+            }
+        ],
+        "automatic_action": false
+    },
+    {
+        "query": "My card was not stolen",
+        "decision": "Recognized",
+        "selected_sub_intent": "stolen_atm_card",
+        "leading_candidate": "stolen_atm_card",
+        "alternative_candidate": "lost_atm_card",
+        "similarity_score": 0.7146,
+        "similarity_margin": 0.0861,
+        "related_problem_group": "card_security",
+        "decision_reason": "Leading semantic match meets experimental similarity and margin requirements.",
+        "security_signals": [],
+        "immediate_guidance": [],
+        "top_matches": [
+            {
+                "rank": 1,
+                "problem_id": "PROBLEM_041",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "stolen_atm_card",
+                "similarity_score": 0.7146039009094238,
+                "matched_reference": "My wallet was stolen with my ATM card inside."
+            },
+            {
+                "rank": 2,
+                "problem_id": "PROBLEM_042",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "lost_atm_card",
+                "similarity_score": 0.6285291314125061,
+                "matched_reference": "My debit card is missing."
+            },
+            {
+                "rank": 3,
+                "problem_id": "PROBLEM_007",
+                "category": "Fraud/Unauthorized",
+                "sub_intent": "unauthorized_online_card_payment",
+                "similarity_score": 0.5966565608978271,
+                "matched_reference": "Someone used my credit card online without my knowledge"
+            }
+        ],
+        "automatic_action": false
+    }
+]

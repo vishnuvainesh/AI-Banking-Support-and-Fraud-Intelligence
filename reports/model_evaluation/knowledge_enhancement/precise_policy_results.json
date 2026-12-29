@@ -1,0 +1,224 @@
+[
+    {
+        "answer": "According to the supplied demonstration loan policy, the minimum CIBIL score for a personal loan is 720. Meeting this requirement does not guarantee loan approval.",
+        "cited_chunk_ids": [
+            "CHUNK_0019"
+        ],
+        "extracted_value": 720,
+        "response_type": "Direct policy extraction",
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0,
+        "query": "What is the minimum CIBIL score for a personal loan?",
+        "knowledge_route": "Policy RAG",
+        "total_response_time_seconds": 0.1916
+    },
+    {
+        "answer": "According to the supplied demonstration KYC policy, the document provisions for individual customers are:\n\n- Aadhaar (mandatory for resident Indians)\n- Passport\n- Driving Licence\n- Voter's Identity Card\n- NREGA Job Card\n- PAN Card (for financial transactions > ₹50,000)\n\nThe policy also states: Full KYC: Mandatory for all other accounts. Requires OVD + photograph.\n\nThese provisions include alternative identity documents and conditional requirements. They do not mean that every listed document must be submitted.\n\nThese are demonstration policy requirements, not independently verified current banking regulations. Confirm the actual requirements with your bank.",
+        "response_type": "Subsection policy extraction",
+        "cited_chunk_ids": [
+            "CHUNK_0011",
+            "CHUNK_0012"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0011",
+                "source": "kyc_policy.txt",
+                "subsection": "2.1",
+                "content": "Officially Valid Documents (OVDs) for Individuals:\n  - Aadhaar (mandatory for resident Indians)\n  - Passport\n  - Driving Licence\n  - Voter's Identity Card\n  - NREGA Job Card\n  - PAN Card (for financial transactions > ₹50,000)"
+            },
+            {
+                "chunk_id": "CHUNK_0012",
+                "source": "kyc_policy.txt",
+                "subsection": "3.2",
+                "content": "Full KYC: Mandatory for all other accounts. Requires OVD + photograph."
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0011,
+        "query": "What documents are required for KYC?",
+        "knowledge_route": "Policy RAG",
+        "total_response_time_seconds": 0.0784
+    },
+    {
+        "answer": "According to the supplied demonstration loan policy, the minimum CIBIL score for a home loan is 700. Meeting this requirement does not guarantee loan approval.",
+        "cited_chunk_ids": [
+            "CHUNK_0019"
+        ],
+        "extracted_value": 700,
+        "response_type": "Direct policy extraction",
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0,
+        "query": "What is the minimum CIBIL score for a home loan?",
+        "knowledge_route": "Policy RAG",
+        "total_response_time_seconds": 0.0376
+    },
+    {
+        "answer": "According to the supplied demonstration KYC policy, the document provisions for corporate customers are:\n\n- Certificate of Incorporation\n- Memorandum and Articles of Association\n- Board Resolution\n- PAN of entity and all directors/partners\n- Proof of registered office address\n\nThese are demonstration policy requirements, not independently verified current banking regulations. Confirm the actual requirements with your bank.",
+        "response_type": "Subsection policy extraction",
+        "cited_chunk_ids": [
+            "CHUNK_0011"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0011",
+                "source": "kyc_policy.txt",
+                "subsection": "2.2",
+                "content": "Documents for Non-Individuals (Companies/Firms):\n  - Certificate of Incorporation\n  - Memorandum and Articles of Association\n  - Board Resolution\n  - PAN of entity and all directors/partners\n  - Proof of registered office address"
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0001,
+        "query": "What documents are required for corporate KYC?",
+        "knowledge_route": "Policy RAG",
+        "total_response_time_seconds": 0.0269
+    },
+    {
+        "answer": "According to the supplied demonstration fraud policy:\n\n- Investigation completion: 30-45 working days.\n- Final Resolution: Refund or rejection notice within 45 working days.\n\nThe investigation period is not a guaranteed refund deadline. The final outcome depends on the investigation.",
+        "response_type": "Subsection policy extraction",
+        "cited_chunk_ids": [
+            "CHUNK_0004"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0004",
+                "source": "fraud_handling_policy.txt",
+                "subsection": "4.4",
+                "content": "Investigation completion: 30-45 working days."
+            },
+            {
+                "chunk_id": "CHUNK_0004",
+                "source": "fraud_handling_policy.txt",
+                "subsection": "4.5",
+                "content": "Final Resolution: Refund or rejection notice within 45 working days."
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0037,
+        "query": "How long does a fraud investigation take?",
+        "knowledge_route": "Policy RAG",
+        "total_response_time_seconds": 0.0325
+    },
+    {
+        "answer": "According to the supplied demonstration refund policy:\n\nUPI failed transactions: Auto-reversal within T+1 business day\n\nIf the applicable reversal period has passed, contact your bank and raise a dispute using the transaction reference number.",
+        "response_type": "Subsection policy extraction",
+        "cited_chunk_ids": [
+            "CHUNK_0028"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0028",
+                "source": "refund_dispute_policy.txt",
+                "subsection": "2.1",
+                "content": "UPI failed transactions: Auto-reversal within T+1 business day"
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0018,
+        "query": "What is the refund timeline for failed UPI payments?",
+        "knowledge_route": "Policy RAG",
+        "total_response_time_seconds": 0.0367
+    },
+    {
+        "answer": "According to the supplied demonstration fraud policy:\n\nProvisional Credit: Within 10 working days for CNP fraud.\n\nProvisional credit is not the same as a final refund. Confirm whether your transaction qualifies with your bank.",
+        "response_type": "Subsection policy extraction",
+        "cited_chunk_ids": [
+            "CHUNK_0004"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0004",
+                "source": "fraud_handling_policy.txt",
+                "subsection": "4.3",
+                "content": "Provisional Credit: Within 10 working days for CNP fraud."
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0001,
+        "query": "When will I receive provisional credit?",
+        "knowledge_route": "Policy RAG",
+        "total_response_time_seconds": 0.0408
+    },
+    {
+        "answer": "According to the supplied demonstration refund policy:\n\nIMPS failed transactions: Auto-reversal within T+1 business day\n\nIf the applicable reversal period has passed, contact your bank and raise a dispute using the transaction reference number.",
+        "response_type": "Subsection policy extraction",
+        "cited_chunk_ids": [
+            "CHUNK_0028"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0028",
+                "source": "refund_dispute_policy.txt",
+                "subsection": "2.2",
+                "content": "IMPS failed transactions: Auto-reversal within T+1 business day"
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0001,
+        "query": "What is the reversal timeline for failed IMPS payments?",
+        "knowledge_route": "Policy RAG",
+        "total_response_time_seconds": 0.0273
+    },
+    {
+        "answer": "According to the supplied demonstration refund policy:\n\nNEFT failed transactions: Auto-reversal within 2 hours on same day / next working day\n\nIf the applicable reversal period has passed, contact your bank and raise a dispute using the transaction reference number.",
+        "response_type": "Subsection policy extraction",
+        "cited_chunk_ids": [
+            "CHUNK_0028"
+        ],
+        "supporting_subsections": [
+            {
+                "chunk_id": "CHUNK_0028",
+                "source": "refund_dispute_policy.txt",
+                "subsection": "2.3",
+                "content": "NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day"
+            }
+        ],
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0001,
+        "query": "How long does a failed NEFT refund take?",
+        "knowledge_route": "Policy RAG",
+        "total_response_time_seconds": 0.0211
+    },
+    {
+        "answer": "According to the supplied demonstration loan policy, the minimum CIBIL score for a car loan is 680. Meeting this requirement does not guarantee loan approval.",
+        "cited_chunk_ids": [
+            "CHUNK_0019"
+        ],
+        "extracted_value": 680,
+        "response_type": "Direct policy extraction",
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0,
+        "query": "What is the minimum CIBIL score for a car loan?",
+        "knowledge_route": "Policy RAG",
+        "total_response_time_seconds": 0.0238
+    }
+]

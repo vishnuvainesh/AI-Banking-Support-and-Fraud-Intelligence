@@ -1,0 +1,5 @@
+﻿category,total_questions,mean_similarity,mean_response_time,validation_pass_rate
+Account Access,3,0.7132,1.6771,0.0
+Fraud,6,0.6766,3.1506,0.0
+KYC,5,0.6493,2.5272,0.0
+Loan,6,0.7927,1.7409,0.0

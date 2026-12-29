@@ -1,0 +1,16 @@
+{
+    "preserved_records": 120,
+    "active_records": 119,
+    "customer_accessible_records": 89,
+    "inactive_records": 1,
+    "audience_changes": 26,
+    "source_verification": 1.0,
+    "integrity_warnings": 0,
+    "audience_distribution": {
+        "Customer-facing": 89,
+        "Internal staff": 24,
+        "Mixed audience": 6
+    },
+    "human_audience_review_required": true,
+    "original_index_modified": false
+}

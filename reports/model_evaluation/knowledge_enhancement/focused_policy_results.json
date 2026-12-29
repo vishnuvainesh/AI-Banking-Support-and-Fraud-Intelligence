@@ -1,0 +1,88 @@
+[
+    {
+        "answer": "According to the supplied demonstration loan policy, the minimum CIBIL score for a personal loan is 720. Meeting this requirement does not guarantee loan approval.",
+        "cited_chunk_ids": [
+            "CHUNK_0019"
+        ],
+        "extracted_value": 720,
+        "response_type": "Direct policy extraction",
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0006,
+        "query": "What is the minimum CIBIL score for a personal loan?"
+    },
+    {
+        "answer": "I could not verify a sufficiently supported answer from the available policy evidence. Please confirm the requirements with your bank.",
+        "cited_chunk_ids": [],
+        "response_type": "Policy fallback",
+        "llm_used": true,
+        "fallback_used": true,
+        "validation_passed": false,
+        "validation_errors": [
+            "Irrelevant corporate KYC requirements.",
+            "Policy response validation failed."
+        ],
+        "raw_llm_response": "{\"answer\": \"For KYC, the required documents include Aadhaar (mandatory for resident Indians), Passport, Driving Licence, Voter's Identity Card, NREGA Job Card, PAN Card (for financial transactions > ₹50,000), Certificate of Incorporation, Memorandum and Articles of Association, Board Resolution, and Proof of registered office address.\", \"cited_chunk_ids\": [\"CHUNK_0011\"],\"evidence_sufficient\": true}",
+        "response_time_seconds": 2.0629,
+        "query": "What documents are required for KYC?"
+    },
+    {
+        "answer": "According to the supplied demonstration loan policy, the minimum CIBIL score for a home loan is 700. Meeting this requirement does not guarantee loan approval.",
+        "cited_chunk_ids": [
+            "CHUNK_0019"
+        ],
+        "extracted_value": 700,
+        "response_type": "Direct policy extraction",
+        "llm_used": false,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 0.0005,
+        "query": "What is the minimum CIBIL score for a home loan?"
+    },
+    {
+        "answer": "For corporate KYC, the required documents include a Certificate of Incorporation, Memorandum and Articles of Association, Board Resolution, PAN of the entity and all directors/partners, and proof of registered office address.",
+        "cited_chunk_ids": [
+            "CHUNK_0011"
+        ],
+        "response_type": "Constrained policy LLM",
+        "llm_used": true,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 1.9124,
+        "query": "What documents are required for corporate KYC?"
+    },
+    {
+        "answer": "A fraud investigation typically takes 30-45 working days, as per the policy evidence provided. This timeframe is for CNP (Card Not Present) fraud cases. For other types of fraud, the investigation may take longer, up to 45 working days. The policy also mentions that the final resolution, including refund or rejection notice, should be within 45 working days. However, the investigation itself may take longer, so it's important to monitor the progress and follow up as needed. The policy also emphasizes the importance of reporting within 72 hours and providing unique complaint reference numbers to ensure prompt and accurate handling of the case. If you have any specific questions or need further clarification, please let me know. Thank you for your understanding and cooperation. If you have any other questions, feel free to ask. Good day!",
+        "cited_chunk_ids": [
+            "CHUNK_0004",
+            "CHUNK_0008",
+            "CHUNK_0003"
+        ],
+        "response_type": "Constrained policy LLM",
+        "llm_used": true,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 5.3786,
+        "query": "How long does a fraud investigation take?"
+    },
+    {
+        "answer": "The refund timeline for failed UPI payments is within T+1 business day.",
+        "cited_chunk_ids": [
+            "CHUNK_0028",
+            "CHUNK_0027",
+            "CHUNK_0031"
+        ],
+        "response_type": "Constrained policy LLM",
+        "llm_used": true,
+        "fallback_used": false,
+        "validation_passed": true,
+        "validation_errors": [],
+        "response_time_seconds": 1.5725,
+        "query": "What is the refund timeline for failed UPI payments?"
+    }
+]

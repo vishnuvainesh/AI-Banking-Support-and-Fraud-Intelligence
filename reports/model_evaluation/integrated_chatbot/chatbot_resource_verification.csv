@@ -1,0 +1,32 @@
+﻿category,resource,path,available,size_mb
+Reusable Python modules,Intent classification,D:\Project5_GUVI\src\intent_classification\intent_predictor.py,True,0.0038
+Reusable Python modules,Sentiment analysis,D:\Project5_GUVI\src\sentiment_analysis\sentiment_predictor.py,True,0.0036
+Reusable Python modules,Knowledge retrieval,D:\Project5_GUVI\src\rag\knowledge_retriever.py,True,0.0104
+Reusable Python modules,Response generation,D:\Project5_GUVI\src\response_generation\response_generator.py,True,0.0094
+Reusable Python modules,Risk assessment,D:\Project5_GUVI\src\risk_assessment\risk_assessor.py,True,0.0278
+Trained models,Intent classifier,D:\Project5_GUVI\models\intent_classification\mpnet_linear_svm.joblib,True,0.0232
+Trained models,MPNet embedding model,D:\Project5_GUVI\models\intent_classification\mpnet_embedding_model\model.safetensors,True,417.6785
+Trained models,Sentiment model,D:\Project5_GUVI\models\sentiment_analysis\model.safetensors,True,475.5905
+Trained models,Sentiment tokenizer,D:\Project5_GUVI\models\sentiment_analysis\tokenizer.json,True,3.394
+Trained models,Transaction fraud classifier,D:\Project5_GUVI\models\fraud_detection\gradient_boosting_model.joblib,True,0.2905
+Trained models,Local Qwen language model,D:\Project5_GUVI\models\response_generation\qwen2.5-1.5b-instruct-q4_k_m.gguf,True,1065.5601
+Model configurations,Intent model metadata,D:\Project5_GUVI\models\intent_classification\mpnet_linear_svm_metadata.json,True,0.0016
+Model configurations,Sentiment model metadata,D:\Project5_GUVI\models\sentiment_analysis\model_metadata.json,True,0.0011
+Model configurations,Fraud model metadata,D:\Project5_GUVI\models\fraud_detection\model_metadata.json,True,0.0014
+Model configurations,Response generation metadata,D:\Project5_GUVI\models\response_generation\model_metadata.json,True,0.0013
+Model configurations,Response prompt configuration,D:\Project5_GUVI\models\response_generation\prompt_config_v2.json,True,0.0023
+Model configurations,Risk configuration,D:\Project5_GUVI\models\risk_assessment\risk_config.json,True,0.0034
+Model configurations,Action configuration,D:\Project5_GUVI\models\risk_assessment\action_config.json,True,0.0062
+FAISS vector stores,Policy FAISS index,D:\Project5_GUVI\vector_store\faiss_index\banking_policy.index,True,0.0938
+FAISS vector stores,Policy chunk metadata,D:\Project5_GUVI\vector_store\faiss_index\chunk_metadata.json,True,0.0275
+FAISS vector stores,Policy index configuration,D:\Project5_GUVI\vector_store\faiss_index\index_metadata.json,True,0.0004
+FAISS vector stores,Support case FAISS index,D:\Project5_GUVI\vector_store\support_case_index\support_cases.index,True,0.1934
+FAISS vector stores,Support case metadata,D:\Project5_GUVI\vector_store\support_case_index\support_case_metadata.json,True,0.0451
+FAISS vector stores,Support case index configuration,D:\Project5_GUVI\vector_store\support_case_index\index_metadata.json,True,0.0005
+Banking knowledge sources,Fraud handling policy,D:\Project5_GUVI\data\before\fraud_handling_policy.txt,True,0.0031
+Banking knowledge sources,KYC policy,D:\Project5_GUVI\data\before\kyc_policy.txt,True,0.0024
+Banking knowledge sources,Loan processing policy,D:\Project5_GUVI\data\before\loan_processing_policy.txt,True,0.0029
+Banking knowledge sources,Refund dispute policy,D:\Project5_GUVI\data\before\refund_dispute_policy.txt,True,0.0019
+Banking knowledge sources,QA evaluation dataset,D:\Project5_GUVI\data\before\04_qa_pairs.json,True,0.0103
+Banking knowledge sources,Cleaned support tickets,D:\Project5_GUVI\data_processed\support_tickets_clean.csv,True,0.059
+Local LLM backend,llama.cpp server executable,D:\Project5_GUVI\tools\llama_cpp\llama-server.exe,True,0.0098

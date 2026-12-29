@@ -1,0 +1,33 @@
+{
+    "component_checks": {
+        "Intent classification": true,
+        "Shared embedding model": true,
+        "Knowledge retrieval": true,
+        "Sentiment analysis": true,
+        "Risk assessment": true,
+        "Transaction fraud prediction": true,
+        "Response generation interface": true
+    },
+    "passed_checks": 7,
+    "total_checks": 7,
+    "shared_embedding_model": true,
+    "embedding_device": "cuda:0",
+    "sentiment_device": "cpu",
+    "fraud_model_device": "cpu",
+    "loading_times_seconds": {
+        "intent_classifier": 2.3786865000147372,
+        "knowledge_retriever": 0.013724599964916706,
+        "sentiment_predictor": 2.8860536001157016,
+        "risk_assessor_object": 4.840013571083546e-05,
+        "response_interface": 0.0008153000380843878
+    },
+    "inference_times_ms": {
+        "intent": 891.1774998996407,
+        "retrieval": 17.231599893420935,
+        "sentiment": 317.30470014736056,
+        "risk_assessment": 5.12619991786778
+    },
+    "llm_server_tested": false,
+    "llm_generation_tested": false,
+    "model_retraining_performed": false
+}

@@ -1,0 +1,6 @@
+﻿test_name,query_risk,combined_risk,urgency,transaction_analysis,fraud_score,fraud_prediction,amount_rule_prediction,model_rule_agreement,passed
+Routine query without transaction,Low,Low,Routine,Not requested,,,,,True
+Fraud query without transaction features,High,High,Immediate,Not requested,,,,,True
+Legitimate transaction sample,Medium,Medium,Priority,Completed,0.016266,Not Flagged,0.0,True,True
+Fraudulent transaction sample,Medium,High,Immediate,Completed,0.999939,Suspected Fraud,1.0,True,True
+High-risk query with legitimate sample,High,High,Immediate,Completed,0.016266,Not Flagged,0.0,True,True

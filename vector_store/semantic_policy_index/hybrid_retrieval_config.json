@@ -1,0 +1,101 @@
+{
+    "retrieval_method": "MPNet + FAISS + BM25",
+    "semantic_weight": 0.7,
+    "lexical_weight": 0.3,
+    "original_query_weight": 0.6,
+    "enriched_query_weight": 0.4,
+    "minimum_semantic_score": 0.2,
+    "minimum_hybrid_score": 0.25,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "indexed_records": 89,
+    "customer_facing_only": true,
+    "query_enrichment_enabled": true,
+    "development_configuration": true,
+    "thresholds_calibrated": false,
+    "independent_evaluation_completed": false,
+    "original_index_modified": false,
+    "banking_terminology": {
+        "loan amount": [
+            "how much can i borrow",
+            "how much can i obtain",
+            "borrowing limit",
+            "maximum borrowing",
+            "loan limit",
+            "loan amount"
+        ],
+        "education loan": [
+            "overseas education",
+            "studying abroad",
+            "study abroad",
+            "foreign education",
+            "education loan"
+        ],
+        "foreclosure early repayment": [
+            "repay early",
+            "repay a loan early",
+            "close my loan early",
+            "early closure",
+            "early repayment",
+            "foreclosure",
+            "prepayment"
+        ],
+        "minimum income salary": [
+            "monthly salary",
+            "monthly income",
+            "take home salary",
+            "minimum earnings",
+            "minimum income"
+        ],
+        "credit score cibil": [
+            "credit score",
+            "cibil score",
+            "credit rating"
+        ],
+        "periodic kyc renewal": [
+            "renew kyc",
+            "renewing kyc",
+            "update kyc",
+            "kyc renewal",
+            "kyc update",
+            "kyc frequency"
+        ],
+        "documents required": [
+            "paperwork",
+            "required documents",
+            "document requirements",
+            "documents are required"
+        ],
+        "corporate kyc company": [
+            "company kyc",
+            "corporate kyc",
+            "business kyc"
+        ],
+        "auto reversal failed transaction": [
+            "failed payment",
+            "unsuccessful payment",
+            "failed transaction",
+            "unsuccessful transfer",
+            "reversal period",
+            "reverse a transaction"
+        ],
+        "unauthorized transaction fraud": [
+            "unauthorized transaction",
+            "unauthorised transaction",
+            "payment without consent",
+            "payment i did not make"
+        ],
+        "processing time working days": [
+            "processing duration",
+            "processing time",
+            "how many working days",
+            "processing period"
+        ],
+        "interest rate": [
+            "interest rates",
+            "interest rate",
+            "annual interest",
+            "rate of interest"
+        ]
+    }
+}

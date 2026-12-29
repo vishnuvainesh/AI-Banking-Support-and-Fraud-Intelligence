@@ -1,0 +1,8 @@
+,precision,recall,f1-score,support
+Account Access,1.0,1.0,1.0,2.0
+Fraud/Unauthorized,1.0,1.0,1.0,7.0
+KYC,1.0,1.0,1.0,2.0
+Loan,1.0,1.0,1.0,3.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,14.0
+weighted avg,1.0,1.0,1.0,14.0

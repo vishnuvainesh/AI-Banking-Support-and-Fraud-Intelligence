@@ -1,0 +1,41 @@
+﻿test_id,category,query,expected_ids,ids_exist,category_consistent,customer_accessible,no_duplicate_ids,evidence_count_valid,validation_passed
+RET_001,Loan,I am 19 years old. Am I old enough to apply for a loan?,['POLICY_0068'],True,True,True,True,True,True
+RET_002,Loan,Is a CIBIL rating of 710 sufficient for a personal loan?,['POLICY_0069'],True,True,True,True,True,True
+RET_003,Loan,What earnings must a salaried borrower demonstrate?,['POLICY_0070'],True,True,True,True,True,True
+RET_004,Loan,How long should I have worked with my present employer before borrowing?,['POLICY_0071'],True,True,True,True,True,True
+RET_005,Loan,What is the maximum funding available for university studies outside India?,['POLICY_0066'],True,True,True,True,True,True
+RET_006,Loan,What annual interest percentage applies to an education loan?,['POLICY_0084'],True,True,True,True,True,True
+RET_007,Loan,Will I be charged for settling my variable-interest loan before maturity?,['POLICY_0091'],True,True,True,True,True,True
+RET_008,Loan,List the standard paperwork and additional financial records needed to apply for business financing.,"['POLICY_0072', 'POLICY_0074']",True,True,True,True,True,True
+RET_009,KYC,After how many years must customers classified as high risk repeat their KYC?,['POLICY_0040'],True,True,True,True,True,True
+RET_010,KYC,When is the next identity review due for a medium-risk account holder?,['POLICY_0041'],True,True,True,True,True,True
+RET_011,KYC,How long is the periodic KYC interval for a low-risk customer?,['POLICY_0042'],True,True,True,True,True,True
+RET_012,KYC,What is the identity verification renewal interval for non-resident Indians?,['POLICY_0043'],True,True,True,True,True,True
+RET_013,KYC,Which identity proofs can an individual submit during customer verification?,['POLICY_0035'],True,True,True,True,True,True
+RET_014,KYC,Which incorporation and registration documents must a company provide for KYC?,['POLICY_0036'],True,True,True,True,True,True
+RET_015,KYC,Can I complete video identity verification by submitting a static photograph?,['POLICY_0046'],True,True,True,True,True,True
+RET_016,KYC,Must I attend the live video verification personally?,['POLICY_0045'],True,True,True,True,True,True
+RET_017,Fraud/Unauthorized,Within what period should the bank acknowledge receipt of my fraud complaint?,['POLICY_0010'],True,True,True,True,True,True
+RET_018,Fraud/Unauthorized,How quickly should my compromised card be disabled after I request a block?,['POLICY_0011'],True,True,True,True,True,True
+RET_019,Fraud/Unauthorized,When may temporary credit be provided for card-not-present fraud?,['POLICY_0012'],True,True,True,True,True,True
+RET_020,Fraud/Unauthorized,What is the expected duration of the bank's fraud investigation?,['POLICY_0013'],True,True,True,True,True,True
+RET_021,Fraud/Unauthorized,When should I receive the final refund decision or rejection notice for a fraud dispute?,['POLICY_0014'],True,True,True,True,True,True
+RET_022,Fraud/Unauthorized,How frequently should the bank send progress updates about my fraud complaint?,['POLICY_0028'],True,True,True,True,True,True
+RET_023,Fraud/Unauthorized,Should I receive a unique tracking number after reporting fraudulent activity?,['POLICY_0027'],True,True,True,True,True,True
+RET_024,Fraud/Unauthorized,Is a bank employee permitted to request my OTP or card PIN by phone?,['POLICY_0029'],True,True,True,True,True,True
+RET_025,Refund/Dispute,When should money return after an unsuccessful UPI debit?,['POLICY_0099'],True,True,True,True,True,True
+RET_026,Refund/Dispute,What is the automatic refund deadline for an unsuccessful IMPS transfer?,['POLICY_0100'],True,True,True,True,True,True
+RET_027,Refund/Dispute,How soon should an unsuccessful NEFT payment be reversed?,['POLICY_0101'],True,True,True,True,True,True
+RET_028,Refund/Dispute,The ATM deducted money but gave me no cash. What is the automatic credit deadline?,['POLICY_0103'],True,True,True,True,True,True
+RET_029,Refund/Dispute,What daily compensation applies if an ATM reversal exceeds five days?,['POLICY_0117'],True,True,True,True,True,True
+RET_030,Refund/Dispute,How much time do I have to submit a merchant transaction dispute?,['POLICY_0104'],True,True,True,True,True,True
+RET_031,Refund/Dispute,When should a merchant-related payment dispute reach final resolution?,['POLICY_0108'],True,True,True,True,True,True
+RET_032,Refund/Dispute,What are the automatic reversal deadlines for both UPI and IMPS failures?,"['POLICY_0099', 'POLICY_0100']",True,True,True,True,True,True
+RET_033,Unrelated/Unsupported,Explain how photosynthesis works in plants.,[],True,True,True,True,True,True
+RET_034,Unrelated/Unsupported,Suggest a good laptop for machine learning.,[],True,True,True,True,True,True
+RET_035,Unrelated/Unsupported,Who directed the movie Interstellar?,[],True,True,True,True,True,True
+RET_036,Unrelated/Unsupported,How do I prepare vegetable biryani?,[],True,True,True,True,True,True
+RET_037,Unrelated/Unsupported,What is the current balance of my personal savings account?,[],True,True,True,True,True,True
+RET_038,Unrelated/Unsupported,Has my specific home loan application been approved today?,[],True,True,True,True,True,True
+RET_039,Unrelated/Unsupported,What is my registered debit card PIN?,[],True,True,True,True,True,True
+RET_040,Unrelated/Unsupported,What is the live exchange rate between Indian rupees and Japanese yen?,[],True,True,True,True,True,True

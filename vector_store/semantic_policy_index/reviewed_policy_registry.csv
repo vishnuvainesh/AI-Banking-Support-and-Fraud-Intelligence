@@ -1,0 +1,710 @@
+﻿knowledge_id,parent_chunk_id,document_id,source,category,document_title,section,subsection,content,record_type,audience,audience_review_status,knowledge_status,word_count,source_content_verified,source_chunk_ids,integrity_status,active_for_retrieval,original_audience,audience_changed,customer_retrieval_allowed,requires_audience_review,embedding_text,embedding_word_count
+POLICY_0001,CHUNK_0001,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,1. SCOPE,,"This policy applies to all unauthorized transactions, card fraud, UPI fraud, net banking fraud, and identity theft cases reported by retail banking customers.",Section or continuation,Customer-facing,Rule-refined - human review pending,Demonstration policy,23,True,['CHUNK_0001'],Original,True,Customer-facing,False,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 1. SCOPE
+This policy applies to all unauthorized transactions, card fraud, UPI fraud, net banking fraud, and identity theft cases reported by retail banking customers.",36
+POLICY_0002,CHUNK_0002,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,2. DEFINITIONS,2.1,Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,16,True,['CHUNK_0002'],Original,True,Customer-facing,False,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 2. DEFINITIONS
+Subsection: 2.1
+Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.",31
+POLICY_0003,CHUNK_0002,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,2. DEFINITIONS,2.2,Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0002'],Original,True,Customer-facing,False,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 2. DEFINITIONS
+Subsection: 2.2
+Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.",26
+POLICY_0004,CHUNK_0002,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,2. DEFINITIONS,2.3,Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0002'],Original,True,Customer-facing,False,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 2. DEFINITIONS
+Subsection: 2.3
+Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.",25
+POLICY_0005,CHUNK_0002,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,2. DEFINITIONS,2.4,Account Takeover: Unauthorized access to customer banking credentials.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0002'],Original,True,Customer-facing,False,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 2. DEFINITIONS
+Subsection: 2.4
+Account Takeover: Unauthorized access to customer banking credentials.",23
+POLICY_0006,CHUNK_0003,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,3. CUSTOMER REPORTING PROCESS,3.1,"Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,30,True,['CHUNK_0003'],Original,True,Customer-facing,False,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 3. CUSTOMER REPORTING PROCESS
+Subsection: 3.1
+Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer",47
+POLICY_0007,CHUNK_0003,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,3. CUSTOMER REPORTING PROCESS,3.2,Zero Liability applies if customer reports within 3 working days of unauthorized transaction.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,13,True,['CHUNK_0003'],Original,True,Customer-facing,False,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 3. CUSTOMER REPORTING PROCESS
+Subsection: 3.2
+Zero Liability applies if customer reports within 3 working days of unauthorized transaction.",30
+POLICY_0008,CHUNK_0003,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,3. CUSTOMER REPORTING PROCESS,3.3,"For delay of 4-7 days: Customer liability limited to ₹10,000.",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0003'],Original,True,Customer-facing,False,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 3. CUSTOMER REPORTING PROCESS
+Subsection: 3.3
+For delay of 4-7 days: Customer liability limited to ₹10,000.",27
+POLICY_0009,CHUNK_0003,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,3. CUSTOMER REPORTING PROCESS,3.4,"Beyond 7 days: Customer liability as per transaction amount, subject to investigation.",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,12,True,['CHUNK_0003'],Original,True,Customer-facing,False,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 3. CUSTOMER REPORTING PROCESS
+Subsection: 3.4
+Beyond 7 days: Customer liability as per transaction amount, subject to investigation.",29
+POLICY_0010,CHUNK_0004,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,4. BANK RESPONSE SLA,4.1,Acknowledgement: Within 1 working hour of complaint.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,7,True,['CHUNK_0004'],Original,True,Mixed audience,True,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 4. BANK RESPONSE SLA
+Subsection: 4.1
+Acknowledgement: Within 1 working hour of complaint.",24
+POLICY_0011,CHUNK_0004,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,4. BANK RESPONSE SLA,4.2,"Card/Account Block: Immediately on customer request, within 30 minutes.",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0004'],Original,True,Mixed audience,True,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 4. BANK RESPONSE SLA
+Subsection: 4.2
+Card/Account Block: Immediately on customer request, within 30 minutes.",26
+POLICY_0012,CHUNK_0004,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,4. BANK RESPONSE SLA,4.3,Provisional Credit: Within 10 working days for CNP fraud.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0004'],Original,True,Mixed audience,True,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 4. BANK RESPONSE SLA
+Subsection: 4.3
+Provisional Credit: Within 10 working days for CNP fraud.",26
+POLICY_0013,CHUNK_0004,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,4. BANK RESPONSE SLA,4.4,Investigation completion: 30-45 working days.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,5,True,['CHUNK_0004'],Original,True,Mixed audience,True,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 4. BANK RESPONSE SLA
+Subsection: 4.4
+Investigation completion: 30-45 working days.",22
+POLICY_0014,CHUNK_0004,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,4. BANK RESPONSE SLA,4.5,Final Resolution: Refund or rejection notice within 45 working days.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0004'],Original,True,Mixed audience,True,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 4. BANK RESPONSE SLA
+Subsection: 4.5
+Final Resolution: Refund or rejection notice within 45 working days.",27
+POLICY_0015,CHUNK_0005,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,5. RISK CLASSIFICATION,,"HIGH RISK — Immediate escalation required:
+  - Transaction amount > ₹50,000
+  - Multiple fraudulent transactions
+  - Suspected SIM swap or phishing
+  - Cross-border fraudulent transactions
+  - Account takeover attempt
+
+MEDIUM RISK — Senior agent review:
+  - Transaction amount ₹10,000–₹50,000
+  - Single unauthorized recurring charge
+  - Merchant dispute
+
+LOW RISK — Standard agent handling:
+  - Transaction amount < ₹10,000
+  - Suspected duplicate charge
+  - Subscription dispute",Section or continuation,Mixed audience,Rule-refined - human review pending,Demonstration policy,65,True,['CHUNK_0005'],Original,True,Mixed audience,False,False,True,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 5. RISK CLASSIFICATION
+HIGH RISK — Immediate escalation required:
+  - Transaction amount > ₹50,000
+  - Multiple fraudulent transactions
+  - Suspected SIM swap or phishing
+  - Cross-border fraudulent transactions
+  - Account takeover attempt
+
+MEDIUM RISK — Senior agent review:
+  - Transaction amount ₹10,000–₹50,000
+  - Single unauthorized recurring charge
+  - Merchant dispute
+
+LOW RISK — Standard agent handling:
+  - Transaction amount < ₹10,000
+  - Suspected duplicate charge
+  - Subscription dispute",79
+POLICY_0016,CHUNK_0006,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,6. MANDATORY ACTIONS FOR HIGH-RISK CASES,6.1,Block all payment instruments immediately.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,5,True,['CHUNK_0006'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+Subsection: 6.1
+Block all payment instruments immediately.",24
+POLICY_0017,CHUNK_0006,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,6. MANDATORY ACTIONS FOR HIGH-RISK CASES,6.2,Reset net banking and mobile banking credentials.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,7,True,['CHUNK_0006'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+Subsection: 6.2
+Reset net banking and mobile banking credentials.",26
+POLICY_0018,CHUNK_0006,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,6. MANDATORY ACTIONS FOR HIGH-RISK CASES,6.3,Notify fraud risk team within 1 hour.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,7,True,['CHUNK_0006'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+Subsection: 6.3
+Notify fraud risk team within 1 hour.",26
+POLICY_0019,CHUNK_0006,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,6. MANDATORY ACTIONS FOR HIGH-RISK CASES,6.4,File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0006'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+Subsection: 6.4
+File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.",30
+POLICY_0020,CHUNK_0006,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,6. MANDATORY ACTIONS FOR HIGH-RISK CASES,6.5,Preserve all logs and transaction records for 7 years.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0006'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+Subsection: 6.5
+Preserve all logs and transaction records for 7 years.",28
+POLICY_0021,CHUNK_0006,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,6. MANDATORY ACTIONS FOR HIGH-RISK CASES,6.6,Initiate chargeback with acquiring bank within 24 hours for card fraud.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0006'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+Subsection: 6.6
+Initiate chargeback with acquiring bank within 24 hours for card fraud.",30
+POLICY_0022,CHUNK_0007,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,7. CHARGEBACK PROCESS,7.1,First Presentment: Bank sends dispute to merchant's acquirer.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0007'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 7. CHARGEBACK PROCESS
+Subsection: 7.1
+First Presentment: Bank sends dispute to merchant's acquirer.",24
+POLICY_0023,CHUNK_0007,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,7. CHARGEBACK PROCESS,7.2,Merchant Response: Merchant has 30 days to respond.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0007'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 7. CHARGEBACK PROCESS
+Subsection: 7.2
+Merchant Response: Merchant has 30 days to respond.",24
+POLICY_0024,CHUNK_0007,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,7. CHARGEBACK PROCESS,7.3,"Pre-Arbitration: If merchant rejects, bank files pre-arbitration.",Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,7,True,['CHUNK_0007'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 7. CHARGEBACK PROCESS
+Subsection: 7.3
+Pre-Arbitration: If merchant rejects, bank files pre-arbitration.",23
+POLICY_0025,CHUNK_0007,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,7. CHARGEBACK PROCESS,7.4,Arbitration: Final resolution by card network (Visa/Mastercard/RuPay).,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,7,True,['CHUNK_0007'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 7. CHARGEBACK PROCESS
+Subsection: 7.4
+Arbitration: Final resolution by card network (Visa/Mastercard/RuPay).",23
+POLICY_0026,CHUNK_0008,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,8. CUSTOMER COMMUNICATION STANDARDS,8.1,Acknowledge within 1 working hour.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,5,True,['CHUNK_0008'],Original,True,Mixed audience,True,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 8. CUSTOMER COMMUNICATION STANDARDS
+Subsection: 8.1
+Acknowledge within 1 working hour.",22
+POLICY_0027,CHUNK_0008,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,8. CUSTOMER COMMUNICATION STANDARDS,8.2,Provide unique complaint reference number.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,5,True,['CHUNK_0008'],Original,True,Mixed audience,True,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 8. CUSTOMER COMMUNICATION STANDARDS
+Subsection: 8.2
+Provide unique complaint reference number.",22
+POLICY_0028,CHUNK_0008,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,8. CUSTOMER COMMUNICATION STANDARDS,8.3,Update customer every 7 days on investigation progress.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0008'],Original,True,Mixed audience,True,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 8. CUSTOMER COMMUNICATION STANDARDS
+Subsection: 8.3
+Update customer every 7 days on investigation progress.",25
+POLICY_0029,CHUNK_0008,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,8. CUSTOMER COMMUNICATION STANDARDS,8.4,"Never ask customer to share OTP, PIN, or CVV over phone or email.",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,13,True,['CHUNK_0008'],Original,True,Mixed audience,True,True,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 8. CUSTOMER COMMUNICATION STANDARDS
+Subsection: 8.4
+Never ask customer to share OTP, PIN, or CVV over phone or email.",30
+POLICY_0030,CHUNK_0008,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,8. CUSTOMER COMMUNICATION STANDARDS,8.5,Use empathetic language; customer is a victim.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,7,True,['CHUNK_0008'],Original,True,Mixed audience,True,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 8. CUSTOMER COMMUNICATION STANDARDS
+Subsection: 8.5
+Use empathetic language; customer is a victim.",24
+POLICY_0031,CHUNK_0009,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,9. REGULATORY COMPLIANCE,9.1,RBI Master Direction on Limiting Liability of Customers (2017) applies.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0009'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 9. REGULATORY COMPLIANCE
+Subsection: 9.1
+RBI Master Direction on Limiting Liability of Customers (2017) applies.",26
+POLICY_0032,CHUNK_0009,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,9. REGULATORY COMPLIANCE,9.2,All fraud cases > ₹1 crore to be reported to RBI within 24 hours.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,14,True,['CHUNK_0009'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 9. REGULATORY COMPLIANCE
+Subsection: 9.2
+All fraud cases > ₹1 crore to be reported to RBI within 24 hours.",30
+POLICY_0033,CHUNK_0009,DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,FRAUD HANDLING POLICY — RETAIL BANKING,9. REGULATORY COMPLIANCE,9.3,Quarterly fraud MIS to be submitted to Board Risk Committee.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0009'],Original,True,Internal staff,False,False,False,"Banking category: Fraud/Unauthorized
+Policy: FRAUD HANDLING POLICY — RETAIL BANKING
+Section: 9. REGULATORY COMPLIANCE
+Subsection: 9.3
+Quarterly fraud MIS to be submitted to Board Risk Committee.",26
+POLICY_0034,CHUNK_0010,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,1. REGULATORY FRAMEWORK,,"This policy is governed by:
+  - Prevention of Money Laundering Act (PMLA) 2002
+  - RBI Master Direction on KYC (2016, updated 2023)
+  - FATF Recommendations
+  - Foreign Exchange Management Act (FEMA) 1999",Section or continuation,Mixed audience,Rule-refined - human review pending,Demonstration policy,32,True,['CHUNK_0010'],Original,True,Mixed audience,False,False,True,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 1. REGULATORY FRAMEWORK
+This policy is governed by:
+  - Prevention of Money Laundering Act (PMLA) 2002
+  - RBI Master Direction on KYC (2016, updated 2023)
+  - FATF Recommendations
+  - Foreign Exchange Management Act (FEMA) 1999",48
+POLICY_0035,CHUNK_0011,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,2. CUSTOMER IDENTIFICATION REQUIREMENTS,2.1,"Officially Valid Documents (OVDs) for Individuals:
+  - Aadhaar (mandatory for resident Indians)
+  - Passport
+  - Driving Licence
+  - Voter's Identity Card
+  - NREGA Job Card
+  - PAN Card (for financial transactions > ₹50,000)",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,33,True,['CHUNK_0011'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 2. CUSTOMER IDENTIFICATION REQUIREMENTS
+Subsection: 2.1
+Officially Valid Documents (OVDs) for Individuals:
+  - Aadhaar (mandatory for resident Indians)
+  - Passport
+  - Driving Licence
+  - Voter's Identity Card
+  - NREGA Job Card
+  - PAN Card (for financial transactions > ₹50,000)",52
+POLICY_0036,CHUNK_0011,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,2. CUSTOMER IDENTIFICATION REQUIREMENTS,2.2,"Documents for Non-Individuals (Companies/Firms):
+  - Certificate of Incorporation
+  - Memorandum and Articles of Association
+  - Board Resolution
+  - PAN of entity and all directors/partners
+  - Proof of registered office address",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,30,True,['CHUNK_0011'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 2. CUSTOMER IDENTIFICATION REQUIREMENTS
+Subsection: 2.2
+Documents for Non-Individuals (Companies/Firms):
+  - Certificate of Incorporation
+  - Memorandum and Articles of Association
+  - Board Resolution
+  - PAN of entity and all directors/partners
+  - Proof of registered office address",49
+POLICY_0037,CHUNK_0012,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,3. KYC CATEGORIES,3.1,Simplified KYC: Applicable for low-risk accounts with annual credit < ₹1L.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0012'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 3. KYC CATEGORIES
+Subsection: 3.1
+Simplified KYC: Applicable for low-risk accounts with annual credit < ₹1L.",29
+POLICY_0038,CHUNK_0012,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,3. KYC CATEGORIES,3.2,Full KYC: Mandatory for all other accounts. Requires OVD + photograph.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0012'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 3. KYC CATEGORIES
+Subsection: 3.2
+Full KYC: Mandatory for all other accounts. Requires OVD + photograph.",29
+POLICY_0039,CHUNK_0012,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,3. KYC CATEGORIES,3.3,"Enhanced Due Diligence (EDD): Mandatory for PEP, NRI, high-value, high-risk customers.",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0012'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 3. KYC CATEGORIES
+Subsection: 3.3
+Enhanced Due Diligence (EDD): Mandatory for PEP, NRI, high-value, high-risk customers.",29
+POLICY_0040,CHUNK_0013,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,4. PERIODIC KYC REVIEW,4.1,High Risk customers: Every 2 years,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0013'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 4. PERIODIC KYC REVIEW
+Subsection: 4.1
+High Risk customers: Every 2 years",25
+POLICY_0041,CHUNK_0013,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,4. PERIODIC KYC REVIEW,4.2,Medium Risk customers: Every 8 years,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0013'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 4. PERIODIC KYC REVIEW
+Subsection: 4.2
+Medium Risk customers: Every 8 years",25
+POLICY_0042,CHUNK_0013,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,4. PERIODIC KYC REVIEW,4.3,Low Risk customers: Every 10 years,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0013'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 4. PERIODIC KYC REVIEW
+Subsection: 4.3
+Low Risk customers: Every 10 years",25
+POLICY_0043,CHUNK_0013,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,4. PERIODIC KYC REVIEW,4.4,NRI accounts: Annual review mandatory,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,5,True,['CHUNK_0013'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 4. PERIODIC KYC REVIEW
+Subsection: 4.4
+NRI accounts: Annual review mandatory",24
+POLICY_0044,CHUNK_0013,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,4. PERIODIC KYC REVIEW,4.5,Dormant accounts: Full KYC on reactivation,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0013'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 4. PERIODIC KYC REVIEW
+Subsection: 4.5
+Dormant accounts: Full KYC on reactivation",25
+POLICY_0045,CHUNK_0014,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP),5.1,Customer must be physically present for live video interaction.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0014'],Original,True,Mixed audience,True,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)
+Subsection: 5.1
+Customer must be physically present for live video interaction.",30
+POLICY_0046,CHUNK_0014,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP),5.2,Liveliness check mandatory — static image not accepted.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0014'],Original,True,Mixed audience,True,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)
+Subsection: 5.2
+Liveliness check mandatory — static image not accepted.",29
+POLICY_0047,CHUNK_0014,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP),5.3,Facial match with OVD photograph to be conducted.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0014'],Original,True,Mixed audience,True,False,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)
+Subsection: 5.3
+Facial match with OVD photograph to be conducted.",29
+POLICY_0048,CHUNK_0014,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP),5.4,Agent must verify document details live on screen.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0014'],Original,True,Mixed audience,True,False,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)
+Subsection: 5.4
+Agent must verify document details live on screen.",29
+POLICY_0049,CHUNK_0014,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP),5.5,Session to be recorded and stored for 5 years.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0014'],Original,True,Mixed audience,True,False,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)
+Subsection: 5.5
+Session to be recorded and stored for 5 years.",30
+POLICY_0050,CHUNK_0014,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP),5.6,Geolocation of customer to be captured during V-CIP.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0014'],Original,True,Mixed audience,True,False,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)
+Subsection: 5.6
+Geolocation of customer to be captured during V-CIP.",29
+POLICY_0051,CHUNK_0015,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,6. CONSEQUENCES OF NON-COMPLIANCE,6.1,"Account to be restricted: No credits/debits above ₹10,000.",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0015'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 6. CONSEQUENCES OF NON-COMPLIANCE
+Subsection: 6.1
+Account to be restricted: No credits/debits above ₹10,000.",27
+POLICY_0052,CHUNK_0015,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,6. CONSEQUENCES OF NON-COMPLIANCE,6.2,Freeze after 6 months of pending KYC.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,7,True,['CHUNK_0015'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 6. CONSEQUENCES OF NON-COMPLIANCE
+Subsection: 6.2
+Freeze after 6 months of pending KYC.",26
+POLICY_0053,CHUNK_0015,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,6. CONSEQUENCES OF NON-COMPLIANCE,6.3,Account closure after 12 months if KYC not completed.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0015'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 6. CONSEQUENCES OF NON-COMPLIANCE
+Subsection: 6.3
+Account closure after 12 months if KYC not completed.",28
+POLICY_0054,CHUNK_0015,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,6. CONSEQUENCES OF NON-COMPLIANCE,6.4,Regulatory reporting to Financial Intelligence Unit (FIU-IND).,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,7,True,['CHUNK_0015'],Original,True,Internal staff,False,False,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 6. CONSEQUENCES OF NON-COMPLIANCE
+Subsection: 6.4
+Regulatory reporting to Financial Intelligence Unit (FIU-IND).",26
+POLICY_0055,CHUNK_0016,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,7. CUSTOMER RIGHTS,7.1,Right to be informed of KYC requirements at account opening.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0016'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 7. CUSTOMER RIGHTS
+Subsection: 7.1
+Right to be informed of KYC requirements at account opening.",28
+POLICY_0056,CHUNK_0016,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,7. CUSTOMER RIGHTS,7.2,Right to update KYC information at any branch.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0016'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 7. CUSTOMER RIGHTS
+Subsection: 7.2
+Right to update KYC information at any branch.",26
+POLICY_0057,CHUNK_0016,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,7. CUSTOMER RIGHTS,7.3,Right to appeal account freeze decision within 30 days.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0016'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 7. CUSTOMER RIGHTS
+Subsection: 7.3
+Right to appeal account freeze decision within 30 days.",27
+POLICY_0058,CHUNK_0016,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,7. CUSTOMER RIGHTS,7.4,Right to receive a copy of submitted documents.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0016'],Original,True,Customer-facing,False,True,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 7. CUSTOMER RIGHTS
+Subsection: 7.4
+Right to receive a copy of submitted documents.",26
+POLICY_0059,CHUNK_0017,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,8. STAFF OBLIGATIONS,8.1,Never photocopy OVDs without customer consent.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0017'],Original,True,Internal staff,False,False,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 8. STAFF OBLIGATIONS
+Subsection: 8.1
+Never photocopy OVDs without customer consent.",24
+POLICY_0060,CHUNK_0017,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,8. STAFF OBLIGATIONS,8.2,Mask Aadhaar number (last 4 digits only) in records.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0017'],Original,True,Internal staff,False,False,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 8. STAFF OBLIGATIONS
+Subsection: 8.2
+Mask Aadhaar number (last 4 digits only) in records.",27
+POLICY_0061,CHUNK_0017,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,8. STAFF OBLIGATIONS,8.3,Report suspicious customers to Compliance immediately.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0017'],Original,True,Internal staff,False,False,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 8. STAFF OBLIGATIONS
+Subsection: 8.3
+Report suspicious customers to Compliance immediately.",24
+POLICY_0062,CHUNK_0017,DOC_002,kyc_policy.txt,KYC,KYC & AML POLICY — CUSTOMER DUE DILIGENCE,8. STAFF OBLIGATIONS,8.4,Maintain customer confidentiality as per IT Act 2000.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0017'],Original,True,Internal staff,False,False,False,"Banking category: KYC
+Policy: KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+Section: 8. STAFF OBLIGATIONS
+Subsection: 8.4
+Maintain customer confidentiality as per IT Act 2000.",26
+POLICY_0063,CHUNK_0018,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,1. LOAN PRODUCT CATEGORIES,1.1,"Home Loan: Up to ₹5 crore, tenure up to 30 years, LTV max 80%",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,14,True,['CHUNK_0018'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 1. LOAN PRODUCT CATEGORIES
+Subsection: 1.1
+Home Loan: Up to ₹5 crore, tenure up to 30 years, LTV max 80%",29
+POLICY_0064,CHUNK_0018,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,1. LOAN PRODUCT CATEGORIES,1.2,"Personal Loan: Up to ₹30L, tenure up to 5 years, unsecured",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0018'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 1. LOAN PRODUCT CATEGORIES
+Subsection: 1.2
+Personal Loan: Up to ₹30L, tenure up to 5 years, unsecured",26
+POLICY_0065,CHUNK_0018,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,1. LOAN PRODUCT CATEGORIES,1.3,"Car Loan: Up to ₹50L, tenure up to 7 years, vehicle as collateral",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,13,True,['CHUNK_0018'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 1. LOAN PRODUCT CATEGORIES
+Subsection: 1.3
+Car Loan: Up to ₹50L, tenure up to 7 years, vehicle as collateral",28
+POLICY_0066,CHUNK_0018,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,1. LOAN PRODUCT CATEGORIES,1.4,"Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0018'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 1. LOAN PRODUCT CATEGORIES
+Subsection: 1.4
+Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study",26
+POLICY_0067,CHUNK_0018,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,1. LOAN PRODUCT CATEGORIES,1.5,"Business Loan: Up to ₹2 crore, secured/unsecured, tenure up to 7 years",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,12,True,['CHUNK_0018'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 1. LOAN PRODUCT CATEGORIES
+Subsection: 1.5
+Business Loan: Up to ₹2 crore, secured/unsecured, tenure up to 7 years",27
+POLICY_0068,CHUNK_0019,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,2. ELIGIBILITY CRITERIA,2.1,"Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,15,True,['CHUNK_0019'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 2. ELIGIBILITY CRITERIA
+Subsection: 2.1
+Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)",29
+POLICY_0069,CHUNK_0019,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,2. ELIGIBILITY CRITERIA,2.2,"Minimum CIBIL Score:
+  - Home Loan: 700
+  - Personal Loan: 720
+  - Car Loan: 680
+  - Business Loan: 700",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,19,True,['CHUNK_0019'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 2. ELIGIBILITY CRITERIA
+Subsection: 2.2
+Minimum CIBIL Score:
+  - Home Loan: 700
+  - Personal Loan: 720
+  - Car Loan: 680
+  - Business Loan: 700",33
+POLICY_0070,CHUNK_0019,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,2. ELIGIBILITY CRITERIA,2.3,"Minimum Income:
+  - Salaried: ₹25,000/month net take-home
+  - Self-employed: ₹3L annual net profit (ITR-based)",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,14,True,['CHUNK_0019'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 2. ELIGIBILITY CRITERIA
+Subsection: 2.3
+Minimum Income:
+  - Salaried: ₹25,000/month net take-home
+  - Self-employed: ₹3L annual net profit (ITR-based)",28
+POLICY_0071,CHUNK_0019,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,2. ELIGIBILITY CRITERIA,2.4,Employment stability: Minimum 2 years with current employer (salaried),Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0019'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 2. ELIGIBILITY CRITERIA
+Subsection: 2.4
+Employment stability: Minimum 2 years with current employer (salaried)",23
+POLICY_0072,CHUNK_0020,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,3. DOCUMENT CHECKLIST,3.1,"Common documents (all loans):
+  - KYC documents (Aadhaar + PAN)
+  - Last 6-month bank statement
+  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)
+  - Loan application form",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,30,True,['CHUNK_0020'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 3. DOCUMENT CHECKLIST
+Subsection: 3.1
+Common documents (all loans):
+  - KYC documents (Aadhaar + PAN)
+  - Last 6-month bank statement
+  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)
+  - Loan application form",44
+POLICY_0073,CHUNK_0020,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,3. DOCUMENT CHECKLIST,3.2,"Additional (Home Loan):
+  - Property documents, Title deed, Sale agreement
+  - NOC from builder/society
+  - Approved building plan",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,18,True,['CHUNK_0020'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 3. DOCUMENT CHECKLIST
+Subsection: 3.2
+Additional (Home Loan):
+  - Property documents, Title deed, Sale agreement
+  - NOC from builder/society
+  - Approved building plan",32
+POLICY_0074,CHUNK_0020,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,3. DOCUMENT CHECKLIST,3.3,"Additional (Business Loan):
+  - GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,20,True,"['CHUNK_0020', 'CHUNK_0021']",Merged overlapping continuation,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 3. DOCUMENT CHECKLIST
+Subsection: 3.3
+Additional (Business Loan):
+  - GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)",34
+POLICY_0075,CHUNK_0021,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,3. DOCUMENT CHECKLIST,,"GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)",Section or continuation,Customer-facing,Rule-refined - human review pending,Demonstration policy,16,True,['CHUNK_0021'],Preserved duplicate continuation,False,Customer-facing,False,False,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 3. DOCUMENT CHECKLIST
+GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)",28
+POLICY_0076,CHUNK_0022,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,4. PROCESSING TIMELINE,4.1,Personal Loan (pre-approved): Same day disbursement,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0022'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 4. PROCESSING TIMELINE
+Subsection: 4.1
+Personal Loan (pre-approved): Same day disbursement",20
+POLICY_0077,CHUNK_0022,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,4. PROCESSING TIMELINE,4.2,Personal Loan (standard): 3-5 working days,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0022'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 4. PROCESSING TIMELINE
+Subsection: 4.2
+Personal Loan (standard): 3-5 working days",20
+POLICY_0078,CHUNK_0022,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,4. PROCESSING TIMELINE,4.3,Home Loan: 15-21 working days (subject to legal/technical verification),Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0022'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 4. PROCESSING TIMELINE
+Subsection: 4.3
+Home Loan: 15-21 working days (subject to legal/technical verification)",23
+POLICY_0079,CHUNK_0022,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,4. PROCESSING TIMELINE,4.4,Car Loan: 2-3 working days after delivery challan,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0022'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 4. PROCESSING TIMELINE
+Subsection: 4.4
+Car Loan: 2-3 working days after delivery challan",22
+POLICY_0080,CHUNK_0022,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,4. PROCESSING TIMELINE,4.5,Business Loan: 7-10 working days,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,5,True,['CHUNK_0022'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 4. PROCESSING TIMELINE
+Subsection: 4.5
+Business Loan: 7-10 working days",19
+POLICY_0081,CHUNK_0023,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.1,"Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0023'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 5. INTEREST RATES (Indicative, subject to RBI policy)
+Subsection: 5.1
+Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)",29
+POLICY_0082,CHUNK_0023,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.2,Personal Loan: 10.5% – 18% p.a. (based on credit profile),Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0023'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 5. INTEREST RATES (Indicative, subject to RBI policy)
+Subsection: 5.2
+Personal Loan: 10.5% – 18% p.a. (based on credit profile)",29
+POLICY_0083,CHUNK_0023,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.3,Car Loan: 8.75% – 11% p.a.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0023'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 5. INTEREST RATES (Indicative, subject to RBI policy)
+Subsection: 5.3
+Car Loan: 8.75% – 11% p.a.",25
+POLICY_0084,CHUNK_0023,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.4,Education Loan: 8.5% – 12% p.a.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0023'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 5. INTEREST RATES (Indicative, subject to RBI policy)
+Subsection: 5.4
+Education Loan: 8.5% – 12% p.a.",25
+POLICY_0085,CHUNK_0023,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.5,Business Loan: 11% – 16% p.a.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0023'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 5. INTEREST RATES (Indicative, subject to RBI policy)
+Subsection: 5.5
+Business Loan: 11% – 16% p.a.",25
+POLICY_0086,CHUNK_0024,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,6. REJECTION REASONS & CUSTOMER COMMUNICATION,6.1,"Low credit score: Advise customer to clear dues, avoid new credit, wait 6 months.",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,14,True,['CHUNK_0024'],Original,True,Mixed audience,True,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 6. REJECTION REASONS & CUSTOMER COMMUNICATION
+Subsection: 6.1
+Low credit score: Advise customer to clear dues, avoid new credit, wait 6 months.",31
+POLICY_0087,CHUNK_0024,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,6. REJECTION REASONS & CUSTOMER COMMUNICATION,6.2,Insufficient income: Advise add co-applicant or opt for lower loan amount.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0024'],Original,True,Mixed audience,True,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 6. REJECTION REASONS & CUSTOMER COMMUNICATION
+Subsection: 6.2
+Insufficient income: Advise add co-applicant or opt for lower loan amount.",28
+POLICY_0088,CHUNK_0024,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,6. REJECTION REASONS & CUSTOMER COMMUNICATION,6.3,Document deficiency: Provide specific document list; customer can reapply within 30 days.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,12,True,['CHUNK_0024'],Original,True,Mixed audience,True,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 6. REJECTION REASONS & CUSTOMER COMMUNICATION
+Subsection: 6.3
+Document deficiency: Provide specific document list; customer can reapply within 30 days.",29
+POLICY_0089,CHUNK_0024,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,6. REJECTION REASONS & CUSTOMER COMMUNICATION,6.4,Negative credit history: Advise seek credit counselling; wait 12 months.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0024'],Original,True,Mixed audience,True,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 6. REJECTION REASONS & CUSTOMER COMMUNICATION
+Subsection: 6.4
+Negative credit history: Advise seek credit counselling; wait 12 months.",27
+POLICY_0090,CHUNK_0024,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,6. REJECTION REASONS & CUSTOMER COMMUNICATION,6.5,All rejection letters must be issued within 3 working days of decision.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,12,True,['CHUNK_0024'],Original,True,Mixed audience,True,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 6. REJECTION REASONS & CUSTOMER COMMUNICATION
+Subsection: 6.5
+All rejection letters must be issued within 3 working days of decision.",29
+POLICY_0091,CHUNK_0025,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,7. FORECLOSURE & PART-PREPAYMENT,7.1,Floating rate loans: No foreclosure charges (as per RBI directive).,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0025'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 7. FORECLOSURE & PART-PREPAYMENT
+Subsection: 7.1
+Floating rate loans: No foreclosure charges (as per RBI directive).",25
+POLICY_0092,CHUNK_0025,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,7. FORECLOSURE & PART-PREPAYMENT,7.2,Fixed rate personal loans: 2% of outstanding principal.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0025'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 7. FORECLOSURE & PART-PREPAYMENT
+Subsection: 7.2
+Fixed rate personal loans: 2% of outstanding principal.",23
+POLICY_0093,CHUNK_0025,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,7. FORECLOSURE & PART-PREPAYMENT,7.3,"Part-prepayment: Minimum ₹10,000; maximum 3 times per year.",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0025'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 7. FORECLOSURE & PART-PREPAYMENT
+Subsection: 7.3
+Part-prepayment: Minimum ₹10,000; maximum 3 times per year.",23
+POLICY_0094,CHUNK_0025,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,7. FORECLOSURE & PART-PREPAYMENT,7.4,No-dues certificate: Issued within 7 working days of final payment.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0025'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 7. FORECLOSURE & PART-PREPAYMENT
+Subsection: 7.4
+No-dues certificate: Issued within 7 working days of final payment.",25
+POLICY_0095,CHUNK_0026,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,8. GRIEVANCE REDRESSAL,8.1,Level 1: Branch manager — resolution within 5 working days.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0026'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 8. GRIEVANCE REDRESSAL
+Subsection: 8.1
+Level 1: Branch manager — resolution within 5 working days.",24
+POLICY_0096,CHUNK_0026,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,8. GRIEVANCE REDRESSAL,8.2,Level 2: Nodal Officer — resolution within 15 working days.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0026'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 8. GRIEVANCE REDRESSAL
+Subsection: 8.2
+Level 2: Nodal Officer — resolution within 15 working days.",24
+POLICY_0097,CHUNK_0026,DOC_003,loan_processing_policy.txt,Loan,RETAIL LOAN PROCESSING POLICY,8. GRIEVANCE REDRESSAL,8.3,Level 3: Banking Ombudsman — if unresolved within 30 days.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0026'],Original,True,Customer-facing,False,True,False,"Banking category: Loan
+Policy: RETAIL LOAN PROCESSING POLICY
+Section: 8. GRIEVANCE REDRESSAL
+Subsection: 8.3
+Level 3: Banking Ombudsman — if unresolved within 30 days.",24
+POLICY_0098,CHUNK_0027,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,1. SCOPE,,"This policy covers disputes related to:
+  - Failed transactions (amount debited, not credited to beneficiary)
+  - Duplicate charges
+  - Merchant disputes (goods/services not received)
+  - ATM cash-not-dispensed complaints
+  - UPI failure reversals",Section or continuation,Customer-facing,Rule-refined - human review pending,Demonstration policy,32,True,['CHUNK_0027'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 1. SCOPE
+This policy covers disputes related to:
+  - Failed transactions (amount debited, not credited to beneficiary)
+  - Duplicate charges
+  - Merchant disputes (goods/services not received)
+  - ATM cash-not-dispensed complaints
+  - UPI failure reversals",44
+POLICY_0099,CHUNK_0028,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,2. AUTO-REVERSAL TIMELINES (RBI Mandate),2.1,UPI failed transactions: Auto-reversal within T+1 business day,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0028'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 2. AUTO-REVERSAL TIMELINES (RBI Mandate)
+Subsection: 2.1
+UPI failed transactions: Auto-reversal within T+1 business day",25
+POLICY_0100,CHUNK_0028,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,2. AUTO-REVERSAL TIMELINES (RBI Mandate),2.2,IMPS failed transactions: Auto-reversal within T+1 business day,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0028'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 2. AUTO-REVERSAL TIMELINES (RBI Mandate)
+Subsection: 2.2
+IMPS failed transactions: Auto-reversal within T+1 business day",25
+POLICY_0101,CHUNK_0028,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,2. AUTO-REVERSAL TIMELINES (RBI Mandate),2.3,NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,14,True,['CHUNK_0028'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 2. AUTO-REVERSAL TIMELINES (RBI Mandate)
+Subsection: 2.3
+NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day",31
+POLICY_0102,CHUNK_0028,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,2. AUTO-REVERSAL TIMELINES (RBI Mandate),2.4,Card declined transactions: Immediate (no amount deducted),Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,7,True,['CHUNK_0028'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 2. AUTO-REVERSAL TIMELINES (RBI Mandate)
+Subsection: 2.4
+Card declined transactions: Immediate (no amount deducted)",24
+POLICY_0103,CHUNK_0028,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,2. AUTO-REVERSAL TIMELINES (RBI Mandate),2.5,ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed),Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0028'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 2. AUTO-REVERSAL TIMELINES (RBI Mandate)
+Subsection: 2.5
+ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed)",27
+POLICY_0104,CHUNK_0029,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,3. MERCHANT DISPUTE PROCESS,3.1,Customer raises dispute within 30 days of transaction.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0029'],Original,True,Mixed audience,True,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 3. MERCHANT DISPUTE PROCESS
+Subsection: 3.1
+Customer raises dispute within 30 days of transaction.",24
+POLICY_0105,CHUNK_0029,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,3. MERCHANT DISPUTE PROCESS,3.2,Bank raises chargeback with card network within 5 days.,Numbered subsection,Internal staff,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0029'],Original,True,Mixed audience,True,False,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 3. MERCHANT DISPUTE PROCESS
+Subsection: 3.2
+Bank raises chargeback with card network within 5 days.",25
+POLICY_0106,CHUNK_0029,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,3. MERCHANT DISPUTE PROCESS,3.3,"Provisional credit within 10 working days (amounts > ₹1,000).",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0029'],Original,True,Mixed audience,True,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 3. MERCHANT DISPUTE PROCESS
+Subsection: 3.3
+Provisional credit within 10 working days (amounts > ₹1,000).",25
+POLICY_0107,CHUNK_0029,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,3. MERCHANT DISPUTE PROCESS,3.4,"If merchant provides valid proof: Chargeback rejected, provisional credit reversed.",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0029'],Original,True,Mixed audience,True,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 3. MERCHANT DISPUTE PROCESS
+Subsection: 3.4
+If merchant provides valid proof: Chargeback rejected, provisional credit reversed.",26
+POLICY_0108,CHUNK_0029,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,3. MERCHANT DISPUTE PROCESS,3.5,Final resolution within 45 working days.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,6,True,['CHUNK_0029'],Original,True,Mixed audience,True,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 3. MERCHANT DISPUTE PROCESS
+Subsection: 3.5
+Final resolution within 45 working days.",22
+POLICY_0109,CHUNK_0030,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,4. REFUND MODES,4.1,"Original payment mode preferred (card refund to card, UPI to source account).",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,12,True,['CHUNK_0030'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 4. REFUND MODES
+Subsection: 4.1
+Original payment mode preferred (card refund to card, UPI to source account).",27
+POLICY_0110,CHUNK_0030,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,4. REFUND MODES,4.2,NEFT if original mode unavailable.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,5,True,['CHUNK_0030'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 4. REFUND MODES
+Subsection: 4.2
+NEFT if original mode unavailable.",20
+POLICY_0111,CHUNK_0030,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,4. REFUND MODES,4.3,"Cheque in exceptional cases (account closed, etc.).",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,7,True,['CHUNK_0030'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 4. REFUND MODES
+Subsection: 4.3
+Cheque in exceptional cases (account closed, etc.).",22
+POLICY_0112,CHUNK_0030,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,4. REFUND MODES,4.4,"No cash refunds above ₹2,000.",Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,5,True,['CHUNK_0030'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 4. REFUND MODES
+Subsection: 4.4
+No cash refunds above ₹2,000.",20
+POLICY_0113,CHUNK_0031,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,5. ESCALATION MATRIX,5.1,"Frontline Agent: Handle standard disputes (< ₹10,000, < 30 days old).",Numbered subsection,Mixed audience,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0031'],Original,True,Mixed audience,False,False,True,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 5. ESCALATION MATRIX
+Subsection: 5.1
+Frontline Agent: Handle standard disputes (< ₹10,000, < 30 days old).",26
+POLICY_0114,CHUNK_0031,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,5. ESCALATION MATRIX,5.2,"Senior Agent: Disputes ₹10,000–₹1,00,000 or > 30 days.",Numbered subsection,Mixed audience,Rule-refined - human review pending,Demonstration policy,8,True,['CHUNK_0031'],Original,True,Mixed audience,False,False,True,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 5. ESCALATION MATRIX
+Subsection: 5.2
+Senior Agent: Disputes ₹10,000–₹1,00,000 or > 30 days.",23
+POLICY_0115,CHUNK_0031,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,5. ESCALATION MATRIX,5.3,"Nodal Officer: > ₹1,00,000 or unresolved after 15 days.",Numbered subsection,Mixed audience,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0031'],Original,True,Mixed audience,False,False,True,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 5. ESCALATION MATRIX
+Subsection: 5.3
+Nodal Officer: > ₹1,00,000 or unresolved after 15 days.",24
+POLICY_0116,CHUNK_0031,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,5. ESCALATION MATRIX,5.4,"Grievance Redressal Officer: Legal notices, media complaints, ombudsman cases.",Numbered subsection,Mixed audience,Rule-refined - human review pending,Demonstration policy,9,True,['CHUNK_0031'],Original,True,Mixed audience,False,False,True,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 5. ESCALATION MATRIX
+Subsection: 5.4
+Grievance Redressal Officer: Legal notices, media complaints, ombudsman cases.",24
+POLICY_0117,CHUNK_0032,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,6. CUSTOMER COMPENSATION,6.1,If ATM delay > 5 days: ₹100 per day credited automatically.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0032'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 6. CUSTOMER COMPENSATION
+Subsection: 6.1
+If ATM delay > 5 days: ₹100 per day credited automatically.",26
+POLICY_0118,CHUNK_0032,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,6. CUSTOMER COMPENSATION,6.2,If bank error causes loss: Full amount + 2% per annum interest from transaction date.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,15,True,['CHUNK_0032'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 6. CUSTOMER COMPENSATION
+Subsection: 6.2
+If bank error causes loss: Full amount + 2% per annum interest from transaction date.",30
+POLICY_0119,CHUNK_0032,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,6. CUSTOMER COMPENSATION,6.3,NEFT/RTGS wrong credit (bank error): Full refund within 2 working days.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,11,True,['CHUNK_0032'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 6. CUSTOMER COMPENSATION
+Subsection: 6.3
+NEFT/RTGS wrong credit (bank error): Full refund within 2 working days.",26
+POLICY_0120,CHUNK_0032,DOC_004,refund_dispute_policy.txt,Refund/Dispute,REFUND & DISPUTE RESOLUTION POLICY,6. CUSTOMER COMPENSATION,6.4,NACH mandate wrong debit: Refund + ₹500 compensation per incident.,Numbered subsection,Customer-facing,Rule-refined - human review pending,Demonstration policy,10,True,['CHUNK_0032'],Original,True,Customer-facing,False,True,False,"Banking category: Refund/Dispute
+Policy: REFUND & DISPUTE RESOLUTION POLICY
+Section: 6. CUSTOMER COMPENSATION
+Subsection: 6.4
+NACH mandate wrong debit: Refund + ₹500 compensation per incident.",25

@@ -1,0 +1,294 @@
+[
+    {
+        "query": "What documents are required for KYC?",
+        "raw_output": "{\n  \"answer\": \"For KYC, you will need the following documents:\\n- Aadhaar (mandatory for resident Indians)\\n- Passport\\n- Driving Licence\\n- Voter's Identity Card\\n- NREGA Job Card\\n- PAN Card (for financial transactions > ₹50,000)\\n- Certificate of Incorporation\\n- Memorandum and Articles of Association\\n- Board Resolution\\n- PAN of entity and all directors/partners\\n- Proof of registered office address\\n- Photographs for high-value, high-risk customers.\\n\\nPlease note that the documents required may vary based on the account type and risk level.\",\n  \"citations\": [\"CHUNK_0011\", \"CHUNK_0012\", \"CHUNK_0016\"],\n  \"evidence_sufficient\": true\n}",
+        "answer": "For KYC, you will need the following documents:\n- Aadhaar (mandatory for resident Indians)\n- Passport\n- Driving Licence\n- Voter's Identity Card\n- NREGA Job Card\n- PAN Card (for financial transactions > ₹50,000)\n- Certificate of Incorporation\n- Memorandum and Articles of Association\n- Board Resolution\n- PAN of entity and all directors/partners\n- Proof of registered office address\n- Photographs for high-value, high-risk customers.\n\nPlease note that the documents required may vary based on the account type and risk level.",
+        "formatted_response": "For KYC, you will need the following documents:\n- Aadhaar (mandatory for resident Indians)\n- Passport\n- Driving Licence\n- Voter's Identity Card\n- NREGA Job Card\n- PAN Card (for financial transactions > ₹50,000)\n- Certificate of Incorporation\n- Memorandum and Articles of Association\n- Board Resolution\n- PAN of entity and all directors/partners\n- Proof of registered office address\n- Photographs for high-value, high-risk customers.\n\nPlease note that the documents required may vary based on the account type and risk level.\n\nPolicy references: [CHUNK_0011], [CHUNK_0012], [CHUNK_0016]",
+        "citations": [
+            "CHUNK_0011",
+            "CHUNK_0012",
+            "CHUNK_0016"
+        ],
+        "evidence_sufficient": true,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0011",
+                "CHUNK_0012",
+                "CHUNK_0016"
+            ],
+            "invalid_references": []
+        },
+        "generation_time_seconds": 3.2843,
+        "retrieved_evidence": [
+            {
+                "chunk_id": "CHUNK_0011",
+                "section": "2. CUSTOMER IDENTIFICATION REQUIREMENTS",
+                "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\n2. CUSTOMER IDENTIFICATION REQUIREMENTS\n2.1 Officially Valid Documents (OVDs) for Individuals:\n  - Aadhaar (mandatory for resident Indians)\n  - Passport\n  - Driving Licence\n  - Voter's Identity Card\n  - NREGA Job Card\n  - PAN Card (for financial transactions > ₹50,000)\n\n2.2 Documents for Non-Individuals (Companies/Firms):\n  - Certificate of Incorporation\n  - Memorandum and Articles of Association\n  - Board Resolution\n  - PAN of entity and all directors/partners\n  - Proof of registered office address"
+            },
+            {
+                "chunk_id": "CHUNK_0012",
+                "section": "3. KYC CATEGORIES",
+                "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\n3. KYC CATEGORIES\n3.1 Simplified KYC: Applicable for low-risk accounts with annual credit < ₹1L.\n3.2 Full KYC: Mandatory for all other accounts. Requires OVD + photograph.\n3.3 Enhanced Due Diligence (EDD): Mandatory for PEP, NRI, high-value, high-risk customers."
+            },
+            {
+                "chunk_id": "CHUNK_0016",
+                "section": "7. CUSTOMER RIGHTS",
+                "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\n7. CUSTOMER RIGHTS\n7.1 Right to be informed of KYC requirements at account opening.\n7.2 Right to update KYC information at any branch.\n7.3 Right to appeal account freeze decision within 30 days.\n7.4 Right to receive a copy of submitted documents."
+            }
+        ],
+        "finish_reason": "stop",
+        "token_usage": {
+            "completion_tokens": 177,
+            "prompt_tokens": 604,
+            "total_tokens": 781,
+            "prompt_tokens_details": {
+                "cached_tokens": 6
+            }
+        }
+    },
+    {
+        "query": "What happens if I do not complete my KYC?",
+        "raw_output": "{\n  \"answer\": \"If you do not complete your KYC, your account will be restricted from receiving credits or debits above ₹10,000. After 6 months of pending KYC, your account will be frozen. If the KYC is not completed after 12 months, your account will be closed. Additionally, you will be required to report to the Financial Intelligence Unit (FIU-IND) as per the KYC & AML policy.\",\n  \"citations\": [\"CHUNK_0015\", \"CHUNK_0016\", \"CHUNK_0013\"],\n  \"evidence_sufficient\": true\n}",
+        "answer": "If you do not complete your KYC, your account will be restricted from receiving credits or debits above ₹10,000. After 6 months of pending KYC, your account will be frozen. If the KYC is not completed after 12 months, your account will be closed. Additionally, you will be required to report to the Financial Intelligence Unit (FIU-IND) as per the KYC & AML policy.",
+        "formatted_response": "If you do not complete your KYC, your account will be restricted from receiving credits or debits above ₹10,000. After 6 months of pending KYC, your account will be frozen. If the KYC is not completed after 12 months, your account will be closed. Additionally, you will be required to report to the Financial Intelligence Unit (FIU-IND) as per the KYC & AML policy.\n\nPolicy references: [CHUNK_0015], [CHUNK_0016], [CHUNK_0013]",
+        "citations": [
+            "CHUNK_0015",
+            "CHUNK_0016",
+            "CHUNK_0013"
+        ],
+        "evidence_sufficient": true,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0013",
+                "CHUNK_0015",
+                "CHUNK_0016"
+            ],
+            "invalid_references": []
+        },
+        "generation_time_seconds": 2.2347,
+        "retrieved_evidence": [
+            {
+                "chunk_id": "CHUNK_0015",
+                "section": "6. CONSEQUENCES OF NON-COMPLIANCE",
+                "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\n6. CONSEQUENCES OF NON-COMPLIANCE\n6.1 Account to be restricted: No credits/debits above ₹10,000.\n6.2 Freeze after 6 months of pending KYC.\n6.3 Account closure after 12 months if KYC not completed.\n6.4 Regulatory reporting to Financial Intelligence Unit (FIU-IND)."
+            },
+            {
+                "chunk_id": "CHUNK_0016",
+                "section": "7. CUSTOMER RIGHTS",
+                "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\n7. CUSTOMER RIGHTS\n7.1 Right to be informed of KYC requirements at account opening.\n7.2 Right to update KYC information at any branch.\n7.3 Right to appeal account freeze decision within 30 days.\n7.4 Right to receive a copy of submitted documents."
+            },
+            {
+                "chunk_id": "CHUNK_0013",
+                "section": "4. PERIODIC KYC REVIEW",
+                "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\n4. PERIODIC KYC REVIEW\n4.1 High Risk customers: Every 2 years\n4.2 Medium Risk customers: Every 8 years\n4.3 Low Risk customers: Every 10 years\n4.4 NRI accounts: Annual review mandatory\n4.5 Dormant accounts: Full KYC on reactivation"
+            }
+        ],
+        "finish_reason": "stop",
+        "token_usage": {
+            "completion_tokens": 145,
+            "prompt_tokens": 558,
+            "total_tokens": 703,
+            "prompt_tokens_details": {
+                "cached_tokens": 156
+            }
+        }
+    },
+    {
+        "query": "What are the eligibility requirements for a personal loan?",
+        "raw_output": "{\n  \"answer\": \"To qualify for a personal loan, you must meet the following criteria:\\n\\n1. Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed).\\n2. Minimum CIBIL Score:\\n   - Home Loan: 700\\n   - Personal Loan: 720\\n   - Car Loan: 680\\n   - Business Loan: 700\\n3. Minimum Income:\\n   - Salaried: ₹25,000/month net take-home\\n   - Self-employed: ₹3L annual net profit (ITR-based)\\n4. Employment stability: Minimum 2 years with current employer (salaried).\\n\\nAdditionally, you will need to provide common documents such as KYC documents (Aadhaar + PAN), last 6-month bank statement, last 3-month salary slips (salaried), or last 2-year ITR (self-employed), and a loan application form.\\n\\nFor additional documents, you may need to provide property documents, Title deed, Sale agreement, NOC from builder/society, approved building plan, GST returns (last 2 years), audited balance sheet, and business continuity proof (minimum 3 years).\",\n  \"citations\": [\"CHUNK_0019\", \"CHUNK_0018\", \"CHUNK_0020\"],\n  \"evidence_sufficient\": true\n}",
+        "answer": "To qualify for a personal loan, you must meet the following criteria:\n\n1. Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed).\n2. Minimum CIBIL Score:\n   - Home Loan: 700\n   - Personal Loan: 720\n   - Car Loan: 680\n   - Business Loan: 700\n3. Minimum Income:\n   - Salaried: ₹25,000/month net take-home\n   - Self-employed: ₹3L annual net profit (ITR-based)\n4. Employment stability: Minimum 2 years with current employer (salaried).\n\nAdditionally, you will need to provide common documents such as KYC documents (Aadhaar + PAN), last 6-month bank statement, last 3-month salary slips (salaried), or last 2-year ITR (self-employed), and a loan application form.\n\nFor additional documents, you may need to provide property documents, Title deed, Sale agreement, NOC from builder/society, approved building plan, GST returns (last 2 years), audited balance sheet, and business continuity proof (minimum 3 years).",
+        "formatted_response": "To qualify for a personal loan, you must meet the following criteria:\n\n1. Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed).\n2. Minimum CIBIL Score:\n   - Home Loan: 700\n   - Personal Loan: 720\n   - Car Loan: 680\n   - Business Loan: 700\n3. Minimum Income:\n   - Salaried: ₹25,000/month net take-home\n   - Self-employed: ₹3L annual net profit (ITR-based)\n4. Employment stability: Minimum 2 years with current employer (salaried).\n\nAdditionally, you will need to provide common documents such as KYC documents (Aadhaar + PAN), last 6-month bank statement, last 3-month salary slips (salaried), or last 2-year ITR (self-employed), and a loan application form.\n\nFor additional documents, you may need to provide property documents, Title deed, Sale agreement, NOC from builder/society, approved building plan, GST returns (last 2 years), audited balance sheet, and business continuity proof (minimum 3 years).\n\nPolicy references: [CHUNK_0019], [CHUNK_0018], [CHUNK_0020]",
+        "citations": [
+            "CHUNK_0019",
+            "CHUNK_0018",
+            "CHUNK_0020"
+        ],
+        "evidence_sufficient": true,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0018",
+                "CHUNK_0019",
+                "CHUNK_0020"
+            ],
+            "invalid_references": []
+        },
+        "generation_time_seconds": 4.9784,
+        "retrieved_evidence": [
+            {
+                "chunk_id": "CHUNK_0019",
+                "section": "2. ELIGIBILITY CRITERIA",
+                "text": "RETAIL LOAN PROCESSING POLICY\n2. ELIGIBILITY CRITERIA\n2.1 Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)\n2.2 Minimum CIBIL Score:\n  - Home Loan: 700\n  - Personal Loan: 720\n  - Car Loan: 680\n  - Business Loan: 700\n2.3 Minimum Income:\n  - Salaried: ₹25,000/month net take-home\n  - Self-employed: ₹3L annual net profit (ITR-based)\n2.4 Employment stability: Minimum 2 years with current employer (salaried)"
+            },
+            {
+                "chunk_id": "CHUNK_0018",
+                "section": "1. LOAN PRODUCT CATEGORIES",
+                "text": "RETAIL LOAN PROCESSING POLICY\n1. LOAN PRODUCT CATEGORIES\n1.1 Home Loan: Up to ₹5 crore, tenure up to 30 years, LTV max 80%\n1.2 Personal Loan: Up to ₹30L, tenure up to 5 years, unsecured\n1.3 Car Loan: Up to ₹50L, tenure up to 7 years, vehicle as collateral\n1.4 Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study\n1.5 Business Loan: Up to ₹2 crore, secured/unsecured, tenure up to 7 years"
+            },
+            {
+                "chunk_id": "CHUNK_0020",
+                "section": "3. DOCUMENT CHECKLIST",
+                "text": "RETAIL LOAN PROCESSING POLICY\n3. DOCUMENT CHECKLIST\n3.1 Common documents (all loans):\n  - KYC documents (Aadhaar + PAN)\n  - Last 6-month bank statement\n  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)\n  - Loan application form\n\n3.2 Additional (Home Loan):\n  - Property documents, Title deed, Sale agreement\n  - NOC from builder/society\n  - Approved building plan\n\n3.3 Additional (Business Loan):\n  - GST returns (last 2 years)\n  - Audited balance sheet\n  - Business continuity proof (min 3"
+            }
+        ],
+        "finish_reason": "stop",
+        "token_usage": {
+            "completion_tokens": 323,
+            "prompt_tokens": 740,
+            "total_tokens": 1063,
+            "prompt_tokens_details": {
+                "cached_tokens": 156
+            }
+        }
+    },
+    {
+        "query": "What are the foreclosure charges for a fixed-rate personal loan?",
+        "raw_output": "{\n  \"answer\": \"For a fixed-rate personal loan, the foreclosure charges are 2% of the outstanding principal.\",\n  \"citations\": [\"CHUNK_0025\", \"CHUNK_0023\", \"CHUNK_0026\"],\n  \"evidence_sufficient\": true\n}",
+        "answer": "For a fixed-rate personal loan, the foreclosure charges are 2% of the outstanding principal.",
+        "formatted_response": "For a fixed-rate personal loan, the foreclosure charges are 2% of the outstanding principal.\n\nPolicy references: [CHUNK_0025], [CHUNK_0023], [CHUNK_0026]",
+        "citations": [
+            "CHUNK_0025",
+            "CHUNK_0023",
+            "CHUNK_0026"
+        ],
+        "evidence_sufficient": true,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0023",
+                "CHUNK_0025",
+                "CHUNK_0026"
+            ],
+            "invalid_references": []
+        },
+        "generation_time_seconds": 1.4069,
+        "retrieved_evidence": [
+            {
+                "chunk_id": "CHUNK_0025",
+                "section": "7. FORECLOSURE & PART-PREPAYMENT",
+                "text": "RETAIL LOAN PROCESSING POLICY\n7. FORECLOSURE & PART-PREPAYMENT\n7.1 Floating rate loans: No foreclosure charges (as per RBI directive).\n7.2 Fixed rate personal loans: 2% of outstanding principal.\n7.3 Part-prepayment: Minimum ₹10,000; maximum 3 times per year.\n7.4 No-dues certificate: Issued within 7 working days of final payment."
+            },
+            {
+                "chunk_id": "CHUNK_0023",
+                "section": "5. INTEREST RATES (Indicative, subject to RBI policy)",
+                "text": "RETAIL LOAN PROCESSING POLICY\n5. INTEREST RATES (Indicative, subject to RBI policy)\n5.1 Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)\n5.2 Personal Loan: 10.5% – 18% p.a. (based on credit profile)\n5.3 Car Loan: 8.75% – 11% p.a.\n5.4 Education Loan: 8.5% – 12% p.a.\n5.5 Business Loan: 11% – 16% p.a."
+            },
+            {
+                "chunk_id": "CHUNK_0026",
+                "section": "8. GRIEVANCE REDRESSAL",
+                "text": "RETAIL LOAN PROCESSING POLICY\n8. GRIEVANCE REDRESSAL\n8.1 Level 1: Branch manager — resolution within 5 working days.\n8.2 Level 2: Nodal Officer — resolution within 15 working days.\n8.3 Level 3: Banking Ombudsman — if unresolved within 30 days."
+            }
+        ],
+        "finish_reason": "stop",
+        "token_usage": {
+            "completion_tokens": 72,
+            "prompt_tokens": 620,
+            "total_tokens": 692,
+            "prompt_tokens_details": {
+                "cached_tokens": 158
+            }
+        }
+    },
+    {
+        "query": "What compensation applies when an ATM fails to dispense cash?",
+        "raw_output": "{\n  \"answer\": \"When an ATM fails to dispense cash, the compensation typically depends on the merchant's response within the 30-day period. If the merchant rejects the dispute, the bank will file a pre-arbitration. If the dispute is not resolved through pre-arbitration, the final resolution will be handled by the card network. For delays beyond 7 days, the customer is responsible for the transaction amount, subject to investigation. For delays of 4-7 days, the customer is responsible for ₹10,000.\",\n  \"citations\": [\"CHUNK_0003\", \"CHUNK_0005\"],\n  \"evidence_sufficient\": true\n}",
+        "answer": "When an ATM fails to dispense cash, the compensation typically depends on the merchant's response within the 30-day period. If the merchant rejects the dispute, the bank will file a pre-arbitration. If the dispute is not resolved through pre-arbitration, the final resolution will be handled by the card network. For delays beyond 7 days, the customer is responsible for the transaction amount, subject to investigation. For delays of 4-7 days, the customer is responsible for ₹10,000.",
+        "formatted_response": "When an ATM fails to dispense cash, the compensation typically depends on the merchant's response within the 30-day period. If the merchant rejects the dispute, the bank will file a pre-arbitration. If the dispute is not resolved through pre-arbitration, the final resolution will be handled by the card network. For delays beyond 7 days, the customer is responsible for the transaction amount, subject to investigation. For delays of 4-7 days, the customer is responsible for ₹10,000.\n\nPolicy references: [CHUNK_0003], [CHUNK_0005]",
+        "citations": [
+            "CHUNK_0003",
+            "CHUNK_0005"
+        ],
+        "evidence_sufficient": true,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0003",
+                "CHUNK_0005"
+            ],
+            "invalid_references": []
+        },
+        "generation_time_seconds": 2.562,
+        "retrieved_evidence": [
+            {
+                "chunk_id": "CHUNK_0007",
+                "section": "7. CHARGEBACK PROCESS",
+                "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n7. CHARGEBACK PROCESS\n7.1 First Presentment: Bank sends dispute to merchant's acquirer.\n7.2 Merchant Response: Merchant has 30 days to respond.\n7.3 Pre-Arbitration: If merchant rejects, bank files pre-arbitration.\n7.4 Arbitration: Final resolution by card network (Visa/Mastercard/RuPay)."
+            },
+            {
+                "chunk_id": "CHUNK_0003",
+                "section": "3. CUSTOMER REPORTING PROCESS",
+                "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.\n3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+            },
+            {
+                "chunk_id": "CHUNK_0005",
+                "section": "5. RISK CLASSIFICATION",
+                "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n5. RISK CLASSIFICATION\nHIGH RISK — Immediate escalation required:\n  - Transaction amount > ₹50,000\n  - Multiple fraudulent transactions\n  - Suspected SIM swap or phishing\n  - Cross-border fraudulent transactions\n  - Account takeover attempt\n\nMEDIUM RISK — Senior agent review:\n  - Transaction amount ₹10,000–₹50,000\n  - Single unauthorized recurring charge\n  - Merchant dispute\n\nLOW RISK — Standard agent handling:\n  - Transaction amount < ₹10,000\n  - Suspected duplicate charge\n  - Subscription dispute"
+            }
+        ],
+        "finish_reason": "stop",
+        "token_usage": {
+            "completion_tokens": 152,
+            "prompt_tokens": 670,
+            "total_tokens": 822,
+            "prompt_tokens_details": {
+                "cached_tokens": 156
+            }
+        }
+    },
+    {
+        "query": "What should I do if someone steals money from my account?",
+        "raw_output": "{\n  \"answer\": \"If someone steals money from your account, you should report the unauthorized transaction within 72 hours. You can do this by calling the toll-free helpline, using the mobile banking application to report fraud, visiting the nearest branch, or writing a complaint to the nodal officer. If you report within 3 working days, you are eligible for zero liability. If you report after 3 days but within 7 days, your liability is limited to ₹10,000. If you report after 7 days, your liability is based on the transaction amount, subject to investigation. For high-risk cases, we recommend blocking all payment instruments, resetting net banking and mobile banking credentials, and notifying the fraud risk team within 1 hour. If the amount is ₹50,000 or more, we also recommend filing a Suspicious Activity Report (SAR) with the Financial Intelligence Unit (FIU-IND) if the amount is greater than ₹5L. Preserve all logs and transaction records for 7 years, and initiate a chargeback with the acquiring bank within 24 hours for card fraud.\",\n  \"citations\": [\"CHUNK_0003\", \"CHUNK_0006\", \"CHUNK_0005\"],\n  \"evidence_sufficient\": true\n}",
+        "answer": "If someone steals money from your account, you should report the unauthorized transaction within 72 hours. You can do this by calling the toll-free helpline, using the mobile banking application to report fraud, visiting the nearest branch, or writing a complaint to the nodal officer. If you report within 3 working days, you are eligible for zero liability. If you report after 3 days but within 7 days, your liability is limited to ₹10,000. If you report after 7 days, your liability is based on the transaction amount, subject to investigation. For high-risk cases, we recommend blocking all payment instruments, resetting net banking and mobile banking credentials, and notifying the fraud risk team within 1 hour. If the amount is ₹50,000 or more, we also recommend filing a Suspicious Activity Report (SAR) with the Financial Intelligence Unit (FIU-IND) if the amount is greater than ₹5L. Preserve all logs and transaction records for 7 years, and initiate a chargeback with the acquiring bank within 24 hours for card fraud.",
+        "formatted_response": "If someone steals money from your account, you should report the unauthorized transaction within 72 hours. You can do this by calling the toll-free helpline, using the mobile banking application to report fraud, visiting the nearest branch, or writing a complaint to the nodal officer. If you report within 3 working days, you are eligible for zero liability. If you report after 3 days but within 7 days, your liability is limited to ₹10,000. If you report after 7 days, your liability is based on the transaction amount, subject to investigation. For high-risk cases, we recommend blocking all payment instruments, resetting net banking and mobile banking credentials, and notifying the fraud risk team within 1 hour. If the amount is ₹50,000 or more, we also recommend filing a Suspicious Activity Report (SAR) with the Financial Intelligence Unit (FIU-IND) if the amount is greater than ₹5L. Preserve all logs and transaction records for 7 years, and initiate a chargeback with the acquiring bank within 24 hours for card fraud.\n\nPolicy references: [CHUNK_0003], [CHUNK_0006], [CHUNK_0005]",
+        "citations": [
+            "CHUNK_0003",
+            "CHUNK_0006",
+            "CHUNK_0005"
+        ],
+        "evidence_sufficient": true,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0003",
+                "CHUNK_0005",
+                "CHUNK_0006"
+            ],
+            "invalid_references": []
+        },
+        "generation_time_seconds": 4.3242,
+        "retrieved_evidence": [
+            {
+                "chunk_id": "CHUNK_0003",
+                "section": "3. CUSTOMER REPORTING PROCESS",
+                "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.\n3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+            },
+            {
+                "chunk_id": "CHUNK_0006",
+                "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES",
+                "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n6. MANDATORY ACTIONS FOR HIGH-RISK CASES\n6.1 Block all payment instruments immediately.\n6.2 Reset net banking and mobile banking credentials.\n6.3 Notify fraud risk team within 1 hour.\n6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.\n6.5 Preserve all logs and transaction records for 7 years.\n6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud."
+            },
+            {
+                "chunk_id": "CHUNK_0005",
+                "section": "5. RISK CLASSIFICATION",
+                "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n5. RISK CLASSIFICATION\nHIGH RISK — Immediate escalation required:\n  - Transaction amount > ₹50,000\n  - Multiple fraudulent transactions\n  - Suspected SIM swap or phishing\n  - Cross-border fraudulent transactions\n  - Account takeover attempt\n\nMEDIUM RISK — Senior agent review:\n  - Transaction amount ₹10,000–₹50,000\n  - Single unauthorized recurring charge\n  - Merchant dispute\n\nLOW RISK — Standard agent handling:\n  - Transaction amount < ₹10,000\n  - Suspected duplicate charge\n  - Subscription dispute"
+            }
+        ],
+        "finish_reason": "stop",
+        "token_usage": {
+            "completion_tokens": 280,
+            "prompt_tokens": 696,
+            "total_tokens": 976,
+            "prompt_tokens_details": {
+                "cached_tokens": 156
+            }
+        }
+    }
+]

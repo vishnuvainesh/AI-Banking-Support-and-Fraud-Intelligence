@@ -1,0 +1,48 @@
+﻿query,rank,vector_id,knowledge_id,parent_chunk_id,source_chunk_ids,source,category,section,subsection,audience,similarity_score,content,retrieval_time_ms
+What is the minimum age for a bank loan?,1,42,POLICY_0068,CHUNK_0019,['CHUNK_0019'],loan_processing_policy.txt,Loan,2. ELIGIBILITY CRITERIA,2.1,Customer-facing,0.6669512987136841,"Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)",100.7347
+What is the minimum age for a bank loan?,2,45,POLICY_0071,CHUNK_0019,['CHUNK_0019'],loan_processing_policy.txt,Loan,2. ELIGIBILITY CRITERIA,2.4,Customer-facing,0.5260213613510132,Employment stability: Minimum 2 years with current employer (salaried),100.7347
+What is the minimum age for a bank loan?,3,43,POLICY_0069,CHUNK_0019,['CHUNK_0019'],loan_processing_policy.txt,Loan,2. ELIGIBILITY CRITERIA,2.2,Customer-facing,0.5149192214012146,"Minimum CIBIL Score:
+  - Home Loan: 700
+  - Personal Loan: 720
+  - Car Loan: 680
+  - Business Loan: 700",100.7347
+How frequently must high-risk customers renew KYC?,1,23,POLICY_0040,CHUNK_0013,['CHUNK_0013'],kyc_policy.txt,KYC,4. PERIODIC KYC REVIEW,4.1,Customer-facing,0.6710991859436035,High Risk customers: Every 2 years,89.5312
+How frequently must high-risk customers renew KYC?,2,25,POLICY_0042,CHUNK_0013,['CHUNK_0013'],kyc_policy.txt,KYC,4. PERIODIC KYC REVIEW,4.3,Customer-facing,0.6438425779342651,Low Risk customers: Every 10 years,89.5312
+How frequently must high-risk customers renew KYC?,3,24,POLICY_0041,CHUNK_0013,['CHUNK_0013'],kyc_policy.txt,KYC,4. PERIODIC KYC REVIEW,4.2,Customer-facing,0.6196472644805908,Medium Risk customers: Every 8 years,89.5312
+What is the reversal period for a failed IMPS payment?,1,73,POLICY_0100,CHUNK_0028,['CHUNK_0028'],refund_dispute_policy.txt,Refund/Dispute,2. AUTO-REVERSAL TIMELINES (RBI Mandate),2.2,Customer-facing,0.6318536996841431,IMPS failed transactions: Auto-reversal within T+1 business day,70.6866
+What is the reversal period for a failed IMPS payment?,2,13,POLICY_0014,CHUNK_0004,['CHUNK_0004'],fraud_handling_policy.txt,Fraud/Unauthorized,4. BANK RESPONSE SLA,4.5,Customer-facing,0.5232790112495422,Final Resolution: Refund or rejection notice within 45 working days.,70.6866
+What is the reversal period for a failed IMPS payment?,3,74,POLICY_0101,CHUNK_0028,['CHUNK_0028'],refund_dispute_policy.txt,Refund/Dispute,2. AUTO-REVERSAL TIMELINES (RBI Mandate),2.3,Customer-facing,0.5215009450912476,NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day,70.6866
+How much can I borrow for overseas education?,1,57,POLICY_0084,CHUNK_0023,['CHUNK_0023'],loan_processing_policy.txt,Loan,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.4,Customer-facing,0.3909946084022522,Education Loan: 8.5% – 12% p.a.,22.5401
+How much can I borrow for overseas education?,2,40,POLICY_0066,CHUNK_0018,['CHUNK_0018'],loan_processing_policy.txt,Loan,1. LOAN PRODUCT CATEGORIES,1.4,Customer-facing,0.3561343252658844,"Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study",22.5401
+How much can I borrow for overseas education?,3,55,POLICY_0082,CHUNK_0023,['CHUNK_0023'],loan_processing_policy.txt,Loan,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.2,Customer-facing,0.2811395823955536,Personal Loan: 10.5% – 18% p.a. (based on credit profile),22.5401
+How long does an unauthorized transaction investigation take?,1,12,POLICY_0013,CHUNK_0004,['CHUNK_0004'],fraud_handling_policy.txt,Fraud/Unauthorized,4. BANK RESPONSE SLA,4.4,Customer-facing,0.5902677178382874,Investigation completion: 30-45 working days.,13.2591
+How long does an unauthorized transaction investigation take?,2,13,POLICY_0014,CHUNK_0004,['CHUNK_0004'],fraud_handling_policy.txt,Fraud/Unauthorized,4. BANK RESPONSE SLA,4.5,Customer-facing,0.4702194333076477,Final Resolution: Refund or rejection notice within 45 working days.,13.2591
+How long does an unauthorized transaction investigation take?,3,11,POLICY_0012,CHUNK_0004,['CHUNK_0004'],fraud_handling_policy.txt,Fraud/Unauthorized,4. BANK RESPONSE SLA,4.3,Customer-facing,0.4668640196323395,Provisional Credit: Within 10 working days for CNP fraud.,13.2591
+Can I repay a floating-rate loan early without charges?,1,64,POLICY_0091,CHUNK_0025,['CHUNK_0025'],loan_processing_policy.txt,Loan,7. FORECLOSURE & PART-PREPAYMENT,7.1,Customer-facing,0.28370803594589233,Floating rate loans: No foreclosure charges (as per RBI directive).,11.9225
+Can I repay a floating-rate loan early without charges?,2,67,POLICY_0094,CHUNK_0025,['CHUNK_0025'],loan_processing_policy.txt,Loan,7. FORECLOSURE & PART-PREPAYMENT,7.4,Customer-facing,0.2647327184677124,No-dues certificate: Issued within 7 working days of final payment.,11.9225
+Can I repay a floating-rate loan early without charges?,3,57,POLICY_0084,CHUNK_0023,['CHUNK_0023'],loan_processing_policy.txt,Loan,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.4,Customer-facing,0.19892509281635284,Education Loan: 8.5% – 12% p.a.,11.9225
+What is the minimum monthly income required for a loan?,1,44,POLICY_0070,CHUNK_0019,['CHUNK_0019'],loan_processing_policy.txt,Loan,2. ELIGIBILITY CRITERIA,2.3,Customer-facing,0.5836565494537354,"Minimum Income:
+  - Salaried: ₹25,000/month net take-home
+  - Self-employed: ₹3L annual net profit (ITR-based)",14.9019
+What is the minimum monthly income required for a loan?,2,43,POLICY_0069,CHUNK_0019,['CHUNK_0019'],loan_processing_policy.txt,Loan,2. ELIGIBILITY CRITERIA,2.2,Customer-facing,0.5186522006988525,"Minimum CIBIL Score:
+  - Home Loan: 700
+  - Personal Loan: 720
+  - Car Loan: 680
+  - Business Loan: 700",14.9019
+What is the minimum monthly income required for a loan?,3,45,POLICY_0071,CHUNK_0019,['CHUNK_0019'],loan_processing_policy.txt,Loan,2. ELIGIBILITY CRITERIA,2.4,Customer-facing,0.49649110436439514,Employment stability: Minimum 2 years with current employer (salaried),14.9019
+What documents are required for business loan applications?,1,46,POLICY_0072,CHUNK_0020,['CHUNK_0020'],loan_processing_policy.txt,Loan,3. DOCUMENT CHECKLIST,3.1,Customer-facing,0.6124131679534912,"Common documents (all loans):
+  - KYC documents (Aadhaar + PAN)
+  - Last 6-month bank statement
+  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)
+  - Loan application form",19.0392
+What documents are required for business loan applications?,2,48,POLICY_0074,CHUNK_0020,"['CHUNK_0020', 'CHUNK_0021']",loan_processing_policy.txt,Loan,3. DOCUMENT CHECKLIST,3.3,Customer-facing,0.6060223579406738,"Additional (Business Loan):
+  - GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)",19.0392
+What documents are required for business loan applications?,3,47,POLICY_0073,CHUNK_0020,['CHUNK_0020'],loan_processing_policy.txt,Loan,3. DOCUMENT CHECKLIST,3.2,Customer-facing,0.5709372758865356,"Additional (Home Loan):
+  - Property documents, Title deed, Sale agreement
+  - NOC from builder/society
+  - Approved building plan",19.0392
+What is tomorrow's weather?,1,54,POLICY_0081,CHUNK_0023,['CHUNK_0023'],loan_processing_policy.txt,Loan,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.1,Customer-facing,0.08969950675964355,"Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)",10.5558
+What is tomorrow's weather?,2,85,POLICY_0117,CHUNK_0032,['CHUNK_0032'],refund_dispute_policy.txt,Refund/Dispute,6. CUSTOMER COMPENSATION,6.1,Customer-facing,0.07822659611701965,If ATM delay > 5 days: ₹100 per day credited automatically.,10.5558
+What is tomorrow's weather?,3,16,POLICY_0028,CHUNK_0008,['CHUNK_0008'],fraud_handling_policy.txt,Fraud/Unauthorized,8. CUSTOMER COMMUNICATION STANDARDS,8.3,Customer-facing,0.07561886310577393,Update customer every 7 days on investigation progress.,10.5558

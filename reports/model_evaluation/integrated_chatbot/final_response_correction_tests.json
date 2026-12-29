@@ -1,0 +1,145 @@
+[
+    {
+        "query": "What compensation applies when an ATM fails to dispense cash?",
+        "raw_output": "{\n  \"answer\": \"If an ATM fails to dispense cash, the compensation applies as follows:\\n\\n- If the ATM delay exceeds 5 days, ₹100 per day is credited automatically.\\n- If the bank error causes a loss, the full amount plus 2% per annum interest from the transaction date is compensated.\\n- If NEFT/RTGS wrong credit is caused by a bank error, a full refund is provided within 2 working days.\\n- If NACH mandate wrong debit is caused by a bank error, a refund plus ₹500 compensation per incident is provided.\",\n  \"citations\": [\"CHUNK_0032\", \"CHUNK_0027\", \"CHUNK_0028\"],\n  \"evidence_sufficient\": true\n}",
+        "answer": "If an ATM fails to dispense cash, the compensation applies as follows:\n\n- If the ATM delay exceeds 5 days, ₹100 per day is credited automatically.\n- If the bank error causes a loss, the full amount plus 2% per annum interest from the transaction date is compensated.\n- If NEFT/RTGS wrong credit is caused by a bank error, a full refund is provided within 2 working days.\n- If NACH mandate wrong debit is caused by a bank error, a refund plus ₹500 compensation per incident is provided.",
+        "formatted_response": "If an ATM fails to dispense cash, the compensation applies as follows:\n\n- If the ATM delay exceeds 5 days, ₹100 per day is credited automatically.\n- If the bank error causes a loss, the full amount plus 2% per annum interest from the transaction date is compensated.\n- If NEFT/RTGS wrong credit is caused by a bank error, a full refund is provided within 2 working days.\n- If NACH mandate wrong debit is caused by a bank error, a refund plus ₹500 compensation per incident is provided.\n\nPolicy references: [CHUNK_0032], [CHUNK_0027], [CHUNK_0028]",
+        "citations": [
+            "CHUNK_0032",
+            "CHUNK_0027",
+            "CHUNK_0028"
+        ],
+        "evidence_sufficient": true,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0027",
+                "CHUNK_0028",
+                "CHUNK_0032"
+            ],
+            "invalid_references": []
+        },
+        "generation_time_seconds": 2.8798,
+        "retrieved_evidence": [
+            {
+                "chunk_id": "CHUNK_0032",
+                "section": "6. CUSTOMER COMPENSATION",
+                "text": "REFUND & DISPUTE RESOLUTION POLICY\n6. CUSTOMER COMPENSATION\n6.1 If ATM delay > 5 days: ₹100 per day credited automatically.\n6.2 If bank error causes loss: Full amount + 2% per annum interest from transaction date.\n6.3 NEFT/RTGS wrong credit (bank error): Full refund within 2 working days.\n6.4 NACH mandate wrong debit: Refund + ₹500 compensation per incident."
+            },
+            {
+                "chunk_id": "CHUNK_0027",
+                "section": "1. SCOPE",
+                "text": "REFUND & DISPUTE RESOLUTION POLICY\n1. SCOPE\nThis policy covers disputes related to:\n  - Failed transactions (amount debited, not credited to beneficiary)\n  - Duplicate charges\n  - Merchant disputes (goods/services not received)\n  - ATM cash-not-dispensed complaints\n  - UPI failure reversals"
+            },
+            {
+                "chunk_id": "CHUNK_0028",
+                "section": "2. AUTO-REVERSAL TIMELINES (RBI Mandate)",
+                "text": "REFUND & DISPUTE RESOLUTION POLICY\n2. AUTO-REVERSAL TIMELINES (RBI Mandate)\n2.1 UPI failed transactions: Auto-reversal within T+1 business day\n2.2 IMPS failed transactions: Auto-reversal within T+1 business day\n2.3 NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day\n2.4 Card declined transactions: Immediate (no amount deducted)\n2.5 ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed)"
+            }
+        ],
+        "finish_reason": "stop",
+        "token_usage": {
+            "completion_tokens": 173,
+            "prompt_tokens": 605,
+            "total_tokens": 778,
+            "prompt_tokens_details": {
+                "cached_tokens": 156
+            }
+        },
+        "knowledge_route": "Refund/Dispute"
+    },
+    {
+        "query": "What happens if I do not complete my KYC?",
+        "raw_output": "{\n  \"answer\": \"If you do not complete your KYC, your account will be restricted to credits and debits above ₹10,000. If the KYC is pending for more than 6 months, your account will be frozen. If the KYC is not completed after 12 months, your account will be closed.\",\n  \"citations\": [\"CHUNK_0015\", \"CHUNK_0016\", \"CHUNK_0013\"],\n  \"evidence_sufficient\": true\n}",
+        "answer": "If you do not complete your KYC, your account will be restricted to credits and debits above ₹10,000. If the KYC is pending for more than 6 months, your account will be frozen. If the KYC is not completed after 12 months, your account will be closed.",
+        "formatted_response": "If you do not complete your KYC, your account will be restricted to credits and debits above ₹10,000. If the KYC is pending for more than 6 months, your account will be frozen. If the KYC is not completed after 12 months, your account will be closed.\n\nPolicy references: [CHUNK_0015], [CHUNK_0016], [CHUNK_0013]",
+        "citations": [
+            "CHUNK_0015",
+            "CHUNK_0016",
+            "CHUNK_0013"
+        ],
+        "evidence_sufficient": true,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0013",
+                "CHUNK_0015",
+                "CHUNK_0016"
+            ],
+            "invalid_references": []
+        },
+        "generation_time_seconds": 1.9358,
+        "retrieved_evidence": [
+            {
+                "chunk_id": "CHUNK_0015",
+                "section": "6. CONSEQUENCES OF NON-COMPLIANCE",
+                "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\n6. CONSEQUENCES OF NON-COMPLIANCE\n6.1 Account to be restricted: No credits/debits above ₹10,000.\n6.2 Freeze after 6 months of pending KYC.\n6.3 Account closure after 12 months if KYC not completed."
+            },
+            {
+                "chunk_id": "CHUNK_0016",
+                "section": "7. CUSTOMER RIGHTS",
+                "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\n7. CUSTOMER RIGHTS\n7.1 Right to be informed of KYC requirements at account opening.\n7.2 Right to update KYC information at any branch.\n7.3 Right to appeal account freeze decision within 30 days.\n7.4 Right to receive a copy of submitted documents."
+            },
+            {
+                "chunk_id": "CHUNK_0013",
+                "section": "4. PERIODIC KYC REVIEW",
+                "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\n4. PERIODIC KYC REVIEW\n4.1 High Risk customers: Every 2 years\n4.2 Medium Risk customers: Every 8 years\n4.3 Low Risk customers: Every 10 years\n4.4 NRI accounts: Annual review mandatory\n4.5 Dormant accounts: Full KYC on reactivation"
+            }
+        ],
+        "finish_reason": "stop",
+        "token_usage": {
+            "completion_tokens": 119,
+            "prompt_tokens": 543,
+            "total_tokens": 662,
+            "prompt_tokens_details": {
+                "cached_tokens": 284
+            }
+        },
+        "knowledge_route": "KYC"
+    },
+    {
+        "query": "What should I do if someone steals money from my account?",
+        "raw_output": "{\n  \"answer\": \"If someone steals money from your account, you should report the unauthorized transaction as soon as possible. You can do this by calling the toll-free helpline, using the mobile banking application to report fraud, visiting the nearest branch, or writing a complaint to the nodal officer. If you report the transaction within 3 working days, you are eligible for zero liability. If you report it within 4-7 days, your liability is limited to ₹10,000. For transactions beyond 7 days, your liability is based on the transaction amount, subject to investigation.\",\n  \"citations\": [\"CHUNK_0003\", \"CHUNK_0005\"],\n  \"evidence_sufficient\": true\n}",
+        "answer": "If someone steals money from your account, you should report the unauthorized transaction as soon as possible. You can do this by calling the toll-free helpline, using the mobile banking application to report fraud, visiting the nearest branch, or writing a complaint to the nodal officer. If you report the transaction within 3 working days, you are eligible for zero liability. If you report it within 4-7 days, your liability is limited to ₹10,000. For transactions beyond 7 days, your liability is based on the transaction amount, subject to investigation.",
+        "formatted_response": "If someone steals money from your account, you should report the unauthorized transaction as soon as possible. You can do this by calling the toll-free helpline, using the mobile banking application to report fraud, visiting the nearest branch, or writing a complaint to the nodal officer. If you report the transaction within 3 working days, you are eligible for zero liability. If you report it within 4-7 days, your liability is limited to ₹10,000. For transactions beyond 7 days, your liability is based on the transaction amount, subject to investigation.\n\nPolicy references: [CHUNK_0003], [CHUNK_0005]",
+        "citations": [
+            "CHUNK_0003",
+            "CHUNK_0005"
+        ],
+        "evidence_sufficient": true,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0003",
+                "CHUNK_0005"
+            ],
+            "invalid_references": []
+        },
+        "generation_time_seconds": 2.6023,
+        "retrieved_evidence": [
+            {
+                "chunk_id": "CHUNK_0003",
+                "section": "3. CUSTOMER REPORTING PROCESS",
+                "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.\n3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+            },
+            {
+                "chunk_id": "CHUNK_0005",
+                "section": "5. RISK CLASSIFICATION",
+                "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n5. RISK CLASSIFICATION\nHIGH RISK — Immediate escalation required:\n  - Transaction amount > ₹50,000\n  - Multiple fraudulent transactions\n  - Suspected SIM swap or phishing\n  - Cross-border fraudulent transactions\n  - Account takeover attempt\n\nMEDIUM RISK — Senior agent review:\n  - Transaction amount ₹10,000–₹50,000\n  - Single unauthorized recurring charge\n  - Merchant dispute\n\nLOW RISK — Standard agent handling:\n  - Transaction amount < ₹10,000\n  - Suspected duplicate charge\n  - Subscription dispute"
+            }
+        ],
+        "finish_reason": "stop",
+        "token_usage": {
+            "completion_tokens": 161,
+            "prompt_tokens": 541,
+            "total_tokens": 702,
+            "prompt_tokens_details": {
+                "cached_tokens": 347
+            }
+        },
+        "knowledge_route": "Fraud/Unauthorized"
+    }
+]

@@ -1,0 +1,25 @@
+﻿session_id,original_query,resolved_query,conversation_mode,context_used,active_sub_intent,transaction_amount,currency,incident_status,knowledge_route,action_guidance,retrieved_policy_count,processing_time_ms,automatic_action,requires_human_review,turn
+cc3e9517-67b2-4049-9799-5bdebd2248b7,Someone is trying to access my account,Someone is trying to access my account,Standalone query,False,suspected_account_takeover,,INR,Unknown,Security Action,"Contact verified bank support immediately to secure your account.
+
+Recommended next steps:
+1. Change your banking password using a secure device.
+2. Ask the bank to restrict suspicious account access.
+3. Review recent account activity.
+4. Report unauthorized transactions immediately.
+5. Never share OTPs, PINs or passwords.
+
+Have you received suspicious login alerts or noticed unauthorized transactions?",3,251.61,False,True,1
+cc3e9517-67b2-4049-9799-5bdebd2248b7,What if they take 10k?,"What should a customer do if an unauthorized transaction of ₹10,000 occurs after suspected account access?",Hypothetical unauthorized transaction,True,suspected_account_takeover,10000.0,INR,Hypothetical,Contextual Policy RAG,"If an unauthorized transaction of ₹10,000 occurs, immediately report it to your bank, request assistance securing your account and raise a dispute.",3,25.38,False,True,2
+cc3e9517-67b2-4049-9799-5bdebd2248b7,That money has been taken,"An unauthorized transaction of ₹10,000 has occurred without my permission.",Reported unauthorized transaction,True,unauthorized_transaction,10000.0,INR,Reported incident,Contextual Policy RAG,"Immediately report the suspected unauthorized transaction of ₹10,000 to your bank. Request assistance securing your account, raise a dispute and obtain a complaint reference number.",3,9.93,False,True,3
+cc3e9517-67b2-4049-9799-5bdebd2248b7,How long will it take to get that money back?,"What is the recovery and investigation timeline for an unauthorized transaction of ₹10,000?",Transaction recovery inquiry,True,unauthorized_transaction,10000.0,INR,Reported incident,Contextual Policy RAG,"Recovery depends on the circumstances, reporting time and applicable bank policy. A refund cannot be guaranteed.",3,11.08,False,True,4
+cc3e9517-67b2-4049-9799-5bdebd2248b7,How can I apply for a new ATM card?,How can I apply for a new ATM card?,Standalone query,False,new_atm_card_application,,INR,Unknown,Action Knowledge,"Check the card services section of your official banking application or website.
+
+Recommended next steps:
+1. Look for a debit card application option.
+2. Check available card types and applicable charges.
+3. Complete the bank's identity verification process.
+4. Contact customer support or visit a branch if online application is unavailable.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Are you applying for your first ATM card or replacing an existing card?",0,22.26,False,True,5

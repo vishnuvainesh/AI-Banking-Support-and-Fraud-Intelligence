@@ -1,0 +1,88 @@
+﻿query,sub_intent,decision,response,response_type,risk_level,urgency,knowledge_status,knowledge_limitation,requires_policy_retrieval,automatic_action,requires_human_review,response_time_ms
+My ATM card is stolen,stolen_atm_card,Recognized,"Immediately block or freeze the stolen card through official banking channels.
+
+Recommended next steps:
+1. Raise a complaint regarding the stolen card.
+2. Obtain a complaint reference number.
+3. Check recent transactions for unauthorized activity.
+4. Report any unauthorized transactions immediately.
+5. Request a replacement ATM card.
+
+Have you already blocked your card, and have you noticed any unauthorized transactions?",Action-oriented guidance,High,Immediate,Draft guidance available,"Exact procedures, charges and processing times depend on the bank. This guidance does not represent a verified bank-specific policy.",False,False,True,99.91
+Someone is trying to access my account,suspected_account_takeover,Recognized,"Contact verified bank support immediately to secure your account.
+
+Recommended next steps:
+1. Change your banking password using a secure device.
+2. Ask the bank to restrict suspicious account access.
+3. Review recent account activity.
+4. Report unauthorized transactions immediately.
+5. Never share OTPs, PINs or passwords.
+
+Have you received suspicious login alerts or noticed unauthorized transactions?",Action-oriented guidance,High,Immediate,Draft guidance available,"Exact procedures, charges and processing times depend on the bank. This guidance does not represent a verified bank-specific policy.",False,False,True,93.43
+Someone withdrew 13000 rupees without my permission,unauthorized_transaction,Recognized,"Report the suspected unauthorized transaction immediately through verified bank support.
+
+Recommended next steps:
+1. Request assistance securing your account and affected payment instruments.
+2. Preserve transaction alerts and reference numbers.
+3. Raise a transaction dispute with the bank.
+4. Never share OTPs, PINs or passwords.
+
+When did the transaction occur, and which payment method was involved?",Action-oriented guidance,High,Immediate,Existing policy retrieval required,A complete action knowledge record is not available for this problem.,False,False,True,13.88
+How to change mobile no linked to my account,registered_mobile_number_update,Recognized,"Use the bank's official profile or contact details update service, if available.
+
+Recommended next steps:
+1. Check mobile banking or net banking settings.
+2. Follow the bank's identity verification process.
+3. Visit a branch with valid identification if online updating is unavailable.
+4. Confirm that the new number is registered.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Do you still have access to your old registered mobile number?",Action-oriented guidance,Medium,Routine,Draft guidance available,"Exact procedures, charges and processing times depend on the bank. This guidance does not represent a verified bank-specific policy.",False,False,True,14.01
+How to apply for a new ATM card,new_atm_card_application,Recognized,"Check the card services section of your official banking application or website.
+
+Recommended next steps:
+1. Look for a debit card application option.
+2. Check available card types and applicable charges.
+3. Complete the bank's identity verification process.
+4. Contact customer support or visit a branch if online application is unavailable.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Are you applying for your first ATM card or replacing an existing card?",Action-oriented guidance,Low,Routine,Draft guidance available,"Exact procedures, charges and processing times depend on the bank. This guidance does not represent a verified bank-specific policy.",False,False,True,13.81
+My ATM card is broken and needs replacing,atm_card_replacement,Recognized,"Request a replacement card through official banking channels.
+
+Recommended next steps:
+1. Check the card replacement option in mobile banking.
+2. Confirm applicable replacement charges.
+3. Verify your delivery address with the bank.
+4. Contact the branch if online replacement is unavailable.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Would you like guidance on requesting a replacement card online or through your bank branch?",Action-oriented guidance,Low,Routine,Draft guidance available,"Exact procedures, charges and processing times depend on the bank. This guidance does not represent a verified bank-specific policy.",False,False,True,16.94
+I need another bank card,,Clarification required,"Do you want an additional card, or are you replacing a lost, damaged or expired card?",Clarification response,Not assessed,Not assessed,Clarification required,A complete action knowledge record is not available for this problem.,False,False,True,15.7
+My ATM card was not stolen,,Clarification required,Could you clarify what problem you are experiencing with your card or account?,Clarification response,Not assessed,Not assessed,Clarification required,A complete action knowledge record is not available for this problem.,False,False,True,24.33
+What if someone steals my debit card?,,Clarification required,"If your card is stolen or lost, immediately block or freeze it through your bank's official banking channels.
+
+Report the incident, obtain a complaint reference number and check for unauthorized transactions.
+
+Has your card already been stolen, or are you asking as a precaution?",Conditional security guidance,Not assessed,Not assessed,Clarification required,A complete action knowledge record is not available for this problem.,False,False,True,18.23
+My UPI payment failed but money was deducted,failed_upi_transaction,Recognized,"Check the transaction status in your official UPI application and report the failed payment.
+
+Recommended next steps:
+1. Save the UPI transaction reference number.
+2. Confirm whether the recipient received the payment.
+3. Avoid repeating the payment until its status is clear.
+4. Raise a dispute if the amount remains unreversed.
+5. Ask the bank about the applicable reversal timeline.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Is the transaction marked as failed, pending or successful?",Action-oriented guidance,Medium,Prompt,Draft guidance available,"Exact procedures, charges and processing times depend on the bank. This guidance does not represent a verified bank-specific policy.",False,False,True,19.87
+What is the minimum CIBIL score for a personal loan?,,Uncertain,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",Clarification response,Not assessed,Not assessed,Clarification required,A complete action knowledge record is not available for this problem.,False,False,True,18.27
+What is the weather today?,,Uncertain,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",Clarification response,Not assessed,Not assessed,Clarification required,A complete action knowledge record is not available for this problem.,False,False,True,22.07

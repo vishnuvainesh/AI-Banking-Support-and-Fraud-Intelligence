@@ -1,0 +1,75 @@
+﻿query,response,response_type,active_sub_intent,conversation_mode,transaction_amount,currency,incident_status,knowledge_route,cited_chunk_ids,llm_used,llm_time_ms,validation_passed,validation_errors,fallback_used,fallback_reason,total_response_time_seconds,automatic_action,requires_human_review,test_group
+Someone is trying to access my account,"Contact verified bank support immediately to secure your account.
+
+Recommended next steps:
+1. Change your banking password using a secure device.
+2. Ask the bank to restrict suspicious account access.
+3. Review recent account activity.
+4. Report unauthorized transactions immediately.
+5. Never share OTPs, PINs or passwords.
+
+Have you received suspicious login alerts or noticed unauthorized transactions?",Direct action guidance,suspected_account_takeover,Standalone query,,INR,Unknown,Security Action,[],False,0.0,,[],False,,0.2871,False,True,Multi-turn conversation
+What if they take 10k?,"If an unauthorized transaction of ₹10,000 occurs, immediately report it to your bank, request assistance securing your account and raise a dispute.
+
+Has the money already been deducted, or are you asking as a precaution?",Conditional security guidance,suspected_account_takeover,Hypothetical unauthorized transaction,10000.0,INR,Hypothetical,Contextual Policy RAG,[],False,0.0,,[],False,,0.0604,False,True,Multi-turn conversation
+That money has been taken,"Since you have reported an unauthorized transaction of ₹10,000, contact your bank's official fraud support channel immediately.
+
+1. Request assistance securing your account and affected payment instruments.
+2. Raise a transaction dispute and obtain a complaint reference number.
+3. Preserve transaction alerts and other relevant evidence.
+
+When did the transaction occur, and was it an ATM withdrawal, card payment, UPI transfer or another type of transaction?",Contextual security guidance,unauthorized_transaction,Reported unauthorized transaction,10000.0,INR,Reported incident,Contextual Policy RAG,[],False,0.0,,[],False,,0.0146,False,True,Multi-turn conversation
+How long will it take to get that money back?,"For the unauthorized transaction of ₹10,000 you discussed, the refund depends on the investigation, reporting time and applicable bank policy.
+
+The supplied demonstration fraud policy specifies an investigation period of 30–45 working days. This is not a guaranteed refund deadline.
+
+Have you already reported the transaction and received a complaint reference number?",Contextual recovery guidance,unauthorized_transaction,Transaction recovery inquiry,10000.0,INR,Reported incident,Contextual Policy RAG,['CHUNK_0004'],False,0.0,,[],False,,0.0191,False,True,Multi-turn conversation
+How can I apply for a new ATM card?,"Check the card services section of your official banking application or website.
+
+Recommended next steps:
+1. Look for a debit card application option.
+2. Check available card types and applicable charges.
+3. Complete the bank's identity verification process.
+4. Contact customer support or visit a branch if online application is unavailable.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Are you applying for your first ATM card or replacing an existing card?",Direct action guidance,new_atm_card_application,Standalone query,,INR,Unknown,Action Knowledge,[],False,0.0,,[],False,,0.0358,False,True,Multi-turn conversation
+My ATM card is stolen,"Immediately block or freeze the stolen card through official banking channels.
+
+Recommended next steps:
+1. Raise a complaint regarding the stolen card.
+2. Obtain a complaint reference number.
+3. Check recent transactions for unauthorized activity.
+4. Report any unauthorized transactions immediately.
+5. Request a replacement ATM card.
+
+Have you already blocked your card, and have you noticed any unauthorized transactions?",Direct action guidance,stolen_atm_card,Standalone query,,INR,Reported incident,Security Action,[],False,0.0,,[],False,,0.0465,False,True,Standalone question
+What is the minimum CIBIL score for a personal loan?,I could not produce a sufficiently supported answer from the available banking information. Please verify the exact requirements with your bank through official channels.,Safe fallback response,,Standalone query,,INR,Unknown,Policy RAG,[],True,700.33,False,[],True,Expecting value: line 1 column 1 (char 0),0.7559,False,True,Standalone question
+What documents are required for KYC?,I could not produce a sufficiently supported answer from the available banking information. Please verify the exact requirements with your bank through official channels.,Safe fallback response,,Standalone query,,INR,Unknown,Policy RAG,[],True,2101.87,False,['Irrelevant corporate KYC requirements detected.'],True,Refined response validation failed,2.154,False,True,Standalone question
+How can I change my registered mobile number?,"Use the bank's official profile or contact details update service, if available.
+
+Recommended next steps:
+1. Check mobile banking or net banking settings.
+2. Follow the bank's identity verification process.
+3. Visit a branch with valid identification if online updating is unavailable.
+4. Confirm that the new number is registered.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Do you still have access to your old registered mobile number?",Direct action guidance,registered_mobile_number_update,Standalone query,,INR,Unknown,Action Knowledge,[],False,0.0,,[],False,,0.0357,False,True,Standalone question
+My UPI payment failed but money was deducted,"Check the transaction status in your official UPI application and report the failed payment.
+
+Recommended next steps:
+1. Save the UPI transaction reference number.
+2. Confirm whether the recipient received the payment.
+3. Avoid repeating the payment until its status is clear.
+4. Raise a dispute if the amount remains unreversed.
+5. Ask the bank about the applicable reversal timeline.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Has the deducted amount been credited back to your account?",Direct action guidance,failed_upi_transaction,Standalone query,,INR,Reported incident,Action Knowledge,[],False,0.0,,[],False,,0.03,False,True,Standalone question
+What is the weather today?,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",Clarification response,,Standalone query,,INR,Unknown,Clarification,[],False,0.0,,[],False,,0.045,False,True,Standalone question

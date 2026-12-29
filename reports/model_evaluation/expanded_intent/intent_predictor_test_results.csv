@@ -1,0 +1,16 @@
+query,predicted_intent
+Someone transferred money from my account without permission,Fraud/Unauthorized
+I noticed an unauthorized UPI transaction,Fraud/Unauthorized
+I received an OTP that I never requested,Fraud/Unauthorized
+Someone used my debit card without my knowledge,Fraud/Unauthorized
+There is a suspicious transaction in my account,Fraud/Unauthorized
+I cannot log into my banking application,Account Access
+I forgot my internet banking password,Account Access
+My bank account has been locked,Account Access
+I want to add my wife as a joint account holder,Account Access
+My Aadhaar verification is failing,KYC
+My account is frozen because my KYC is incomplete,KYC
+How can I update my PAN details?,KYC
+I want to know my home loan application status,Loan
+Why was my personal loan rejected?,Loan
+I want to apply for a new education loan,Loan

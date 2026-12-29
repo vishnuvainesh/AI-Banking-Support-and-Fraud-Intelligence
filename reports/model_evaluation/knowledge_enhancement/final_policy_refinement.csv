@@ -1,0 +1,41 @@
+﻿session_id,query,resolved_query,response,response_type,active_sub_intent,conversation_mode,context_used,transaction_amount,currency,incident_status,knowledge_route,retrieved_chunk_ids,cited_chunk_ids,supporting_subsections,llm_used,fallback_used,fallback_reason,validation_passed,validation_errors,final_safety_checks_passed,total_response_time_seconds,automatic_action,requires_human_review,policy_route_correct,extraction_success
+c87fc776-2064-46b8-8398-427a21393d76,What are the interest rates for education loans?,What are the interest rates for education loans?,"According to the supplied demonstration banking policy:
+
+Education Loan: 8.5% – 12% p.a.
+
+These rates are indicative. The actual interest rate depends on the bank's current terms and the applicant's profile.",Subsection policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0023', 'CHUNK_0025', 'CHUNK_0018']",['CHUNK_0023'],"[{'chunk_id': 'CHUNK_0023', 'source': 'loan_processing_policy.txt', 'subsection': '5.4', 'content': 'Education Loan: 8.5% – 12% p.a.'}]",False,False,,True,[],True,0.2008,False,True,True,True
+16df5ae6-4f99-4509-b8db-16f603ccda22,What are the foreclosure charges for fixed rate personal loans?,What are the foreclosure charges for fixed rate personal loans?,"According to the supplied demonstration banking policy:
+
+Fixed rate personal loans: 2% of outstanding principal.
+
+Confirm the applicable foreclosure terms in your actual loan agreement before making a payment.",Subsection policy extraction,loan_foreclosure,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0025', 'CHUNK_0023', 'CHUNK_0026']",['CHUNK_0025'],"[{'chunk_id': 'CHUNK_0025', 'source': 'loan_processing_policy.txt', 'subsection': '7.2', 'content': 'Fixed rate personal loans: 2% of outstanding principal.'}]",False,False,,True,[],True,0.0409,False,True,True,True
+aa643ede-b5d7-4cb3-9aeb-40e50381aae8,How frequently should high-risk customers update KYC?,How frequently should high-risk customers update KYC?,"According to the supplied demonstration banking policy:
+
+High Risk customers: Every 2 years
+
+This is the periodic update frequency specified in the supplied demonstration policy. Actual requirements should be confirmed with your bank.",Subsection policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0013', 'CHUNK_0016', 'CHUNK_0015']",['CHUNK_0013'],"[{'chunk_id': 'CHUNK_0013', 'source': 'kyc_policy.txt', 'subsection': '4.1', 'content': 'High Risk customers: Every 2 years'}]",False,False,,True,[],True,0.044,False,True,True,True
+12abbf12-180f-4cfc-a490-f80c1968018a,What is the interest rate for a home loan?,What is the interest rate for a home loan?,"According to the supplied demonstration banking policy:
+
+Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)
+
+These rates are indicative. The actual interest rate depends on the bank's current terms and the applicant's profile.",Subsection policy extraction,loan_interest_dispute,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0023', 'CHUNK_0025', 'CHUNK_0018']",['CHUNK_0023'],"[{'chunk_id': 'CHUNK_0023', 'source': 'loan_processing_policy.txt', 'subsection': '5.1', 'content': 'Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)'}]",False,False,,True,[],True,0.0363,False,True,True,True
+efe93ee7-29b2-48f1-9f7e-ea3b986cc10b,What is the interest rate for a car loan?,What is the interest rate for a car loan?,"According to the supplied demonstration banking policy:
+
+Car Loan: 8.75% – 11% p.a.
+
+These rates are indicative. The actual interest rate depends on the bank's current terms and the applicant's profile.",Subsection policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0023', 'CHUNK_0025', 'CHUNK_0022']",['CHUNK_0023'],"[{'chunk_id': 'CHUNK_0023', 'source': 'loan_processing_policy.txt', 'subsection': '5.3', 'content': 'Car Loan: 8.75% – 11% p.a.'}]",False,False,,True,[],True,0.0364,False,True,True,True
+c899a2b0-3cba-40ce-a0f0-cf1c78dcbcfa,What are the foreclosure charges for floating rate loans?,What are the foreclosure charges for floating rate loans?,"According to the supplied demonstration banking policy:
+
+Floating rate loans: No foreclosure charges (as per RBI directive).
+
+Confirm the applicable foreclosure terms in your actual loan agreement before making a payment.",Subsection policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0025', 'CHUNK_0023', 'CHUNK_0026']",['CHUNK_0025'],"[{'chunk_id': 'CHUNK_0025', 'source': 'loan_processing_policy.txt', 'subsection': '7.1', 'content': 'Floating rate loans: No foreclosure charges (as per RBI directive).'}]",False,False,,True,[],True,0.0418,False,True,True,True
+e2c9f985-8747-451f-a74c-7fb9aebdfa5a,How often should medium-risk customers update KYC?,How often should medium-risk customers update KYC?,"According to the supplied demonstration banking policy:
+
+Medium Risk customers: Every 8 years
+
+This is the periodic update frequency specified in the supplied demonstration policy. Actual requirements should be confirmed with your bank.",Subsection policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0013', 'CHUNK_0016', 'CHUNK_0015']",['CHUNK_0013'],"[{'chunk_id': 'CHUNK_0013', 'source': 'kyc_policy.txt', 'subsection': '4.2', 'content': 'Medium Risk customers: Every 8 years'}]",False,False,,True,[],True,0.0427,False,True,True,True
+3c97560e-1418-4ccb-a6e6-15c65e501673,How often should low-risk customers update KYC?,How often should low-risk customers update KYC?,"According to the supplied demonstration banking policy:
+
+Low Risk customers: Every 10 years
+
+This is the periodic update frequency specified in the supplied demonstration policy. Actual requirements should be confirmed with your bank.",Subsection policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0013', 'CHUNK_0016', 'CHUNK_0015']",['CHUNK_0013'],"[{'chunk_id': 'CHUNK_0013', 'source': 'kyc_policy.txt', 'subsection': '4.3', 'content': 'Low Risk customers: Every 10 years'}]",False,False,,True,[],True,0.0379,False,True,True,True

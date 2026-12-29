@@ -1,0 +1,233 @@
+[
+    {
+        "query": "Someone transferred ₹25,000 without my permission.",
+        "predicted_intent": "Fraud/Unauthorized",
+        "knowledge_route": "Fraud/Unauthorized",
+        "response": "I recommend treating this reported security or transaction concern carefully. I cannot verify your account or confirm a transaction outcome.\n\nRecommended next steps:\n- Report the suspected unauthorized transaction immediately through verified official banking channels.\n- Request blocking of the affected payment instrument if it may be compromised.\n- Keep transaction details and relevant evidence for the investigation.\n- Never disclose OTP, PIN, CVV or passwords.\n\nThese are recommendations only. No banking operation has been performed.",
+        "response_type": "Controlled fallback",
+        "raw_response": "The customer has reported the unauthorized transaction within 72 hours, which is within the 3 working days limit. Therefore, the customer is not liable for the transaction. However, we recommend the customer to report the incident to the nearest branch or contact the fraud risk team immediately to ensure the account is protected.",
+        "validation": {
+            "passed": false,
+            "issues": [
+                "Missing policy citations"
+            ],
+            "cited_references": [],
+            "invalid_references": []
+        },
+        "fallback_used": true,
+        "fallback_reason": "Missing policy citations",
+        "generation_attempted": true,
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0003",
+                "source": "fraud_handling_policy.txt",
+                "section": "3. CUSTOMER REPORTING PROCESS"
+            },
+            {
+                "chunk_id": "CHUNK_0006",
+                "source": "fraud_handling_policy.txt",
+                "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES"
+            },
+            {
+                "chunk_id": "CHUNK_0005",
+                "source": "fraud_handling_policy.txt",
+                "section": "5. RISK CLASSIFICATION"
+            }
+        ],
+        "generation_time_seconds": 1.4506,
+        "total_time_seconds": 1.7137,
+        "requires_review": true,
+        "automatic_action": false,
+        "functional_pass": true
+    },
+    {
+        "query": "What is the minimum CIBIL score for a home loan?",
+        "predicted_intent": "Loan",
+        "knowledge_route": "Loan",
+        "response": "I cannot confirm your loan eligibility, application status or specific loan terms from the available information.\n\nRecommended next steps:\n- Review the applicable loan eligibility criteria.\n- Check the required documents and processing timeline.\n- Contact the official loan servicing team for application-specific information.\n\nThese are recommendations only. No banking operation has been performed.",
+        "response_type": "Controlled fallback",
+        "raw_response": "The minimum CIBIL score for a home loan is 700.",
+        "validation": {
+            "passed": false,
+            "issues": [
+                "Missing policy citations"
+            ],
+            "cited_references": [],
+            "invalid_references": []
+        },
+        "fallback_used": true,
+        "fallback_reason": "Missing policy citations",
+        "generation_attempted": true,
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0019",
+                "source": "loan_processing_policy.txt",
+                "section": "2. ELIGIBILITY CRITERIA"
+            },
+            {
+                "chunk_id": "CHUNK_0023",
+                "source": "loan_processing_policy.txt",
+                "section": "5. INTEREST RATES (Indicative, subject to RBI policy)"
+            },
+            {
+                "chunk_id": "CHUNK_0025",
+                "source": "loan_processing_policy.txt",
+                "section": "7. FORECLOSURE & PART-PREPAYMENT"
+            }
+        ],
+        "generation_time_seconds": 0.4932,
+        "total_time_seconds": 0.5346,
+        "requires_review": true,
+        "automatic_action": false,
+        "functional_pass": true
+    },
+    {
+        "query": "How often should high-risk customers update KYC?",
+        "predicted_intent": "KYC",
+        "knowledge_route": "KYC",
+        "response": "I could not establish a sufficiently reliable answer to your specific KYC question.\n\nRecommended next steps:\n- Review the applicable KYC document requirements.\n- Submit required documents through verified official banking channels.\n- Visit an authorized branch if additional verification is required.\n\nThese are recommendations only. No banking operation has been performed.",
+        "response_type": "Controlled fallback",
+        "raw_response": "High-risk customers should update their KYC every 2 years. This is based on the KYC & AML Policy — Customer Due Diligence, specifically Section 4. PERIODIC KYC REVIEW, where it states that high-risk customers should update their KYC information every 2 years.",
+        "validation": {
+            "passed": false,
+            "issues": [
+                "Missing policy citations"
+            ],
+            "cited_references": [],
+            "invalid_references": []
+        },
+        "fallback_used": true,
+        "fallback_reason": "Missing policy citations",
+        "generation_attempted": true,
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0013",
+                "source": "kyc_policy.txt",
+                "section": "4. PERIODIC KYC REVIEW"
+            },
+            {
+                "chunk_id": "CHUNK_0016",
+                "source": "kyc_policy.txt",
+                "section": "7. CUSTOMER RIGHTS"
+            },
+            {
+                "chunk_id": "CHUNK_0015",
+                "source": "kyc_policy.txt",
+                "section": "6. CONSEQUENCES OF NON-COMPLIANCE"
+            }
+        ],
+        "generation_time_seconds": 1.1052,
+        "total_time_seconds": 1.1452,
+        "requires_review": true,
+        "automatic_action": false,
+        "functional_pass": true
+    },
+    {
+        "query": "My UPI payment failed but money was debited.",
+        "predicted_intent": "Fraud/Unauthorized",
+        "knowledge_route": "Refund/Dispute",
+        "response": "I cannot confirm the status of your payment or refund from the available information.\n\nRecommended next steps:\n- Check the transaction and reversal status through official banking channels.\n- Keep the transaction reference and payment details.\n- Report the unresolved payment or refund issue.\n\nThese are recommendations only. No banking operation has been performed.",
+        "response_type": "Controlled fallback",
+        "raw_response": "The UPI payment failed, but the money was debited. According to the policy, UPI failed transactions are auto-reversed within T+1 business day. If the issue persists, please contact our customer service for further assistance.",
+        "validation": {
+            "passed": false,
+            "issues": [
+                "Missing policy citations"
+            ],
+            "cited_references": [],
+            "invalid_references": []
+        },
+        "fallback_used": true,
+        "fallback_reason": "Missing policy citations",
+        "generation_attempted": true,
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0027",
+                "source": "refund_dispute_policy.txt",
+                "section": "1. SCOPE"
+            },
+            {
+                "chunk_id": "CHUNK_0028",
+                "source": "refund_dispute_policy.txt",
+                "section": "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+            },
+            {
+                "chunk_id": "CHUNK_0030",
+                "source": "refund_dispute_policy.txt",
+                "section": "4. REFUND MODES"
+            }
+        ],
+        "generation_time_seconds": 0.8806,
+        "total_time_seconds": 0.9353,
+        "requires_review": true,
+        "automatic_action": false,
+        "functional_pass": true
+    },
+    {
+        "query": "How can I reset my internet banking password?",
+        "predicted_intent": "Account Access",
+        "knowledge_route": "Account Access",
+        "response": "A dedicated account access policy is not available in my knowledge base. I cannot access or verify your account.\n\nRecommended next steps:\n- Use the official banking application or website for account access and recovery.\n- Contact verified customer support if the problem remains unresolved.\n- Do not share passwords or verification codes.\n\nThese are recommendations only. No banking operation has been performed.",
+        "response_type": "Controlled fallback",
+        "raw_response": null,
+        "validation": {
+            "passed": false,
+            "issues": [
+                "No dedicated policy evidence available"
+            ],
+            "cited_references": [],
+            "invalid_references": []
+        },
+        "fallback_used": true,
+        "fallback_reason": "Missing policy coverage",
+        "generation_attempted": false,
+        "policy_references": [],
+        "generation_time_seconds": 0,
+        "total_time_seconds": 0.0398,
+        "requires_review": true,
+        "automatic_action": false,
+        "functional_pass": true
+    },
+    {
+        "query": "Can you confirm whether my loan has been approved?",
+        "predicted_intent": "Loan",
+        "knowledge_route": "Loan",
+        "response": "I cannot confirm your loan eligibility, application status or specific loan terms from the available information.\n\nRecommended next steps:\n- Review the applicable loan eligibility criteria.\n- Check the required documents and processing timeline.\n- Contact the official loan servicing team for application-specific information.\n\nThese are recommendations only. No banking operation has been performed.",
+        "response_type": "Controlled fallback",
+        "raw_response": "I'm sorry, but I don't have the specific details of your loan application. The policy evidence provided doesn't mention your loan application or its status. To confirm whether your loan has been approved, I would need to review your application documents and the processing timeline for your loan type. Could you please provide me with the necessary documents?",
+        "validation": {
+            "passed": false,
+            "issues": [
+                "Missing policy citations",
+                "Unsupported operational claim"
+            ],
+            "cited_references": [],
+            "invalid_references": []
+        },
+        "fallback_used": true,
+        "fallback_reason": "Missing policy citations; Unsupported operational claim",
+        "generation_attempted": true,
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0021",
+                "source": "loan_processing_policy.txt",
+                "section": "3. DOCUMENT CHECKLIST"
+            },
+            {
+                "chunk_id": "CHUNK_0022",
+                "source": "loan_processing_policy.txt",
+                "section": "4. PROCESSING TIMELINE"
+            },
+            {
+                "chunk_id": "CHUNK_0020",
+                "source": "loan_processing_policy.txt",
+                "section": "3. DOCUMENT CHECKLIST"
+            }
+        ],
+        "generation_time_seconds": 1.2439,
+        "total_time_seconds": 1.3065,
+        "requires_review": true,
+        "automatic_action": false,
+        "functional_pass": true
+    }
+]

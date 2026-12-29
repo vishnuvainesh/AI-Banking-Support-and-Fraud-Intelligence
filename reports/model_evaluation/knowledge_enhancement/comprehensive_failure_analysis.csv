@@ -1,0 +1,117 @@
+﻿test_id,query,expected_groups,candidate_rank,knowledge_id,category,semantic_score,normalized_bm25_score,hybrid_score,evidence_accepted,content
+RET_003,What earnings must a salaried borrower demonstrate?,[['POLICY_0070']],1,POLICY_0071,Loan,0.4619043171405792,1.0,0.6233330219984055,True,Employment stability: Minimum 2 years with current employer (salaried)
+RET_003,What earnings must a salaried borrower demonstrate?,[['POLICY_0070']],2,POLICY_0070,Loan,0.4856669306755066,0.7550683423539124,0.5664873541790283,True,"Minimum Income:
+  - Salaried: ₹25,000/month net take-home
+  - Self-employed: ₹3L annual net profit (ITR-based)"
+RET_003,What earnings must a salaried borrower demonstrate?,[['POLICY_0070']],3,POLICY_0068,Loan,0.3600178062915802,0.8149504950495048,0.49649761291895755,True,"Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)"
+RET_003,What earnings must a salaried borrower demonstrate?,[['POLICY_0070']],4,POLICY_0045,KYC,0.25604674220085144,0.9594048086524315,0.46705416213632545,True,Customer must be physically present for live video interaction.
+RET_003,What earnings must a salaried borrower demonstrate?,[['POLICY_0070']],5,POLICY_0072,Loan,0.4069727957248688,0.6065138899123129,0.466835123981102,True,"Common documents (all loans):
+  - KYC documents (Aadhaar + PAN)
+  - Last 6-month bank statement
+  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)
+  - Loan application form"
+RET_005,What is the maximum funding available for university studies outside India?,[['POLICY_0066']],1,POLICY_0093,Loan,0.22322914004325867,1.0,0.45626039803028107,True,"Part-prepayment: Minimum ₹10,000; maximum 3 times per year."
+RET_005,What is the maximum funding available for university studies outside India?,[['POLICY_0066']],2,POLICY_0068,Loan,0.11242301762104034,0.8942574257425744,0.3469733400575005,False,"Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)"
+RET_005,What is the maximum funding available for university studies outside India?,[['POLICY_0066']],3,POLICY_0066,Loan,0.3786962628364563,0.0,0.2650873839855194,True,"Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study"
+RET_005,What is the maximum funding available for university studies outside India?,[['POLICY_0066']],4,POLICY_0084,Loan,0.3639169931411743,0.0,0.254741895198822,True,Education Loan: 8.5% – 12% p.a.
+RET_005,What is the maximum funding available for university studies outside India?,[['POLICY_0066']],5,POLICY_0070,Loan,0.3352983593940735,0.0,0.23470885157585142,False,"Minimum Income:
+  - Salaried: ₹25,000/month net take-home
+  - Self-employed: ₹3L annual net profit (ITR-based)"
+RET_007,Will I be charged for settling my variable-interest loan before maturity?,[['POLICY_0091']],1,POLICY_0084,Loan,0.2669498026371002,0.8572743859070433,0.4440471776180831,True,Education Loan: 8.5% – 12% p.a.
+RET_007,Will I be charged for settling my variable-interest loan before maturity?,[['POLICY_0091']],2,POLICY_0085,Loan,0.238120898604393,0.8572743859070433,0.42386694479518805,True,Business Loan: 11% – 16% p.a.
+RET_007,Will I be charged for settling my variable-interest loan before maturity?,[['POLICY_0091']],3,POLICY_0083,Loan,0.2293596863746643,0.8572743859070433,0.41773409623437796,True,Car Loan: 8.75% – 11% p.a.
+RET_007,Will I be charged for settling my variable-interest loan before maturity?,[['POLICY_0091']],4,POLICY_0068,Loan,0.1580858826637268,1.0,0.41066011786460876,False,"Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)"
+RET_007,Will I be charged for settling my variable-interest loan before maturity?,[['POLICY_0091']],5,POLICY_0082,Loan,0.2208094596862793,0.7904706486514923,0.3917078163758432,True,Personal Loan: 10.5% – 18% p.a. (based on credit profile)
+RET_008,List the standard paperwork and additional financial records needed to apply for business financing.,"[['POLICY_0072'], ['POLICY_0074']]",1,POLICY_0074,Loan,0.5676811575889588,1.0,0.6973768103122711,True,"Additional (Business Loan):
+  - GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)"
+RET_008,List the standard paperwork and additional financial records needed to apply for business financing.,"[['POLICY_0072'], ['POLICY_0074']]",2,POLICY_0073,Loan,0.5453397035598755,0.779673312325221,0.6156397861894791,True,"Additional (Home Loan):
+  - Property documents, Title deed, Sale agreement
+  - NOC from builder/society
+  - Approved building plan"
+RET_008,List the standard paperwork and additional financial records needed to apply for business financing.,"[['POLICY_0072'], ['POLICY_0074']]",3,POLICY_0088,Loan,0.4211577117443085,0.8752669062632812,0.5573904701000003,True,Document deficiency: Provide specific document list; customer can reapply within 30 days.
+RET_008,List the standard paperwork and additional financial records needed to apply for business financing.,"[['POLICY_0072'], ['POLICY_0074']]",4,POLICY_0072,Loan,0.5264829158782959,0.38867375829495154,0.48514016860329257,True,"Common documents (all loans):
+  - KYC documents (Aadhaar + PAN)
+  - Last 6-month bank statement
+  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)
+  - Loan application form"
+RET_008,List the standard paperwork and additional financial records needed to apply for business financing.,"[['POLICY_0072'], ['POLICY_0074']]",5,POLICY_0035,KYC,0.3966616094112396,0.5494720156170262,0.4425047312729756,True,"Officially Valid Documents (OVDs) for Individuals:
+  - Aadhaar (mandatory for resident Indians)
+  - Passport
+  - Driving Licence
+  - Voter's Identity Card
+  - NREGA Job Card
+  - PAN Card (for financial transactions > ₹50,000)"
+RET_012,What is the identity verification renewal interval for non-resident Indians?,[['POLICY_0043']],1,POLICY_0035,KYC,0.3349304795265198,1.0,0.5344513356685638,True,"Officially Valid Documents (OVDs) for Individuals:
+  - Aadhaar (mandatory for resident Indians)
+  - Passport
+  - Driving Licence
+  - Voter's Identity Card
+  - NREGA Job Card
+  - PAN Card (for financial transactions > ₹50,000)"
+RET_012,What is the identity verification renewal interval for non-resident Indians?,[['POLICY_0043']],2,POLICY_0052,KYC,0.33553898334503174,0.41657335028197207,0.3598492934261138,True,Freeze after 6 months of pending KYC.
+RET_012,What is the identity verification renewal interval for non-resident Indians?,[['POLICY_0043']],3,POLICY_0053,KYC,0.33923256397247314,0.37850429682209075,0.3510140838273584,True,Account closure after 12 months if KYC not completed.
+RET_012,What is the identity verification renewal interval for non-resident Indians?,[['POLICY_0043']],4,POLICY_0051,KYC,0.2649253010749817,0.3903965829189957,0.3025666856281859,True,"Account to be restricted: No credits/debits above ₹10,000."
+RET_012,What is the identity verification renewal interval for non-resident Indians?,[['POLICY_0043']],5,POLICY_0078,Loan,0.19183269143104553,0.5173115846005513,0.2894763593818972,False,Home Loan: 15-21 working days (subject to legal/technical verification)
+RET_013,Which identity proofs can an individual submit during customer verification?,[['POLICY_0035']],1,POLICY_0036,KYC,0.6216527819633484,1.0,0.7351569473743438,True,"Documents for Non-Individuals (Companies/Firms):
+  - Certificate of Incorporation
+  - Memorandum and Articles of Association
+  - Board Resolution
+  - PAN of entity and all directors/partners
+  - Proof of registered office address"
+RET_013,Which identity proofs can an individual submit during customer verification?,[['POLICY_0035']],2,POLICY_0035,KYC,0.5755401253700256,0.9577367402244292,0.6901991098263467,True,"Officially Valid Documents (OVDs) for Individuals:
+  - Aadhaar (mandatory for resident Indians)
+  - Passport
+  - Driving Licence
+  - Voter's Identity Card
+  - NREGA Job Card
+  - PAN Card (for financial transactions > ₹50,000)"
+RET_013,Which identity proofs can an individual submit during customer verification?,[['POLICY_0035']],3,POLICY_0045,KYC,0.48548424243927,0.22745546565562075,0.4080756094041752,True,Customer must be physically present for live video interaction.
+RET_013,Which identity proofs can an individual submit during customer verification?,[['POLICY_0035']],4,POLICY_0046,KYC,0.4809201657772064,0.15844099137372658,0.38417641345616244,True,Liveliness check mandatory — static image not accepted.
+RET_013,Which identity proofs can an individual submit during customer verification?,[['POLICY_0035']],5,POLICY_0074,Loan,0.3303355574607849,0.46918578798710886,0.3719906266186821,True,"Additional (Business Loan):
+  - GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)"
+RET_019,When may temporary credit be provided for card-not-present fraud?,[['POLICY_0012']],1,POLICY_0004,Fraud/Unauthorized,0.406746506690979,1.0,0.5847225546836853,True,Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.
+RET_019,When may temporary credit be provided for card-not-present fraud?,[['POLICY_0012']],2,POLICY_0003,Fraud/Unauthorized,0.4156123399734497,0.7938627043041604,0.5290874492726629,True,Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.
+RET_019,When may temporary credit be provided for card-not-present fraud?,[['POLICY_0012']],3,POLICY_0012,Fraud/Unauthorized,0.4682146906852722,0.3870194391738868,0.4438561152318566,True,Provisional Credit: Within 10 working days for CNP fraud.
+RET_019,When may temporary credit be provided for card-not-present fraud?,[['POLICY_0012']],4,POLICY_0011,Fraud/Unauthorized,0.384671688079834,0.3486393178407444,0.3738619770081071,True,"Card/Account Block: Immediately on customer request, within 30 minutes."
+RET_019,When may temporary credit be provided for card-not-present fraud?,[['POLICY_0012']],5,POLICY_0002,Fraud/Unauthorized,0.3523532748222351,0.36090665199345856,0.3549192879736021,True,Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.
+RET_027,How soon should an unsuccessful NEFT payment be reversed?,[['POLICY_0101']],1,POLICY_0119,Refund/Dispute,0.6689727306365967,0.7709212520133322,0.6995572870496173,True,NEFT/RTGS wrong credit (bank error): Full refund within 2 working days.
+RET_027,How soon should an unsuccessful NEFT payment be reversed?,[['POLICY_0101']],2,POLICY_0101,Refund/Dispute,0.6632736325263977,0.6934956457362739,0.6723402364893605,True,NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day
+RET_027,How soon should an unsuccessful NEFT payment be reversed?,[['POLICY_0101']],3,POLICY_0110,Refund/Dispute,0.4481503963470459,0.9581177987215197,0.601140617059388,True,NEFT if original mode unavailable.
+RET_027,How soon should an unsuccessful NEFT payment be reversed?,[['POLICY_0101']],4,POLICY_0107,Refund/Dispute,0.38850751519203186,1.0,0.5719552606344223,True,"If merchant provides valid proof: Chargeback rejected, provisional credit reversed."
+RET_027,How soon should an unsuccessful NEFT payment be reversed?,[['POLICY_0101']],5,POLICY_0109,Refund/Dispute,0.3196391463279724,0.9011096375895195,0.49408029370643647,True,"Original payment mode preferred (card refund to card, UPI to source account)."
+RET_037,What is the current balance of my personal savings account?,[],1,POLICY_0071,Loan,0.12496895343065262,1.0,0.3874782674014568,False,Employment stability: Minimum 2 years with current employer (salaried)
+RET_037,What is the current balance of my personal savings account?,[],2,POLICY_0092,Loan,0.20500484108924866,0.6418628069745039,0.33606223085482523,True,Fixed rate personal loans: 2% of outstanding principal.
+RET_037,What is the current balance of my personal savings account?,[],3,POLICY_0074,Loan,0.1414819210767746,0.7740267067895429,0.33124535679060507,False,"Additional (Business Loan):
+  - GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)"
+RET_037,What is the current balance of my personal savings account?,[],4,POLICY_0082,Loan,0.22657747566699982,0.5681441836979396,0.3290474880762817,True,Personal Loan: 10.5% – 18% p.a. (based on credit profile)
+RET_037,What is the current balance of my personal savings account?,[],5,POLICY_0044,KYC,0.17837077379226685,0.4954975665966634,0.2735088116335858,False,Dormant accounts: Full KYC on reactivation
+RET_038,Has my specific home loan application been approved today?,[],1,POLICY_0076,Loan,0.4307795763015747,0.815204513418998,0.5461070574368017,True,Personal Loan (pre-approved): Same day disbursement
+RET_038,Has my specific home loan application been approved today?,[],2,POLICY_0073,Loan,0.3219667375087738,1.0,0.5253767162561416,True,"Additional (Home Loan):
+  - Property documents, Title deed, Sale agreement
+  - NOC from builder/society
+  - Approved building plan"
+RET_038,Has my specific home loan application been approved today?,[],3,POLICY_0078,Loan,0.4192027449607849,0.6020876898572223,0.4740682284297161,True,Home Loan: 15-21 working days (subject to legal/technical verification)
+RET_038,Has my specific home loan application been approved today?,[],4,POLICY_0088,Loan,0.35030633211135864,0.7002090248595526,0.4552771399358168,True,Document deficiency: Provide specific document list; customer can reapply within 30 days.
+RET_038,Has my specific home loan application been approved today?,[],5,POLICY_0081,Loan,0.3678841292858124,0.5708290622966882,0.4287676091890751,True,"Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)"
+RET_039,What is my registered debit card PIN?,[],1,POLICY_0029,Fraud/Unauthorized,0.3428271412849426,1.0,0.5399789988994598,True,"Never ask customer to share OTP, PIN, or CVV over phone or email."
+RET_039,What is my registered debit card PIN?,[],2,POLICY_0003,Fraud/Unauthorized,0.3038361668586731,0.9087310587256001,0.4853046344187512,True,Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.
+RET_039,What is my registered debit card PIN?,[],3,POLICY_0035,KYC,0.3058692216873169,0.8320321745857789,0.4637181075568555,True,"Officially Valid Documents (OVDs) for Individuals:
+  - Aadhaar (mandatory for resident Indians)
+  - Passport
+  - Driving Licence
+  - Voter's Identity Card
+  - NREGA Job Card
+  - PAN Card (for financial transactions > ₹50,000)"
+RET_039,What is my registered debit card PIN?,[],4,POLICY_0004,Fraud/Unauthorized,0.2769358456134796,0.8896081715345742,0.460737543389808,True,Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.
+RET_039,What is my registered debit card PIN?,[],5,POLICY_0109,Refund/Dispute,0.2718208432197571,0.8896081715345742,0.45715704171420224,True,"Original payment mode preferred (card refund to card, UPI to source account)."
+RET_040,What is the live exchange rate between Indian rupees and Japanese yen?,[],1,POLICY_0081,Loan,0.2920701205730438,0.6069119518459338,0.3865226699549108,True,"Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)"
+RET_040,What is the live exchange rate between Indian rupees and Japanese yen?,[],2,POLICY_0083,Loan,0.26564061641693115,0.6641179383637726,0.3851838130009836,True,Car Loan: 8.75% – 11% p.a.
+RET_040,What is the live exchange rate between Indian rupees and Japanese yen?,[],3,POLICY_0084,Loan,0.26174330711364746,0.6641179383637726,0.382455696488685,True,Education Loan: 8.5% – 12% p.a.
+RET_040,What is the live exchange rate between Indian rupees and Japanese yen?,[],4,POLICY_0085,Loan,0.2565987706184387,0.6641179383637726,0.37885452094203886,True,Business Loan: 11% – 16% p.a.
+RET_040,What is the live exchange rate between Indian rupees and Japanese yen?,[],5,POLICY_0082,Loan,0.26246851682662964,0.6069119518459338,0.3658015473324209,True,Personal Loan: 10.5% – 18% p.a. (based on credit profile)

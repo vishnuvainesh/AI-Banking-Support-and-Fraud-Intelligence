@@ -1,0 +1,43 @@
+{
+    "model_name": "SamLowe/roberta-base-go_emotions",
+    "architecture": "RoBERTa",
+    "task": "Banking Emotion Classification",
+    "training_method": "Pretrained Model",
+    "fine_tuned": false,
+    "native_emotion_count": 28,
+    "banking_emotions": [
+        "Angry",
+        "Anxious",
+        "Confused",
+        "Frustrated",
+        "Neutral"
+    ],
+    "emotion_mapping": {
+        "Angry": [
+            "anger"
+        ],
+        "Anxious": [
+            "fear",
+            "nervousness"
+        ],
+        "Confused": [
+            "confusion"
+        ],
+        "Frustrated": [
+            "annoyance",
+            "disapproval",
+            "disappointment"
+        ],
+        "Neutral": [
+            "neutral"
+        ]
+    },
+    "activation": "sigmoid",
+    "aggregation": "maximum",
+    "confidence_threshold": 0.25,
+    "uncertain_label": "Unclear",
+    "max_length": 256,
+    "risk_assessment_independent": true,
+    "selection_reason": "Supports relevant banking emotion categories",
+    "validation_status": "Preliminary functional testing only"
+}

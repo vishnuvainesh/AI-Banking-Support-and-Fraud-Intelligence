@@ -1,0 +1,17 @@
+﻿query,amount,expected_risk,predicted_risk,expected_urgency,predicted_urgency,suspected_fraud,reason,escalation,passed
+"Someone transferred ₹75,000 from my account without my permission.",75000.0,High,High,Immediate,Immediate,True,"Reported amount: INR 75,000.00",Immediate escalation,True
+"There is an unauthorized payment of ₹20,000.",20000.0,Medium,Medium,Immediate,Immediate,True,"Reported amount: INR 20,000.00",Senior agent review,True
+There is an unauthorized debit of ₹500.,500.0,Low,Low,Immediate,Immediate,True,Reported amount: INR 500.00,Standard agent handling,True
+Multiple small transactions appeared that I didn't make.,,High,High,Immediate,Immediate,True,Multiple suspected fraudulent transactions,Immediate escalation,True
+Someone is asking for my OTP.,,High,High,Immediate,Immediate,True,Suspected phishing or credential compromise,Immediate escalation,True
+My account has been hacked.,,High,High,Immediate,Immediate,True,Suspected account takeover,Immediate escalation,True
+My account is frozen.,,Medium,Medium,Priority,Priority,False,Account restriction or freeze,Senior agent review,True
+I lost my job. Can I pause my loan EMIs?,,Medium,Medium,Priority,Priority,False,Loan repayment difficulty,Senior agent review,True
+What documents do I need for KYC?,,Low,Low,Routine,Routine,False,Routine banking information request,Standard agent handling,True
+What is the interest rate for a ₹10 lakh loan?,1000000.0,Low,Low,Routine,Routine,False,Routine banking information request,Standard agent handling,True
+"There is an unauthorized international transaction of ₹2,000.",2000.0,High,High,Immediate,Immediate,True,Cross-border suspected fraud,Immediate escalation,True
+I received an OTP I didn't request.,,High,High,Immediate,Immediate,True,Suspected phishing or credential compromise,Immediate escalation,True
+What is phishing?,,Low,Low,Routine,Routine,False,Routine banking information request,Standard agent handling,True
+There is an unauthorized transaction.,,Medium,Medium,Immediate,Immediate,True,Suspected fraud with insufficient details,Senior agent review,True
+"An unauthorized payment of ₹50,000 occurred.",50000.0,Medium,Medium,Immediate,Immediate,True,"Reported amount: INR 50,000.00",Senior agent review,True
+"An unauthorized payment of ₹10,000 occurred.",10000.0,Medium,Medium,Immediate,Immediate,True,"Reported amount: INR 10,000.00",Senior agent review,True

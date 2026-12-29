@@ -1,0 +1,70 @@
+{
+    "model_name": "Complement Naive Bayes",
+    "model_role": "Traditional ML Baseline",
+    "feature_extraction": "Combined TF-IDF",
+    "hyperparameters": {
+        "alpha": 1.0,
+        "norm": true,
+        "word_ngram_range": [
+            1,
+            2
+        ],
+        "character_ngram_range": [
+            3,
+            5
+        ],
+        "feature_weights": {
+            "word": 0.5,
+            "character": 1.0
+        }
+    },
+    "dataset": {
+        "total_unique_queries": 66,
+        "training_queries": 52,
+        "testing_queries": 14,
+        "training_templates": 36,
+        "testing_templates": 10,
+        "total_features": 2416
+    },
+    "supported_intents": [
+        "Account Access",
+        "Fraud/Unauthorized",
+        "KYC",
+        "Loan"
+    ],
+    "input_preprocessing": "Unicode NFKC normalization, quote normalization, lowercase conversion and whitespace normalization",
+    "cross_validation": {
+        "method": "StratifiedGroupKFold",
+        "folds": 5,
+        "random_state": 42,
+        "accuracy": 0.8290909090909091,
+        "balanced_accuracy": 0.78,
+        "macro_f1": 0.7745959595959595,
+        "macro_f1_std": 0.18419999954579297,
+        "training_validation_gap": 0.21001942501942517
+    },
+    "test_metrics": {
+        "accuracy": 0.7857142857142857,
+        "balanced_accuracy": 0.8035714285714286,
+        "macro_precision": 0.7291666666666666,
+        "macro_recall": 0.8035714285714286,
+        "macro_f1": 0.7476190476190477,
+        "weighted_f1": 0.7860544217687074,
+        "template_balanced_accuracy": 0.7,
+        "template_balanced_macro_f1": 0.6642857142857143,
+        "correct_predictions": 11,
+        "incorrect_predictions": 3
+    },
+    "limitations": [
+        "Small training dataset",
+        "Limited query diversity",
+        "Weak Account Access classification",
+        "Fraud-related misclassification",
+        "Expected accuracy target not achieved",
+        "Repeated cross-validation optimization",
+        "Uncalibrated probability estimates",
+        "Not suitable for autonomous banking decisions"
+    ],
+    "sklearn_version": "1.9.1",
+    "saved_at": "2026-12-09T12:38:00.641149+05:30"
+}

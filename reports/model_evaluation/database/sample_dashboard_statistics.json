@@ -1,0 +1,64 @@
+{
+    "fictional_test_data": true,
+    "statistics": {
+        "total_sessions": 1,
+        "active_sessions": 1,
+        "closed_sessions": 0,
+        "total_interactions": 2,
+        "high_risk_interactions": 1,
+        "medium_risk_interactions": 0,
+        "low_risk_interactions": 1,
+        "fallback_interactions": 0,
+        "average_response_time_seconds": 0.3319,
+        "total_transactions_assessed": 1,
+        "flagged_transactions": 1,
+        "not_flagged_transactions": 0,
+        "model_rule_disagreements": 0,
+        "total_feedback": 0,
+        "average_rating": null,
+        "fallback_rate_percent": 0.0,
+        "transaction_flag_rate_percent": 100.0,
+        "intent_distribution": [
+            {
+                "category": "Fraud/Unauthorized",
+                "count": 1
+            },
+            {
+                "category": "Loan",
+                "count": 1
+            }
+        ],
+        "risk_distribution": [
+            {
+                "category": "High",
+                "count": 1
+            },
+            {
+                "category": "Low",
+                "count": 1
+            }
+        ],
+        "emotion_distribution": [
+            {
+                "category": "Neutral",
+                "count": 2
+            }
+        ],
+        "response_type_distribution": [
+            {
+                "category": "Direct policy evidence",
+                "count": 1
+            },
+            {
+                "category": "Model-based transaction assessment",
+                "count": 1
+            }
+        ],
+        "daily_interactions": [
+            {
+                "date": "2026-12-28",
+                "count": 2
+            }
+        ]
+    }
+}

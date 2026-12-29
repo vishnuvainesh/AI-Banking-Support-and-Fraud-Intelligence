@@ -1,0 +1,166 @@
+query_text,actual_category,tfidf_complement_nb,tfidf_logistic_regression,tfidf_linear_svm,minilm_logistic_regression,minilm_linear_svm,mpnet_logistic_regression,mpnet_linear_svm,mpnet_random_forest
+"There's an ATM withdrawal of ₹5,000 from Bangalore but I'm in Ahmedabad",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"There's an ATM withdrawal of ₹7,500 from Hyderabad but I'm in Chandigarh",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Account Access
+"There's an ATM withdrawal of ₹2,000 from Hyderabad but I'm in Jaipur",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"There's an ATM withdrawal of ₹15,000 from Hyderabad but I'm in Chandigarh",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+There's an ATM withdrawal of ₹500 from Hyderabad but I'm in Ahmedabad,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+My card was charged ₹999 by an unknown merchant,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+My card was charged ₹500 by an unknown merchant,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"My card was charged ₹25,000 by an unknown merchant",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"My card was charged ₹15,000 by an unknown merchant",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I got a message that ₹15,000 was debited but I didn't shop",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I got a message that ₹7,500 was debited but I didn't shop",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I got a message that ₹3,500 was debited but I didn't shop",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I got a message that ₹1,500 was debited but I didn't shop",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I got a message that ₹25,000 was debited but I didn't shop",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Multiple small transactions from my account I don't recognize,Fraud/Unauthorized,Fraud/Unauthorized,Account Access,Fraud/Unauthorized,Fraud/Unauthorized,Account Access,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Someone used my credit card online without my knowledge,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I found a duplicate charge of ₹999 on my statement,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I found a duplicate charge of ₹25,000 on my statement",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I found a duplicate charge of ₹2,000 on my statement",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I found a duplicate charge of ₹7,500 on my statement",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I found a duplicate charge of ₹1,500 on my statement",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I never signed up for this subscription but ₹5,000 is charged monthly",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+"I never signed up for this subscription but ₹25,000 is charged monthly",Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I never signed up for this subscription but ₹999 is charged monthly,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I never signed up for this subscription but ₹500 is charged monthly,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+What is the status of my home loan application #TKT128276?,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+What is the status of my home loan application #TKT979995?,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+What is the status of my home loan application #TKT904150?,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My personal loan was approved but I haven't received the amount,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I applied for a business loan 3 weeks ago and heard nothing,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+Can I get an education loan for my child?,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My EMI was deducted twice this month,Loan,Loan,Loan,Loan,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Loan,Fraud/Unauthorized
+I want to foreclose my car loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My loan top-up request has been pending for 2 weeks,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+Interest rate on my loan seems higher than agreed,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I want to restructure my loan due to job loss,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I can't complete video KYC — the link keeps failing,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+Why is my KYC showing as incomplete even after Aadhaar update?,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I updated my address but KYC is still showing old address,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+My NRI account KYC is expiring next month,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+My company account KYC documents were submitted but account is still restricted,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+Why is my account marked as dormant?,KYC,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My PAN verification is failing on net banking,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I need to update my mobile number for KYC,KYC,Account Access,Account Access,Account Access,KYC,KYC,KYC,KYC,KYC
+I'm unable to login to my net banking account,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My account is showing negative balance but I didn't overdraw,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I forgot my ATM PIN and can't reset it online,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My salary credit is delayed by 3 days,Account Access,Account Access,Account Access,Account Access,Loan,Loan,Loan,Loan,Loan
+I need to close my account but there are pending charges,Account Access,Fraud/Unauthorized,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My cheque was returned even though I had sufficient balance,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Why was my NEFT transfer delayed?,Account Access,Loan,Fraud/Unauthorized,Loan,Fraud/Unauthorized,KYC,Fraud/Unauthorized,Fraud/Unauthorized,KYC
+I can't see my recent transactions in the app,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+Someone stole money from my bank account,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I noticed an unauthorized UPI transaction,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Money was transferred without my consent,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I received an OTP that I never requested,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Someone used my debit card without permission,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+There is a suspicious transaction in my account,Fraud/Unauthorized,Account Access,Account Access,Account Access,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+My account was hacked and money disappeared,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Account Access,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Someone used my credit card for online shopping,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I was charged by an unknown merchant,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+An ATM withdrawal happened but I did not withdraw money,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I was charged twice for the same purchase,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I clicked a phishing link and entered my banking details,Fraud/Unauthorized,Account Access,Account Access,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Someone tricked me into sharing my banking OTP,Fraud/Unauthorized,Account Access,Account Access,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+My SIM card was swapped and money was transferred,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+An unknown beneficiary was added to my account,Fraud/Unauthorized,Fraud/Unauthorized,Account Access,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Someone made a net banking transfer without authorization,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+My debit card appears to have been cloned,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Money was taken from my account through a digital wallet,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I found an international transaction I never made,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+An unknown subscription is deducting money from my account,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Cash was withdrawn from an ATM without my knowledge,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I scanned a fake QR code and lost money,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I received a fraudulent UPI collect request,Fraud/Unauthorized,Loan,Loan,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Someone pretending to be a bank employee stole my money,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+An unauthorized standing instruction deducted money,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+Money was deducted after I clicked a suspicious link,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I lost money after responding to a fake bank call,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+A transaction alert appeared for a payment I never initiated,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized,Fraud/Unauthorized
+I cannot log into my internet banking account,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I forgot my internet banking password,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My bank account has been locked,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I forgot my ATM PIN and cannot reset it,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+The banking application keeps rejecting my login,Account Access,Loan,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I cannot access my account after changing my phone,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My mobile banking app is not opening,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I am unable to reset my banking password,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My net banking username is not working,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I cannot view my account balance,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My recent transactions are not showing in the app,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I want to update my registered mobile number,Account Access,KYC,KYC,KYC,Account Access,Account Access,KYC,KYC,KYC
+I cannot download my bank statement,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My account is temporarily blocked,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I am unable to activate mobile banking,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I cannot register for internet banking,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I forgot my customer ID,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+The banking app keeps logging me out,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I cannot access my savings account online,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My account balance is showing incorrectly,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I want to close my bank account,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I need to add a joint account holder,Account Access,Account Access,Account Access,KYC,Account Access,Account Access,Account Access,Account Access,Account Access
+My cheque book request is not visible,Account Access,Loan,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+I cannot register a new device for mobile banking,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My bank statement is not downloading,Account Access,Fraud/Unauthorized,Account Access,KYC,Account Access,Account Access,Account Access,Account Access,Account Access
+I am unable to transfer money because my account is restricted,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My account is showing a negative balance,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My salary has not been credited to my account,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My fixed deposit matured but the amount is not credited,Account Access,Loan,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Loan
+I cannot see my account details in mobile banking,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My Aadhaar verification is failing,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I cannot complete video KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+My PAN verification is unsuccessful,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I want to update my KYC documents,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+My Aadhaar is not linking to my bank account,KYC,KYC,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access,Account Access
+My KYC verification is still pending,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+The bank rejected my submitted KYC documents,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I need to complete re-KYC for my account,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+My name does not match between Aadhaar and PAN,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I cannot upload my identity proof,KYC,KYC,Account Access,KYC,KYC,KYC,KYC,KYC,KYC
+My address proof was rejected during KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+The video KYC link is not working,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I received a notification to update my KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+My bank account is restricted due to incomplete KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I want to change my registered address through KYC,KYC,KYC,KYC,Account Access,KYC,KYC,KYC,KYC,KYC
+My PAN card details are not being accepted,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+How can I check my KYC verification status?,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+The KYC application keeps showing an error,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I submitted my documents but KYC is not approved,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+My Aadhaar authentication failed during verification,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I need to update my date of birth in KYC records,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+The bank is asking me to resubmit my identity documents,KYC,KYC,KYC,KYC,Fraud/Unauthorized,Fraud/Unauthorized,KYC,KYC,KYC
+My KYC status is showing incomplete,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I cannot verify my identity through video KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+My address update request is pending KYC approval,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+The bank rejected my PAN card during account verification,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I want to complete KYC for my savings account,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+My identity verification is taking too long,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+I cannot link my Aadhaar due to a name mismatch,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+My KYC documents are showing as invalid,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC,KYC
+What is the status of my personal loan application?,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My home loan application has been rejected,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I want to know my remaining loan balance,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I want to prepay my outstanding loan amount,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+How can I apply for a personal loan?,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My loan disbursement is delayed,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I need a copy of my loan repayment schedule,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+Why has my loan interest rate increased?,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I want to change my EMI due date,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My loan account is showing an incorrect outstanding balance,Loan,Account Access,Account Access,Account Access,Loan,Loan,Loan,Loan,Loan
+I have not received my loan approval letter,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+How can I check my home loan eligibility?,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My auto loan EMI has not been deducted,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I want to close my existing personal loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My loan repayment failed but money was deducted,Loan,Fraud/Unauthorized,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I need a foreclosure statement for my loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+Can I increase the tenure of my home loan?,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My loan application is stuck in processing,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I want to know the documents required for an education loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My loan interest certificate is not available,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I want to request a lower EMI,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My loan account is not updated after EMI payment,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I need information about my pre-approved loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+My loan application was rejected without explanation,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan
+I want to transfer my home loan to another bank,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan,Loan

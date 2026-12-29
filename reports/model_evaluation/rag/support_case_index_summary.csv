@@ -1,0 +1,67 @@
+﻿case_id,query,categories,ticket_count,resolution_count
+CASE_0001,I see a transaction of ₹999 I didn't make on 25-Apr-2023,Fraud/Unauthorized,1,1
+CASE_0002,I see a transaction of ₹500 I didn't make on 16-Sep-2023,Fraud/Unauthorized,1,1
+CASE_0003,"I see a transaction of ₹25,000 I didn't make on 24-Dec-2023",Fraud/Unauthorized,1,1
+CASE_0004,I see a transaction of ₹999 I didn't make on 16-May-2023,Fraud/Unauthorized,1,1
+CASE_0005,"I see a transaction of ₹25,000 I didn't make on 24-Jan-2023",Fraud/Unauthorized,1,1
+CASE_0006,"There's an ATM withdrawal of ₹5,000 from Bangalore but I'm in Ahmedabad",Fraud/Unauthorized,1,1
+CASE_0007,"There's an ATM withdrawal of ₹7,500 from Hyderabad but I'm in Chandigarh",Fraud/Unauthorized,1,1
+CASE_0008,"There's an ATM withdrawal of ₹2,000 from Hyderabad but I'm in Jaipur",Fraud/Unauthorized,1,1
+CASE_0009,"There's an ATM withdrawal of ₹15,000 from Hyderabad but I'm in Chandigarh",Fraud/Unauthorized,1,1
+CASE_0010,There's an ATM withdrawal of ₹500 from Hyderabad but I'm in Ahmedabad,Fraud/Unauthorized,1,1
+CASE_0011,I received an OTP but never requested it,Fraud/Unauthorized,5,1
+CASE_0012,My card was charged ₹999 by an unknown merchant,Fraud/Unauthorized,1,1
+CASE_0013,My card was charged ₹500 by an unknown merchant,Fraud/Unauthorized,2,1
+CASE_0014,"My card was charged ₹25,000 by an unknown merchant",Fraud/Unauthorized,1,1
+CASE_0015,"My card was charged ₹15,000 by an unknown merchant",Fraud/Unauthorized,1,1
+CASE_0016,"I got a message that ₹15,000 was debited but I didn't shop",Fraud/Unauthorized,1,1
+CASE_0017,"I got a message that ₹7,500 was debited but I didn't shop",Fraud/Unauthorized,1,1
+CASE_0018,"I got a message that ₹3,500 was debited but I didn't shop",Fraud/Unauthorized,1,1
+CASE_0019,"I got a message that ₹1,500 was debited but I didn't shop",Fraud/Unauthorized,1,1
+CASE_0020,"I got a message that ₹25,000 was debited but I didn't shop",Fraud/Unauthorized,1,1
+CASE_0021,Multiple small transactions from my account I don't recognize,Fraud/Unauthorized,5,1
+CASE_0022,Someone used my credit card online without my knowledge,Fraud/Unauthorized,5,1
+CASE_0023,I found a duplicate charge of ₹999 on my statement,Fraud/Unauthorized,1,1
+CASE_0024,"I found a duplicate charge of ₹25,000 on my statement",Fraud/Unauthorized,1,1
+CASE_0025,"I found a duplicate charge of ₹2,000 on my statement",Fraud/Unauthorized,1,1
+CASE_0026,"I found a duplicate charge of ₹7,500 on my statement",Fraud/Unauthorized,1,1
+CASE_0027,"I found a duplicate charge of ₹1,500 on my statement",Fraud/Unauthorized,1,1
+CASE_0028,"I never signed up for this subscription but ₹5,000 is charged monthly",Fraud/Unauthorized,1,1
+CASE_0029,"I never signed up for this subscription but ₹25,000 is charged monthly",Fraud/Unauthorized,1,1
+CASE_0030,I never signed up for this subscription but ₹999 is charged monthly,Fraud/Unauthorized,2,1
+CASE_0031,I never signed up for this subscription but ₹500 is charged monthly,Fraud/Unauthorized,1,1
+CASE_0032,My UPI ID was used to transfer money without my consent,Fraud/Unauthorized,5,1
+CASE_0033,What is the status of my home loan application #TKT128276?,Loan,1,1
+CASE_0034,What is the status of my home loan application #TKT497519?,Loan,1,1
+CASE_0035,What is the status of my home loan application #TKT593152?,Loan,1,1
+CASE_0036,What is the status of my home loan application #TKT979995?,Loan,1,1
+CASE_0037,What is the status of my home loan application #TKT904150?,Loan,1,1
+CASE_0038,My personal loan was approved but I haven't received the amount,Loan,5,1
+CASE_0039,Why was my loan application rejected?,Loan,5,5
+CASE_0040,I applied for a business loan 3 weeks ago and heard nothing,Loan,5,1
+CASE_0041,Can I get an education loan for my child?,Loan,5,1
+CASE_0042,My EMI was deducted twice this month,Loan,5,4
+CASE_0043,I want to foreclose my car loan,Loan,5,4
+CASE_0044,My loan top-up request has been pending for 2 weeks,Loan,5,1
+CASE_0045,Interest rate on my loan seems higher than agreed,Loan,5,1
+CASE_0046,I want to restructure my loan due to job loss,Loan,5,1
+CASE_0047,My account is frozen because of KYC but I submitted documents,KYC,5,1
+CASE_0048,I can't complete video KYC — the link keeps failing,KYC,5,1
+CASE_0049,Why is my KYC showing as incomplete even after Aadhaar update?,KYC,5,1
+CASE_0050,I updated my address but KYC is still showing old address,KYC,5,1
+CASE_0051,My NRI account KYC is expiring next month,KYC,5,1
+CASE_0052,My company account KYC documents were submitted but account is still restricted,KYC,5,1
+CASE_0053,I can't link my Aadhaar due to name mismatch,KYC,5,1
+CASE_0054,Why is my account marked as dormant?,KYC,5,1
+CASE_0055,My PAN verification is failing on net banking,KYC,5,1
+CASE_0056,I need to update my mobile number for KYC,KYC,5,1
+CASE_0057,I'm unable to login to my net banking account,Account Access,5,1
+CASE_0058,My account is showing negative balance but I didn't overdraw,Account Access,5,1
+CASE_0059,I forgot my ATM PIN and can't reset it online,Account Access,5,1
+CASE_0060,My salary credit is delayed by 3 days,Account Access,5,1
+CASE_0061,I need to close my account but there are pending charges,Account Access,5,3
+CASE_0062,My fixed deposit matured but amount not credited,Account Access,5,4
+CASE_0063,I want to add my wife as a joint account holder,Account Access,5,1
+CASE_0064,My cheque was returned even though I had sufficient balance,Account Access,5,1
+CASE_0065,Why was my NEFT transfer delayed?,Account Access,5,1
+CASE_0066,I can't see my recent transactions in the app,Account Access,5,1

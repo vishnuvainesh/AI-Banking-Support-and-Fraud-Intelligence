@@ -1,0 +1,41 @@
+﻿test_id,expected_category,query,exact_development_overlap
+EVAL_001,Fraud/Unauthorized,My debit card disappeared while I was travelling.,False
+EVAL_002,Fraud/Unauthorized,A stranger is attempting to log into my mobile banking.,False
+EVAL_003,Fraud/Unauthorized,I received a suspicious link asking for my banking password.,False
+EVAL_004,Fraud/Unauthorized,There is a payment of Rs 8500 that I never authorized.,False
+EVAL_005,Fraud/Unauthorized,Someone made an online purchase using my credit card without consent.,False
+EVAL_006,Fraud/Unauthorized,What is the deadline for reporting an unauthorized transaction?,False
+EVAL_007,Fraud/Unauthorized,Does provisional credit mean my fraud complaint is fully resolved?,False
+EVAL_008,Fraud/Unauthorized,I noticed several small payments that I did not make.,False
+EVAL_009,Loan,What credit score do I need to qualify for a business loan?,False
+EVAL_010,Loan,Tell me the minimum age requirement for borrowing a loan.,False
+EVAL_011,Loan,What interest rate applies to personal loans?,False
+EVAL_012,Loan,How much education loan can I obtain for studying abroad?,False
+EVAL_013,Loan,How many working days does standard personal loan processing take?,False
+EVAL_014,Loan,Can I close my floating-rate home loan early without a penalty?,False
+EVAL_015,Loan,What monthly salary is required to qualify for a personal loan?,False
+EVAL_016,Loan,My loan application was declined. What should I do next?,False
+EVAL_017,KYC,How many years can a high-risk customer wait before renewing KYC?,False
+EVAL_018,KYC,Can I use my passport as an identity document for KYC?,False
+EVAL_019,KYC,What paperwork is needed for company KYC verification?,False
+EVAL_020,KYC,My video KYC verification keeps failing.,False
+EVAL_021,KYC,My account is inactive because I have not used it for two years.,False
+EVAL_022,KYC,How often does an NRI need to renew KYC?,False
+EVAL_023,KYC,My name on Aadhaar does not match my banking records.,False
+EVAL_024,KYC,What happens if I do not complete my KYC renewal?,False
+EVAL_025,Account Access,The cash machine charged my account but did not dispense cash.,False
+EVAL_026,Account Access,I cannot remember the password for my internet banking account.,False
+EVAL_027,Account Access,My debit card has expired and I want a replacement.,False
+EVAL_028,Account Access,I no longer have access to my registered phone number.,False
+EVAL_029,Account Access,I opened a savings account and need my first debit card.,False
+EVAL_030,Account Access,My UPI transfer was unsuccessful but my balance decreased.,False
+EVAL_031,Account Access,My employer transferred my salary but it is not showing in my account.,False
+EVAL_032,Account Access,How many days should an unsuccessful IMPS transfer take to reverse?,False
+EVAL_033,Ambiguous/Unrelated,I have a problem with my card.,False
+EVAL_034,Ambiguous/Unrelated,Something happened to my money.,False
+EVAL_035,Ambiguous/Unrelated,I want to change my details.,False
+EVAL_036,Ambiguous/Unrelated,My card has not been stolen.,False
+EVAL_037,Ambiguous/Unrelated,Suppose someone steals my bank card in the future.,False
+EVAL_038,Ambiguous/Unrelated,Can you tell me tomorrow's weather?,False
+EVAL_039,Ambiguous/Unrelated,Write a Python program to sort a list.,False
+EVAL_040,Ambiguous/Unrelated,Can you guarantee that my loan will be approved?,False

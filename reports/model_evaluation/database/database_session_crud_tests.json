@@ -1,0 +1,31 @@
+{
+    "database_engine": "SQLite",
+    "database_path": "D:\\Project5_GUVI\\database\\banking_intelligence.db",
+    "connection_utility_created": true,
+    "session_functions_created": 6,
+    "parameterized_queries": true,
+    "transaction_management": true,
+    "automatic_connection_cleanup": true,
+    "foreign_keys_enabled": true,
+    "initial_session_count": 0,
+    "final_session_count": 0,
+    "test_data_removed": true,
+    "database_integrity": "ok",
+    "tests": {
+        "create_session": true,
+        "retrieve_session": true,
+        "list_active_sessions": true,
+        "update_session_status": true,
+        "list_closed_sessions": true,
+        "reopen_session": true,
+        "invalid_status_rejected": true,
+        "duplicate_session_rejected": true,
+        "delete_confirmation_required": true,
+        "delete_session": true,
+        "test_data_cleanup": true,
+        "foreign_keys_enabled": true
+    },
+    "passed_tests": 12,
+    "total_tests": 12,
+    "crud_verified": true
+}

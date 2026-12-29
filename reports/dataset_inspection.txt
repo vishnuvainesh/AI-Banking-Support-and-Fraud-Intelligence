@@ -1,0 +1,457 @@
+BANKING AI PROJECT - DATASET INSPECTION REPORT
+======================================================================
+
+======================================================================
+SUPPORT TICKETS DATASET
+======================================================================
+
+1. DATASET SHAPE
+Rows: 200
+Columns: 14
+
+2. COLUMN NAMES
+- ticket_id
+- date_created
+- customer_id
+- channel
+- category
+- sub_category
+- query_text
+- sentiment
+- risk_level
+- resolution_text
+- resolution_time_minutes
+- resolved_by
+- customer_satisfaction
+- escalated
+
+3. DATA TYPES
+ticket_id                  object
+date_created               object
+customer_id                object
+channel                    object
+category                   object
+sub_category               object
+query_text                 object
+sentiment                  object
+risk_level                 object
+resolution_text            object
+resolution_time_minutes     int64
+resolved_by                object
+customer_satisfaction       int64
+escalated                  object
+
+4. MISSING VALUES
+                         Missing_Count  Missing_Percentage
+ticket_id                            0                 0.0
+date_created                         0                 0.0
+customer_id                          0                 0.0
+channel                              0                 0.0
+category                             0                 0.0
+sub_category                         0                 0.0
+query_text                           0                 0.0
+sentiment                            0                 0.0
+risk_level                           0                 0.0
+resolution_text                      0                 0.0
+resolution_time_minutes              0                 0.0
+resolved_by                          0                 0.0
+customer_satisfaction                0                 0.0
+escalated                            0                 0.0
+
+Total missing values: 0
+
+5. DUPLICATE ROWS
+Duplicate rows: 0
+
+6. FIRST FIVE RECORDS
+ticket_id date_created customer_id  channel           category                             sub_category                                                  query_text  sentiment risk_level                                                                                                                                                         resolution_text  resolution_time_minutes   resolved_by  customer_satisfaction escalated
+TKT-10001   2023-03-13  CUST872246 Web Chat Fraud/Unauthorized I see a transaction of ₹{amt} I didn't m    I see a transaction of ₹999 I didn't make on 25-Apr-2023     Urgent       High Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT126225). Refund initiated within 7-10 working days after investigation.                       28      Sneha R.                      2       Yes
+TKT-10002   2023-11-05  CUST127824   Branch Fraud/Unauthorized I see a transaction of ₹{amt} I didn't m    I see a transaction of ₹500 I didn't make on 16-Sep-2023    Neutral       High Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT131244). Refund initiated within 7-10 working days after investigation.                       27 Auto-Resolved                      5        No
+TKT-10003   2023-08-05  CUST456778    Phone Fraud/Unauthorized I see a transaction of ₹{amt} I didn't m I see a transaction of ₹25,000 I didn't make on 24-Dec-2023    Neutral       High Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT391704). Refund initiated within 7-10 working days after investigation.                       11     Anjali K.                      2        No
+TKT-10004   2023-01-23  CUST865179    Email Fraud/Unauthorized I see a transaction of ₹{amt} I didn't m    I see a transaction of ₹999 I didn't make on 16-May-2023   Confused       High Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT476417). Refund initiated within 7-10 working days after investigation.                        8     Vikram P.                      2       Yes
+TKT-10005   2023-12-05  CUST338968    Phone Fraud/Unauthorized I see a transaction of ₹{amt} I didn't m I see a transaction of ₹25,000 I didn't make on 24-Jan-2023 Frustrated       High Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT479201). Refund initiated within 7-10 working days after investigation.                       12      Priya S.                      5        No
+
+7. NUMERICAL SUMMARY
+       resolution_time_minutes  customer_satisfaction
+count                   200.00                 200.00
+mean                     90.78                   3.93
+std                      66.18                   0.89
+min                       6.00                   2.00
+25%                      38.50                   3.00
+50%                      72.00                   4.00
+75%                     140.50                   5.00
+max                     240.00                   5.00
+
+8. CATEGORICAL DISTRIBUTIONS
+Showing up to 10 values per column.
+Long text, ID and timestamp columns are skipped.
+
+channel (5 unique values):
+channel
+Email         45
+Branch        41
+Phone         40
+Web Chat      39
+Mobile App    35
+
+category (4 unique values):
+category
+Fraud/Unauthorized    50
+Loan                  50
+KYC                   50
+Account Access        50
+
+sub_category: Skipped (40 unique values)
+
+sentiment (6 unique values):
+sentiment
+Anxious       39
+Confused      37
+Urgent        33
+Neutral       32
+Frustrated    31
+Angry         28
+
+risk_level (3 unique values):
+risk_level
+Low       105
+Medium     60
+High       35
+
+resolved_by (6 unique values):
+resolved_by
+Rahul M.         39
+Anjali K.        37
+Sneha R.         33
+Auto-Resolved    33
+Vikram P.        33
+Priya S.         25
+
+escalated (2 unique values):
+escalated
+No     183
+Yes     17
+
+9. IMPORTANT TICKET DISTRIBUTIONS
+
+category:
+category
+Fraud/Unauthorized    50
+Loan                  50
+KYC                   50
+Account Access        50
+
+sub_category:
+sub_category
+I see a transaction of ₹{amt} I didn't m    5
+There's an ATM withdrawal of ₹{amt} from    5
+Why is my KYC showing as incomplete even    5
+I updated my address but KYC is still sh    5
+My NRI account KYC is expiring next mont    5
+My company account KYC documents were su    5
+I can't link my Aadhaar due to name mism    5
+Why is my account marked as dormant         5
+My PAN verification is failing on net ba    5
+I need to update my mobile number for KY    5
+I'm unable to login to my net banking ac    5
+My account is showing negative balance b    5
+I forgot my ATM PIN and can't reset it o    5
+My salary credit is delayed by 3 days       5
+I need to close my account but there are    5
+My fixed deposit matured but amount not     5
+I want to add my wife as a joint account    5
+My cheque was returned even though I had    5
+Why was my NEFT transfer delayed            5
+I can't complete video KYC — the link ke    5
+My account is frozen because of KYC but     5
+I want to restructure my loan due to job    5
+My UPI ID was used to transfer money wit    5
+I received an OTP but never requested it    5
+My card was charged ₹{amt} by an unknown    5
+I got a message that ₹{amt} was debited     5
+Multiple small transactions from my acco    5
+Someone used my credit card online witho    5
+I found a duplicate charge of ₹{amt} on     5
+I never signed up for this subscription     5
+What is the status of my home loan appli    5
+Interest rate on my loan seems higher th    5
+My personal loan was approved but I have    5
+Why was my loan application rejected        5
+I applied for a business loan 3 weeks ag    5
+Can I get an education loan for my child    5
+My EMI was deducted twice this month        5
+I want to foreclose my car loan             5
+My loan top-up request has been pending     5
+I can't see my recent transactions in th    5
+
+sentiment:
+sentiment
+Anxious       39
+Confused      37
+Urgent        33
+Neutral       32
+Frustrated    31
+Angry         28
+
+risk_level:
+risk_level
+Low       105
+Medium     60
+High       35
+
+escalated:
+escalated
+No     183
+Yes     17
+
+======================================================================
+TRANSACTIONS DATASET
+======================================================================
+
+1. DATASET SHAPE
+Rows: 2000
+Columns: 16
+
+2. COLUMN NAMES
+- transaction_id
+- account_id
+- timestamp
+- amount_inr
+- merchant_name
+- merchant_category
+- transaction_type
+- city
+- hour_of_day
+- day_of_week
+- is_international
+- velocity_flag
+- geo_anomaly_flag
+- high_amount_flag
+- fraud_label
+- fraud_reason
+
+3. DATA TYPES
+transaction_id        object
+account_id            object
+timestamp             object
+amount_inr           float64
+merchant_name         object
+merchant_category     object
+transaction_type      object
+city                  object
+hour_of_day            int64
+day_of_week           object
+is_international      object
+velocity_flag         object
+geo_anomaly_flag      object
+high_amount_flag      object
+fraud_label            int64
+fraud_reason          object
+
+4. MISSING VALUES
+                   Missing_Count  Missing_Percentage
+transaction_id                 0                 0.0
+account_id                     0                 0.0
+timestamp                      0                 0.0
+amount_inr                     0                 0.0
+merchant_name                  0                 0.0
+merchant_category              0                 0.0
+transaction_type               0                 0.0
+city                           0                 0.0
+hour_of_day                    0                 0.0
+day_of_week                    0                 0.0
+is_international               0                 0.0
+velocity_flag                  0                 0.0
+geo_anomaly_flag               0                 0.0
+high_amount_flag               0                 0.0
+fraud_label                    0                 0.0
+fraud_reason                1756                87.8
+
+Total missing values: 1756
+
+5. DUPLICATE ROWS
+Duplicate rows: 0
+
+6. FIRST FIVE RECORDS
+transaction_id account_id           timestamp  amount_inr    merchant_name merchant_category transaction_type      city  hour_of_day day_of_week is_international velocity_flag geo_anomaly_flag high_amount_flag  fraud_label fraud_reason
+     TXN500001  ACC995993 2023-05-21 01:35:00     7553.61         Flipkart        E-commerce      Credit Card    Mumbai            1      Sunday               No            No               No               No            0          NaN
+     TXN500002  ACC163182 2023-09-26 10:44:00      634.78           Zomato     Food Delivery      Credit Card   Chennai           10     Tuesday               No            No               No               No            0          NaN
+     TXN500003  ACC107161 2023-08-26 01:35:00     1136.71           Zomato     Food Delivery              UPI Hyderabad            1    Saturday               No            No               No               No            0          NaN
+     TXN500004  ACC103642 2023-07-09 02:34:00    41478.01 VPN_Service_Anon           Digital              UPI     Dubai            2      Sunday              Yes           Yes              Yes              Yes            1    Off-hours
+     TXN500005  ACC218118 2023-04-07 18:46:00     1139.76         Ola Cabs         Transport       Debit Card   Chennai           18      Friday               No            No               No               No            0          NaN
+
+7. NUMERICAL SUMMARY
+       amount_inr  hour_of_day  fraud_label
+count     2000.00      2000.00      2000.00
+mean      5466.72        11.29         0.12
+std       9571.40         6.86         0.33
+min         50.18         0.00         0.00
+25%        765.41         5.00         0.00
+50%       1486.90        11.00         0.00
+75%       6009.80        17.00         0.00
+max      49979.31        23.00         1.00
+
+8. CATEGORICAL DISTRIBUTIONS
+Showing up to 10 values per column.
+Long text, ID and timestamp columns are skipped.
+
+merchant_name (21 unique values):
+merchant_name
+BigBasket     136
+Zomato        132
+Netflix       131
+Amazon        129
+Myntra        125
+Flipkart      122
+Swiggy        121
+Uber          121
+Spotify       120
+Paytm Mall    111
+... 11 more values not displayed.
+
+merchant_category (13 unique values):
+merchant_category
+E-commerce       362
+Food Delivery    253
+Subscription     251
+Transport        229
+Travel           211
+Grocery          136
+Apparel          125
+Entertainment     98
+Wallet            91
+International     88
+... 3 more values not displayed.
+
+transaction_type (7 unique values):
+transaction_type
+UPI                 902
+Debit Card          312
+Net Banking         309
+Credit Card         299
+Card-Not-Present     67
+ATM                  61
+NEFT                 50
+
+city (14 unique values):
+city
+Delhi        249
+Ahmedabad    248
+Bangalore    219
+Kolkata      215
+Chennai      211
+Pune         210
+Mumbai       206
+Hyderabad    198
+New York      49
+London        47
+... 4 more values not displayed.
+
+day_of_week (7 unique values):
+day_of_week
+Sunday       312
+Thursday     306
+Monday       298
+Saturday     284
+Friday       275
+Wednesday    263
+Tuesday      262
+
+is_international (2 unique values):
+is_international
+No     1756
+Yes     244
+
+velocity_flag (2 unique values):
+velocity_flag
+No     1838
+Yes     162
+
+geo_anomaly_flag (2 unique values):
+geo_anomaly_flag
+No     1756
+Yes     244
+
+high_amount_flag (2 unique values):
+high_amount_flag
+No     1859
+Yes     141
+
+fraud_reason (6 unique values):
+fraud_reason
+NaN                 1756
+High amount           56
+Location anomaly      55
+Velocity breach       52
+Unknown merchant      44
+Off-hours             37
+
+9. FRAUD LABEL DISTRIBUTION
+fraud_label
+0    1756
+1     244
+
+Fraud percentage: 12.20%
+
+======================================================================
+QA PAIRS JSON DATASET
+======================================================================
+
+Total records: 20
+
+Available keys:
+['id', 'category', 'question', 'answer', 'policy_ref', 'risk_level', 'suggested_action']
+
+CATEGORY DISTRIBUTION
+Fraud             6
+Loan              6
+KYC               5
+Account Access    3
+
+RISK_LEVEL DISTRIBUTION
+Low       11
+High       6
+Medium     3
+
+FIRST THREE RECORDS
+[
+    {
+        "id": "QA001",
+        "category": "Fraud",
+        "question": "I noticed an unauthorized transaction of ₹15,000 on my account. What should I do?",
+        "answer": "Please report immediately via our 24x7 helpline or mobile app. We will block your card, raise a dispute, and if reported within 3 working days, you have zero liability under RBI guidelines. A provisional credit will be issued within 10 working days.",
+        "policy_ref": "Fraud Handling Policy §3, §4",
+        "risk_level": "High",
+        "suggested_action": "Block card, raise dispute, escalate to fraud team"
+    },
+    {
+        "id": "QA002",
+        "category": "Fraud",
+        "question": "How long does fraud investigation take?",
+        "answer": "Fraud investigations are completed within 30-45 working days. You will receive updates every 7 days. A provisional credit may be applied within 10 working days for eligible cases.",
+        "policy_ref": "Fraud Handling Policy §4",
+        "risk_level": "Medium",
+        "suggested_action": "Update customer with reference number"
+    },
+    {
+        "id": "QA003",
+        "category": "Fraud",
+        "question": "Someone used my OTP to transfer money. Can I get a refund?",
+        "answer": "If the OTP was shared voluntarily, liability may apply per RBI guidelines. If it was obtained through phishing/vishing, report immediately. Our fraud team will investigate. Account access will be suspended immediately for safety.",
+        "policy_ref": "Fraud Handling Policy §3.2, §6",
+        "risk_level": "High",
+        "suggested_action": "Suspend account access, escalate to fraud team, advise FIR"
+    }
+]
+
+======================================================================
+POLICY DOCUMENT VERIFICATION
+======================================================================
+fraud_handling_policy.txt: FOUND (3262 bytes)
+kyc_policy.txt: FOUND (2526 bytes)
+loan_processing_policy.txt: FOUND (2993 bytes)
+refund_dispute_policy.txt: FOUND (2014 bytes)
+
+======================================================================
+DATASET INSPECTION COMPLETED
+======================================================================

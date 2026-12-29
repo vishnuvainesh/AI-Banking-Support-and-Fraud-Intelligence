@@ -1,0 +1,36 @@
+clean_query,Angry,Anxious,Confused,Frustrated,Neutral,Urgent,total_labels,unique_labels,majority_count,consensus_ratio,majority_sentiment
+can i get an education loan for my child?,1,1,0,1,1,1,5,5,1,0.2,Angry
+i applied for a business loan 3 weeks ago and heard nothing,2,2,0,0,0,1,5,3,2,0.4,Angry
+i can't complete video kyc — the link keeps failing,0,0,0,4,1,0,5,2,4,0.8,Frustrated
+i can't link my aadhaar due to name mismatch,0,1,3,0,0,1,5,3,3,0.6,Confused
+i can't see my recent transactions in the app,0,1,0,2,2,0,5,3,2,0.4,Frustrated
+i forgot my atm pin and can't reset it online,0,0,2,1,1,1,5,4,2,0.4,Confused
+i need to close my account but there are pending charges,1,1,1,2,0,0,5,4,2,0.4,Frustrated
+i need to update my mobile number for kyc,0,2,0,1,1,1,5,4,2,0.4,Anxious
+i never signed up for this subscription but ₹999 is charged monthly,1,0,1,0,0,0,2,2,1,0.5,Angry
+i received an otp but never requested it,1,0,0,1,1,2,5,4,2,0.4,Urgent
+i updated my address but kyc is still showing old address,0,0,2,0,2,1,5,3,2,0.4,Confused
+i want to add my wife as a joint account holder,1,2,0,1,1,0,5,4,2,0.4,Anxious
+i want to foreclose my car loan,0,1,1,0,2,1,5,4,2,0.4,Neutral
+i want to restructure my loan due to job loss,0,1,1,1,2,0,5,4,2,0.4,Neutral
+i'm unable to login to my net banking account,1,3,1,0,0,0,5,3,3,0.6,Anxious
+interest rate on my loan seems higher than agreed,3,1,0,0,1,0,5,3,3,0.6,Angry
+multiple small transactions from my account i don't recognize,0,2,0,1,2,0,5,3,2,0.4,Anxious
+my account is frozen because of kyc but i submitted documents,1,2,1,0,0,1,5,4,2,0.4,Anxious
+my account is showing negative balance but i didn't overdraw,0,0,1,0,0,4,5,2,4,0.8,Urgent
+my card was charged ₹500 by an unknown merchant,0,0,1,1,0,0,2,2,1,0.5,Confused
+my cheque was returned even though i had sufficient balance,0,0,4,0,1,0,5,2,4,0.8,Confused
+my company account kyc documents were submitted but account is still restricted,0,1,0,1,2,1,5,4,2,0.4,Neutral
+my emi was deducted twice this month,0,1,2,1,0,1,5,4,2,0.4,Confused
+my fixed deposit matured but amount not credited,1,0,0,1,2,1,5,4,2,0.4,Neutral
+my loan top-up request has been pending for 2 weeks,1,1,2,1,0,0,5,4,2,0.4,Confused
+my nri account kyc is expiring next month,2,1,1,0,0,1,5,4,2,0.4,Angry
+my pan verification is failing on net banking,1,1,1,0,2,0,5,4,2,0.4,Neutral
+my personal loan was approved but i haven't received the amount,0,1,0,3,0,1,5,3,3,0.6,Frustrated
+my salary credit is delayed by 3 days,1,3,0,0,1,0,5,3,3,0.6,Anxious
+my upi id was used to transfer money without my consent,2,0,1,0,0,2,5,3,2,0.4,Angry
+someone used my credit card online without my knowledge,2,2,1,0,0,0,5,3,2,0.4,Angry
+why is my account marked as dormant?,1,1,0,1,0,2,5,4,2,0.4,Urgent
+why is my kyc showing as incomplete even after aadhaar update?,1,0,1,3,0,0,5,3,3,0.6,Frustrated
+why was my loan application rejected?,0,2,1,0,0,2,5,3,2,0.4,Anxious
+why was my neft transfer delayed?,0,1,3,0,0,1,5,3,3,0.6,Confused

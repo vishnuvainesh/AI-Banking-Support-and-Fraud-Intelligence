@@ -1,0 +1,59 @@
+﻿test_id,category,query,knowledge_id,source,subsection,content,review_status
+RET_001,Loan,I am 19 years old. Am I old enough to apply for a loan?,POLICY_0068,loan_processing_policy.txt,2.1,"Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)",Pending human verification
+RET_002,Loan,Is a CIBIL rating of 710 sufficient for a personal loan?,POLICY_0069,loan_processing_policy.txt,2.2,"Minimum CIBIL Score:
+  - Home Loan: 700
+  - Personal Loan: 720
+  - Car Loan: 680
+  - Business Loan: 700",Pending human verification
+RET_003,Loan,What earnings must a salaried borrower demonstrate?,POLICY_0070,loan_processing_policy.txt,2.3,"Minimum Income:
+  - Salaried: ₹25,000/month net take-home
+  - Self-employed: ₹3L annual net profit (ITR-based)",Pending human verification
+RET_004,Loan,How long should I have worked with my present employer before borrowing?,POLICY_0071,loan_processing_policy.txt,2.4,Employment stability: Minimum 2 years with current employer (salaried),Pending human verification
+RET_005,Loan,What is the maximum funding available for university studies outside India?,POLICY_0066,loan_processing_policy.txt,1.4,"Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study",Pending human verification
+RET_006,Loan,What annual interest percentage applies to an education loan?,POLICY_0084,loan_processing_policy.txt,5.4,Education Loan: 8.5% – 12% p.a.,Pending human verification
+RET_007,Loan,Will I be charged for settling my variable-interest loan before maturity?,POLICY_0091,loan_processing_policy.txt,7.1,Floating rate loans: No foreclosure charges (as per RBI directive).,Pending human verification
+RET_008,Loan,List the standard paperwork and additional financial records needed to apply for business financing.,POLICY_0072,loan_processing_policy.txt,3.1,"Common documents (all loans):
+  - KYC documents (Aadhaar + PAN)
+  - Last 6-month bank statement
+  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)
+  - Loan application form",Pending human verification
+RET_008,Loan,List the standard paperwork and additional financial records needed to apply for business financing.,POLICY_0074,loan_processing_policy.txt,3.3,"Additional (Business Loan):
+  - GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)",Pending human verification
+RET_009,KYC,After how many years must customers classified as high risk repeat their KYC?,POLICY_0040,kyc_policy.txt,4.1,High Risk customers: Every 2 years,Pending human verification
+RET_010,KYC,When is the next identity review due for a medium-risk account holder?,POLICY_0041,kyc_policy.txt,4.2,Medium Risk customers: Every 8 years,Pending human verification
+RET_011,KYC,How long is the periodic KYC interval for a low-risk customer?,POLICY_0042,kyc_policy.txt,4.3,Low Risk customers: Every 10 years,Pending human verification
+RET_012,KYC,What is the identity verification renewal interval for non-resident Indians?,POLICY_0043,kyc_policy.txt,4.4,NRI accounts: Annual review mandatory,Pending human verification
+RET_013,KYC,Which identity proofs can an individual submit during customer verification?,POLICY_0035,kyc_policy.txt,2.1,"Officially Valid Documents (OVDs) for Individuals:
+  - Aadhaar (mandatory for resident Indians)
+  - Passport
+  - Driving Licence
+  - Voter's Identity Card
+  - NREGA Job Card
+  - PAN Card (for financial transactions > ₹50,000)",Pending human verification
+RET_014,KYC,Which incorporation and registration documents must a company provide for KYC?,POLICY_0036,kyc_policy.txt,2.2,"Documents for Non-Individuals (Companies/Firms):
+  - Certificate of Incorporation
+  - Memorandum and Articles of Association
+  - Board Resolution
+  - PAN of entity and all directors/partners
+  - Proof of registered office address",Pending human verification
+RET_015,KYC,Can I complete video identity verification by submitting a static photograph?,POLICY_0046,kyc_policy.txt,5.2,Liveliness check mandatory — static image not accepted.,Pending human verification
+RET_016,KYC,Must I attend the live video verification personally?,POLICY_0045,kyc_policy.txt,5.1,Customer must be physically present for live video interaction.,Pending human verification
+RET_017,Fraud/Unauthorized,Within what period should the bank acknowledge receipt of my fraud complaint?,POLICY_0010,fraud_handling_policy.txt,4.1,Acknowledgement: Within 1 working hour of complaint.,Pending human verification
+RET_018,Fraud/Unauthorized,How quickly should my compromised card be disabled after I request a block?,POLICY_0011,fraud_handling_policy.txt,4.2,"Card/Account Block: Immediately on customer request, within 30 minutes.",Pending human verification
+RET_019,Fraud/Unauthorized,When may temporary credit be provided for card-not-present fraud?,POLICY_0012,fraud_handling_policy.txt,4.3,Provisional Credit: Within 10 working days for CNP fraud.,Pending human verification
+RET_020,Fraud/Unauthorized,What is the expected duration of the bank's fraud investigation?,POLICY_0013,fraud_handling_policy.txt,4.4,Investigation completion: 30-45 working days.,Pending human verification
+RET_021,Fraud/Unauthorized,When should I receive the final refund decision or rejection notice for a fraud dispute?,POLICY_0014,fraud_handling_policy.txt,4.5,Final Resolution: Refund or rejection notice within 45 working days.,Pending human verification
+RET_022,Fraud/Unauthorized,How frequently should the bank send progress updates about my fraud complaint?,POLICY_0028,fraud_handling_policy.txt,8.3,Update customer every 7 days on investigation progress.,Pending human verification
+RET_023,Fraud/Unauthorized,Should I receive a unique tracking number after reporting fraudulent activity?,POLICY_0027,fraud_handling_policy.txt,8.2,Provide unique complaint reference number.,Pending human verification
+RET_024,Fraud/Unauthorized,Is a bank employee permitted to request my OTP or card PIN by phone?,POLICY_0029,fraud_handling_policy.txt,8.4,"Never ask customer to share OTP, PIN, or CVV over phone or email.",Pending human verification
+RET_025,Refund/Dispute,When should money return after an unsuccessful UPI debit?,POLICY_0099,refund_dispute_policy.txt,2.1,UPI failed transactions: Auto-reversal within T+1 business day,Pending human verification
+RET_026,Refund/Dispute,What is the automatic refund deadline for an unsuccessful IMPS transfer?,POLICY_0100,refund_dispute_policy.txt,2.2,IMPS failed transactions: Auto-reversal within T+1 business day,Pending human verification
+RET_027,Refund/Dispute,How soon should an unsuccessful NEFT payment be reversed?,POLICY_0101,refund_dispute_policy.txt,2.3,NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day,Pending human verification
+RET_028,Refund/Dispute,The ATM deducted money but gave me no cash. What is the automatic credit deadline?,POLICY_0103,refund_dispute_policy.txt,2.5,ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed),Pending human verification
+RET_029,Refund/Dispute,What daily compensation applies if an ATM reversal exceeds five days?,POLICY_0117,refund_dispute_policy.txt,6.1,If ATM delay > 5 days: ₹100 per day credited automatically.,Pending human verification
+RET_030,Refund/Dispute,How much time do I have to submit a merchant transaction dispute?,POLICY_0104,refund_dispute_policy.txt,3.1,Customer raises dispute within 30 days of transaction.,Pending human verification
+RET_031,Refund/Dispute,When should a merchant-related payment dispute reach final resolution?,POLICY_0108,refund_dispute_policy.txt,3.5,Final resolution within 45 working days.,Pending human verification
+RET_032,Refund/Dispute,What are the automatic reversal deadlines for both UPI and IMPS failures?,POLICY_0099,refund_dispute_policy.txt,2.1,UPI failed transactions: Auto-reversal within T+1 business day,Pending human verification
+RET_032,Refund/Dispute,What are the automatic reversal deadlines for both UPI and IMPS failures?,POLICY_0100,refund_dispute_policy.txt,2.2,IMPS failed transactions: Auto-reversal within T+1 business day,Pending human verification

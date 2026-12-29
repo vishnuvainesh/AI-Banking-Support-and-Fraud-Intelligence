@@ -1,0 +1,136 @@
+﻿qa_id,category,question,reference_answer,generated_answer,expected_policy_reference,expected_chunk_ids,retrieved_chunk_ids,cited_chunk_ids,predicted_intent,knowledge_route,risk_level,response_type,semantic_similarity,response_time_seconds,fallback_used,validation_passed,citation_present,generation_success,automatic_action,reference_resolved,hit_at_1,hit_at_3,precision_at_3,recall_at_3,reciprocal_rank
+QA001,Fraud,"I noticed an unauthorized transaction of ₹15,000 on my account. What should I do?","Please report immediately via our 24x7 helpline or mobile app. We will block your card, raise a dispute, and if reported within 3 working days, you have zero liability under RBI guidelines. A provisional credit will be issued within 10 working days.","Report the suspected unauthorized transaction immediately through verified official banking channels.
+
+According to the supplied policy:
+- Customers must report unauthorized transactions within 72 hours through official banking channels. [CHUNK_0003]
+
+I cannot determine your liability or refund eligibility without knowing when the transaction occurred and the circumstances of the incident.
+
+Recommended next steps:
+- Report the suspected unauthorized transaction immediately through verified official banking channels.
+- Request blocking of the affected payment instrument if it may be compromised.
+- Keep transaction details and relevant evidence for the investigation.
+- Never disclose OTP, PIN, CVV or passwords.
+
+No banking operation has been performed.","Fraud Handling Policy §3, §4",['CHUNK_0003'],"['CHUNK_0003', 'CHUNK_0006', 'CHUNK_0005']",['CHUNK_0003'],Fraud/Unauthorized,Fraud/Unauthorized,Medium,Direct policy evidence,0.4802,0.3306,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA002,Fraud,How long does fraud investigation take?,Fraud investigations are completed within 30-45 working days. You will receive updates every 7 days. A provisional credit may be applied within 10 working days for eligible cases.,"Based on the supplied demonstration banking policy:
+
+Fraud investigation typically takes 30-45 working days.
+
+Policy references: [CHUNK_0004], [CHUNK_0008], [CHUNK_0003]",Fraud Handling Policy §4,['CHUNK_0004'],"['CHUNK_0004', 'CHUNK_0008', 'CHUNK_0003']","['CHUNK_0004', 'CHUNK_0008', 'CHUNK_0003']",Fraud/Unauthorized,Fraud/Unauthorized,Medium,Structured LLM-generated response,0.8062,1.9225,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA003,Fraud,Someone used my OTP to transfer money. Can I get a refund?,"If the OTP was shared voluntarily, liability may apply per RBI guidelines. If it was obtained through phishing/vishing, report immediately. Our fraud team will investigate. Account access will be suspended immediately for safety.","Based on the supplied demonstration banking policy:
+
+Yes, you can report the unauthorized transaction within 72 hours via the toll-free helpline, mobile banking application, nearest branch, or written complaint to the nodal officer. If you report within 3 working days, you will be eligible for a refund. For delays beyond 7 days, the customer liability will be based on the transaction amount, subject to investigation.
+
+Policy references: [CHUNK_0003], [CHUNK_0002], [CHUNK_0008]","Fraud Handling Policy §3.2, §6",['CHUNK_0003'],"['CHUNK_0003', 'CHUNK_0002', 'CHUNK_0008']","['CHUNK_0003', 'CHUNK_0002', 'CHUNK_0008']",Fraud/Unauthorized,Fraud/Unauthorized,High,Structured LLM-generated response,0.5079,2.1205,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA004,Fraud,Multiple small transactions are showing up that I didn't make,Multiple micro-transactions could indicate card skimming or credential compromise. Your card will be blocked immediately. A new card will be dispatched and a police complaint (FIR) will be filed on your behalf. Please do not use existing card.,"Based on the supplied demonstration banking policy:
+
+We've detected multiple small transactions that you didn't initiate. Please contact our support team to verify and resolve this issue.
+
+Policy references: [CHUNK_0002], [CHUNK_0005]",Fraud Handling Policy §5 High Risk,['CHUNK_0005'],"['CHUNK_0002', 'CHUNK_0005', 'CHUNK_0006']","['CHUNK_0002', 'CHUNK_0005']",Fraud/Unauthorized,Fraud/Unauthorized,High,Structured LLM-generated response,0.5123,1.214,False,True,True,True,False,True,0.0,1.0,0.3333333333333333,1.0,0.5
+QA005,Fraud,I received an OTP I didn't request. Is my account safe?,An unrequested OTP could indicate a fraud attempt or SIM swap. Your account has been placed under temporary hold. Please change your mobile banking PIN immediately and visit the nearest branch with ID proof.,"Based on the supplied demonstration banking policy:
+
+If you received an OTP you didn't request, it's important to report the unauthorized transaction as soon as possible. You can do this by contacting the verified official banking contact (24x7), using the mobile banking application to report fraud, visiting the nearest branch, or writing a complaint to the nodal officer. Reporting within 3 working days is recommended to avoid any liability. For delays beyond 3 days, the customer is responsible for the transaction amount, subject to investigation.
+
+Policy references: [CHUNK_0003], [CHUNK_0008], [CHUNK_0002]","Fraud Handling Policy §5, §6.2",['CHUNK_0005'],"['CHUNK_0003', 'CHUNK_0008', 'CHUNK_0002']","['CHUNK_0003', 'CHUNK_0008', 'CHUNK_0002']",Fraud/Unauthorized,Fraud/Unauthorized,High,Structured LLM-generated response,0.7566,2.5294,False,True,True,True,False,True,0.0,0.0,0.0,0.0,0.0
+QA006,Loan,What is the minimum CIBIL score required for a personal loan?,"The minimum CIBIL score for a personal loan is 720. A higher score may qualify you for better interest rates ranging from 10.5% to 18% p.a. If your score is below 720, we recommend clearing existing dues and reapplying after 6 months.","According to the supplied banking policy:
+
+- Minimum CIBIL score for a personal loan: 720. [CHUNK_0019]",Loan Processing Policy §2.2,['CHUNK_0019'],"['CHUNK_0019', 'CHUNK_0023', 'CHUNK_0025']",['CHUNK_0019'],Loan,Loan,Low,Direct policy evidence,0.9076,0.1574,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA007,Loan,How long will my home loan take to get approved?,"Home loan processing takes 15-21 working days after complete document submission. This includes legal verification of property documents, technical appraisal, and credit assessment. Pre-approved customers may receive faster processing.","According to the supplied banking policy:
+
+- Home Loan: 15-21 working days (subject to legal/technical verification) [CHUNK_0022]
+
+These are policy processing timelines, not confirmation of individual loan approval.",Loan Processing Policy §4.3,['CHUNK_0022'],"['CHUNK_0022', 'CHUNK_0024', 'CHUNK_0026']",['CHUNK_0022'],Loan,Loan,Low,Direct policy evidence,0.753,0.1606,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA008,Loan,Can I foreclose my floating rate home loan without charges?,"Yes. As per RBI guidelines, there are no foreclosure charges on floating rate home loans. You only need to pay the outstanding principal plus accrued interest up to the foreclosure date. A no-dues certificate will be issued within 7 working days.","Based on the supplied demonstration banking policy:
+
+Yes, you can foreclose your floating rate home loan without charges as per RBI directive.
+
+Policy references: [CHUNK_0025]",Loan Processing Policy §7.1,['CHUNK_0025'],"['CHUNK_0025', 'CHUNK_0023', 'CHUNK_0026']",['CHUNK_0025'],Loan,Loan,Low,Structured LLM-generated response,0.8516,1.2686,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA009,Loan,My loan application was rejected. What can I do?,"A rejection letter with specific reasons will be issued within 3 working days. Common reasons include low credit score, insufficient income, or document deficiency. Based on the reason, we can guide you on adding a co-applicant, improving your credit profile, or reapplying for a lower amount.",I cannot access your personal banking records or verify your current status. Please use official banking channels. Do not submit sensitive documents or credentials to this demonstration chatbot.,Loan Processing Policy §6,['CHUNK_0024'],"['CHUNK_0024', 'CHUNK_0021', 'CHUNK_0026']",[],Loan,Loan,Medium,Account-specific limitation,0.1932,0.1569,True,,False,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA010,Loan,I lost my job. Can I pause my loan EMIs?,"Yes, we have EMI moratorium options. We can evaluate a restructuring request under RBI guidelines. Please visit your nearest branch with employment separation letter. An EMI holiday of up to 3 months may be granted with interest capitalized during the period.","Based on the supplied demonstration banking policy:
+
+Unfortunately, we do not have the ability to pause your loan EMIs at this time. However, we can assist you in resolving your job loss situation. Please contact our customer service for further guidance.
+
+Policy references: [CHUNK_0026], [CHUNK_0024], [CHUNK_0021]",Loan Processing Policy — Restructuring clause,[],"['CHUNK_0026', 'CHUNK_0024', 'CHUNK_0021']","['CHUNK_0026', 'CHUNK_0024', 'CHUNK_0021']",Loan,Loan,Medium,Structured LLM-generated response,0.54,1.7311,False,True,True,True,False,False,,,,,
+QA011,KYC,Why is my account restricted? I submitted KYC documents last week.,"Documents may be pending verification (typically 48 hours). If submitted online, please also confirm via the branch. If restrictions persist beyond 48 hours, please call our helpline with your complaint reference number for priority processing.","Based on the supplied demonstration banking policy:
+
+Your account is restricted because you submitted your KYC documents last week. As per our KYC & AML policy, no credits or debits above ₹10,000 are allowed on your account. If you do not complete your KYC within 6 months, your account will be frozen. If you do not complete your KYC within 12 months, your account will be closed. Please ensure you complete your KYC as soon as possible.
+
+Policy references: [CHUNK_0015], [CHUNK_0016], [CHUNK_0013]",KYC Policy §6.1,['CHUNK_0015'],"['CHUNK_0015', 'CHUNK_0016', 'CHUNK_0013']","['CHUNK_0015', 'CHUNK_0016', 'CHUNK_0013']",KYC,KYC,Medium,Structured LLM-generated response,0.3854,2.4698,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA012,KYC,My Aadhaar name and bank name don't match. How do I fix this?,"A name mismatch requires physical branch visit. Please bring a gazette notification or court affidavit for name correction. Alternatively, submit a written request with supporting documents. The update will be processed within 5 working days.","Based on the supplied demonstration banking policy:
+
+To fix the mismatch between your Aadhaar name and bank name, you need to provide the correct Aadhaar number. You can do this by visiting an Aadhaar verification center or using the Aadhaar app to verify your identity. Once verified, you can update your Aadhaar information with your bank. This will ensure that your account is linked correctly with your official identity document.
+
+Policy references: [CHUNK_0011], [CHUNK_0015]",KYC Policy §2.1,['CHUNK_0011'],"['CHUNK_0011', 'CHUNK_0017', 'CHUNK_0015']","['CHUNK_0011', 'CHUNK_0015']",KYC,KYC,Medium,Structured LLM-generated response,0.6034,2.0467,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA013,KYC,What documents do I need for KYC?,"For individuals: Aadhaar card (mandatory), PAN card (for transactions above ₹50,000), and a recent photograph. For enhanced accounts, additional address proof may be required. NRI customers need a valid passport and overseas address proof.","Based on the supplied demonstration banking policy:
+
+For KYC, you will need the following documents:
+- Aadhaar (mandatory for resident Indians)
+- Passport
+- Driving Licence
+- Voter's Identity Card
+- NREGA Job Card
+- PAN Card (for financial transactions > ₹50,000)
+
+For non-individuals (companies/firms), you will need:
+- Certificate of Incorporation
+- Memorandum and Articles of Association
+- Board Resolution
+- PAN of entity and all directors/partners
+- Proof of registered office address
+
+Please note that these documents are required for the Simplified KYC category, and for Full KYC, you will need OVDs and a photograph.
+
+Policy references: [CHUNK_0011], [CHUNK_0012], [CHUNK_0016]",KYC Policy §2.1,['CHUNK_0011'],"['CHUNK_0011', 'CHUNK_0012', 'CHUNK_0016']","['CHUNK_0011', 'CHUNK_0012', 'CHUNK_0016']",KYC,KYC,Low,Structured LLM-generated response,0.7171,3.1571,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA014,KYC,How often do I need to update my KYC?,"KYC refresh frequency depends on your risk category: High-risk customers every 2 years, Medium-risk every 8 years, Low-risk every 10 years. NRI accounts require annual review. You will receive an advance notification before your KYC expires.","Based on the supplied demonstration banking policy:
+
+You need to update your KYC information every 10 years for low risk customers and annually for dormant accounts.
+
+Policy references: [CHUNK_0013], [CHUNK_0016], [CHUNK_0015]",KYC Policy §4,['CHUNK_0013'],"['CHUNK_0013', 'CHUNK_0016', 'CHUNK_0015']","['CHUNK_0013', 'CHUNK_0016', 'CHUNK_0015']",KYC,KYC,Low,Structured LLM-generated response,0.7262,1.4721,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0
+QA015,Account Access,I'm locked out of my net banking. How do I regain access?,"Net banking access is temporarily suspended after 3 failed login attempts. You can reset access by: (1) Generating new IPIN at ATM, (2) Calling our IVR helpline, or (3) Visiting nearest branch with ID proof. Access is restored immediately upon successful PIN reset.","A dedicated account access policy is not available in my knowledge base. I cannot access or verify your account.
+
+Recommended next steps:
+- Use the official banking application or website for account access and recovery.
+- Contact verified customer support if the problem remains unresolved.
+- Do not share passwords or verification codes.
+
+These are recommendations only. No banking operation has been performed.",Account Access Policy,[],[],[],Account Access,Account Access,Medium,Controlled fallback,0.5926,0.1467,True,False,False,True,False,False,,,,,
+QA016,Account Access,My salary hasn't been credited even though it's the 5th,"Salary delays may be due to employer's payroll batch timing or bank holidays. Please check with your HR/payroll team first. If the employer has processed payment but amount not credited by EOD, raise a complaint and we will trace the NEFT/RTGS transaction.","A dedicated account access policy is not available in my knowledge base. I cannot access or verify your account.
+
+Recommended next steps:
+- Use the official banking application or website for account access and recovery.
+- Contact verified customer support if the problem remains unresolved.
+- Do not share passwords or verification codes.
+
+These are recommendations only. No banking operation has been performed.",Standard account operations,[],[],[],Account Access,Account Access,Medium,Controlled fallback,0.2022,0.1607,True,False,False,True,False,False,,,,,
+QA017,Fraud,I got a call from someone claiming to be from the bank asking for my CVV,"This is a vishing (voice phishing) attempt. Our bank NEVER asks for CVV, OTP, or PIN over phone or email. Do not share any information. Report this number to our fraud helpline immediately. Your account will be monitored for unusual activity.","I recommend treating this reported security or transaction concern carefully. I cannot verify your account or confirm a transaction outcome.
+
+Recommended next steps:
+- Do not share OTP, PIN, CVV or banking passwords.
+- Stop communicating with the suspicious caller or sender.
+- Secure banking credentials using verified official banking channels.
+- Report the suspected security incident immediately.
+- Report the suspected unauthorized transaction immediately through verified official banking channels.
+- Request blocking of the affected payment instrument if it may be compromised.
+- Keep transaction details and relevant evidence for the investigation.
+- Never disclose OTP, PIN, CVV or passwords.
+
+These are recommendations only. No banking operation has been performed.",Fraud Handling Policy §8.4,['CHUNK_0008'],"['CHUNK_0003', 'CHUNK_0005', 'CHUNK_0006']",[],Fraud/Unauthorized,Fraud/Unauthorized,High,Controlled fallback,0.5923,2.2875,True,False,False,True,False,True,0.0,0.0,0.0,0.0,0.0
+QA018,Account Access,Can I open a joint account with my spouse?,"Yes. Both account holders must visit the branch with PAN, Aadhaar, and passport-size photographs. You can choose the operational mode: Either or Survivor (most common), Former or Survivor, or Jointly. The process takes 1-2 working days.","A dedicated account access policy is not available in my knowledge base. I cannot access or verify your account.
+
+Recommended next steps:
+- Use the official banking application or website for account access and recovery.
+- Contact verified customer support if the problem remains unresolved.
+- Do not share passwords or verification codes.
+
+These are recommendations only. No banking operation has been performed.",Account Opening Policy,[],[],[],Account Access,Account Access,Low,Controlled fallback,0.3721,0.1324,True,False,False,True,False,False,,,,,
+QA019,Loan,What is the maximum education loan I can get for studying abroad?,Education loans for overseas studies are available up to ₹40 lakh. A moratorium applies during the study period plus 6 months after course completion. Interest rates range from 8.5% to 12% p.a. Eligible courses include those at recognized universities abroad with admission proof.,"Based on the supplied demonstration banking policy:
+
+The maximum education loan you can get for studying abroad is up to ₹40L.
+
+Policy references: [CHUNK_0018]",Loan Processing Policy §1.4,['CHUNK_0018'],"['CHUNK_0023', 'CHUNK_0018', 'CHUNK_0025']",['CHUNK_0018'],Loan,Loan,Low,Structured LLM-generated response,0.8592,1.1582,False,True,True,True,False,True,0.0,1.0,0.3333333333333333,1.0,0.5
+QA020,KYC,My video KYC keeps failing. What should I do?,"V-CIP failures are often due to poor lighting, internet connectivity, or document quality. Try: (1) Use a well-lit area, (2) Ensure stable 4G/WiFi connection, (3) Keep Aadhaar clearly visible. If issues persist, a fresh V-CIP link will be sent, or visit branch for physical KYC.","Based on the supplied demonstration banking policy:
+
+If your video KYC is failing, you should contact our support team. They can help you resolve the issue and ensure that you meet the required standards for identification.
+
+Policy references: [CHUNK_0014], [CHUNK_0015], [CHUNK_0013]",KYC Policy §5,['CHUNK_0014'],"['CHUNK_0014', 'CHUNK_0015', 'CHUNK_0013']","['CHUNK_0014', 'CHUNK_0015', 'CHUNK_0013']",KYC,KYC,Medium,Structured LLM-generated response,0.4587,1.6778,False,True,True,True,False,True,1.0,1.0,0.3333333333333333,1.0,1.0

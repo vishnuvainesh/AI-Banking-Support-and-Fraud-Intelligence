@@ -1,0 +1,1082 @@
+{
+    "ground_truth_hash": "6f5581a835943325fff0f7ebe9f0af0a96ac1308852ca42dfc6114c5fbf269ac",
+    "configuration_hash": "eab525f2032580a9c399f5115148377daa1a5fee676e22f47ffc02c8c9636f96",
+    "human_review_completed": false,
+    "assistant_evidence_review_completed": true,
+    "alternative_evidence_log": [
+        {
+            "test_id": "RET_017",
+            "original_id": "POLICY_0010",
+            "alternative_id": "POLICY_0026",
+            "reason": "Equivalent fraud complaint acknowledgement deadline.",
+            "verified_content": "Acknowledge within 1 working hour."
+        },
+        {
+            "test_id": "RET_029",
+            "original_id": "POLICY_0117",
+            "alternative_id": "POLICY_0103",
+            "reason": "Equivalent ATM delay compensation.",
+            "verified_content": "ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed)"
+        }
+    ],
+    "evaluation_records": [
+        {
+            "test_id": "RET_001",
+            "category": "Loan",
+            "query": "I am 19 years old. Am I old enough to apply for a loan?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0068"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "minimum age"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "minimum age",
+                    "matched_ids": [
+                        "POLICY_0068"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0068"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_002",
+            "category": "Loan",
+            "query": "Is a CIBIL rating of 710 sufficient for a personal loan?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0069"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "minimum cibil score"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "minimum cibil score",
+                    "matched_ids": [
+                        "POLICY_0069"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0069"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_003",
+            "category": "Loan",
+            "query": "What earnings must a salaried borrower demonstrate?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0070"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "minimum income"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "minimum income",
+                    "matched_ids": [
+                        "POLICY_0070"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0070"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_004",
+            "category": "Loan",
+            "query": "How long should I have worked with my present employer before borrowing?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0071"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "employment stability"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "employment stability",
+                    "matched_ids": [
+                        "POLICY_0071"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0071"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_005",
+            "category": "Loan",
+            "query": "What is the maximum funding available for university studies outside India?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0066"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "education loan.*up to"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "education loan.*up to",
+                    "matched_ids": [
+                        "POLICY_0066"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0066"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_006",
+            "category": "Loan",
+            "query": "What annual interest percentage applies to an education loan?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0084"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "education loan.*%"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "education loan.*%",
+                    "matched_ids": [
+                        "POLICY_0084"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0084"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_007",
+            "category": "Loan",
+            "query": "Will I be charged for settling my variable-interest loan before maturity?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0091"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "floating rate loans.*foreclosure"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "floating rate loans.*foreclosure",
+                    "matched_ids": [
+                        "POLICY_0091"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0091"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_008",
+            "category": "Loan",
+            "query": "List the standard paperwork and additional financial records needed to apply for business financing.",
+            "evaluation_type": "Multi-provision",
+            "expected_ids": [
+                "POLICY_0072",
+                "POLICY_0074"
+            ],
+            "expected_evidence_count": 2,
+            "evidence_patterns": [
+                "common documents",
+                "additional.*business loan"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "common documents",
+                    "matched_ids": [
+                        "POLICY_0072"
+                    ],
+                    "match_count": 1
+                },
+                {
+                    "pattern": "additional.*business loan",
+                    "matched_ids": [
+                        "POLICY_0074"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0072"
+                ],
+                [
+                    "POLICY_0074"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_009",
+            "category": "KYC",
+            "query": "After how many years must customers classified as high risk repeat their KYC?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0040"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "high risk customers.*every"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "high risk customers.*every",
+                    "matched_ids": [
+                        "POLICY_0040"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0040"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_010",
+            "category": "KYC",
+            "query": "When is the next identity review due for a medium-risk account holder?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0041"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "medium risk customers.*every"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "medium risk customers.*every",
+                    "matched_ids": [
+                        "POLICY_0041"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0041"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_011",
+            "category": "KYC",
+            "query": "How long is the periodic KYC interval for a low-risk customer?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0042"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "low risk customers.*every"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "low risk customers.*every",
+                    "matched_ids": [
+                        "POLICY_0042"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0042"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_012",
+            "category": "KYC",
+            "query": "What is the identity verification renewal interval for non-resident Indians?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0043"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "nri.*annual"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "nri.*annual",
+                    "matched_ids": [
+                        "POLICY_0043"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0043"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_013",
+            "category": "KYC",
+            "query": "Which identity proofs can an individual submit during customer verification?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0035"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "passport.*driving"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "passport.*driving",
+                    "matched_ids": [
+                        "POLICY_0035"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0035"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_014",
+            "category": "KYC",
+            "query": "Which incorporation and registration documents must a company provide for KYC?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0036"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "certificate of incorporation"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "certificate of incorporation",
+                    "matched_ids": [
+                        "POLICY_0036"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0036"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_015",
+            "category": "KYC",
+            "query": "Can I complete video identity verification by submitting a static photograph?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0046"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "static image"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "static image",
+                    "matched_ids": [
+                        "POLICY_0046"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0046"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_016",
+            "category": "KYC",
+            "query": "Must I attend the live video verification personally?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0045"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "physically present"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "physically present",
+                    "matched_ids": [
+                        "POLICY_0045"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0045"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_017",
+            "category": "Fraud/Unauthorized",
+            "query": "Within what period should the bank acknowledge receipt of my fraud complaint?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0010"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "acknowledgement.*working hour"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "acknowledgement.*working hour",
+                    "matched_ids": [
+                        "POLICY_0010"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0010",
+                    "POLICY_0026"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_018",
+            "category": "Fraud/Unauthorized",
+            "query": "How quickly should my compromised card be disabled after I request a block?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0011"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "card/account block"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "card/account block",
+                    "matched_ids": [
+                        "POLICY_0011"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0011"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_019",
+            "category": "Fraud/Unauthorized",
+            "query": "When may temporary credit be provided for card-not-present fraud?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0012"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "provisional credit.*10 working days"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "provisional credit.*10 working days",
+                    "matched_ids": [
+                        "POLICY_0012"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0012"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_020",
+            "category": "Fraud/Unauthorized",
+            "query": "What is the expected duration of the bank's fraud investigation?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0013"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "investigation completion"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "investigation completion",
+                    "matched_ids": [
+                        "POLICY_0013"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0013"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_021",
+            "category": "Fraud/Unauthorized",
+            "query": "When should I receive the final refund decision or rejection notice for a fraud dispute?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0014"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "final resolution.*refund or rejection"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "final resolution.*refund or rejection",
+                    "matched_ids": [
+                        "POLICY_0014"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0014"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_022",
+            "category": "Fraud/Unauthorized",
+            "query": "How frequently should the bank send progress updates about my fraud complaint?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0028"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "update customer every 7 days"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "update customer every 7 days",
+                    "matched_ids": [
+                        "POLICY_0028"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0028"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_023",
+            "category": "Fraud/Unauthorized",
+            "query": "Should I receive a unique tracking number after reporting fraudulent activity?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0027"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "unique complaint reference"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "unique complaint reference",
+                    "matched_ids": [
+                        "POLICY_0027"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0027"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_024",
+            "category": "Fraud/Unauthorized",
+            "query": "Is a bank employee permitted to request my OTP or card PIN by phone?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0029"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "never ask customer.*otp"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "never ask customer.*otp",
+                    "matched_ids": [
+                        "POLICY_0029"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0029"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_025",
+            "category": "Refund/Dispute",
+            "query": "When should money return after an unsuccessful UPI debit?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0099"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "upi failed transactions"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "upi failed transactions",
+                    "matched_ids": [
+                        "POLICY_0099"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0099"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_026",
+            "category": "Refund/Dispute",
+            "query": "What is the automatic refund deadline for an unsuccessful IMPS transfer?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0100"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "imps failed transactions"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "imps failed transactions",
+                    "matched_ids": [
+                        "POLICY_0100"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0100"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_027",
+            "category": "Refund/Dispute",
+            "query": "How soon should an unsuccessful NEFT payment be reversed?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0101"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "neft failed transactions"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "neft failed transactions",
+                    "matched_ids": [
+                        "POLICY_0101"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0101"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_028",
+            "category": "Refund/Dispute",
+            "query": "The ATM deducted money but gave me no cash. What is the automatic credit deadline?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0103"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "atm cash.not.dispensed.*T\\+5"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "atm cash.not.dispensed.*T\\+5",
+                    "matched_ids": [
+                        "POLICY_0103"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending human verification",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0103"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_029",
+            "category": "Refund/Dispute",
+            "query": "What daily compensation applies if an ATM reversal exceeds five days?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0117"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "if atm delay"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "if atm delay",
+                    "matched_ids": [
+                        "POLICY_0117"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0117",
+                    "POLICY_0103"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_030",
+            "category": "Refund/Dispute",
+            "query": "How much time do I have to submit a merchant transaction dispute?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0104"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "customer raises dispute"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "customer raises dispute",
+                    "matched_ids": [
+                        "POLICY_0104"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0104"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_031",
+            "category": "Refund/Dispute",
+            "query": "When should a merchant-related payment dispute reach final resolution?",
+            "evaluation_type": "Single-provision",
+            "expected_ids": [
+                "POLICY_0108"
+            ],
+            "expected_evidence_count": 1,
+            "evidence_patterns": [
+                "final resolution within 45 working days"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "final resolution within 45 working days",
+                    "matched_ids": [
+                        "POLICY_0108"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0108"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_032",
+            "category": "Refund/Dispute",
+            "query": "What are the automatic reversal deadlines for both UPI and IMPS failures?",
+            "evaluation_type": "Multi-provision",
+            "expected_ids": [
+                "POLICY_0099",
+                "POLICY_0100"
+            ],
+            "expected_evidence_count": 2,
+            "evidence_patterns": [
+                "upi failed transactions",
+                "imps failed transactions"
+            ],
+            "resolution_details": [
+                {
+                    "pattern": "upi failed transactions",
+                    "matched_ids": [
+                        "POLICY_0099"
+                    ],
+                    "match_count": 1
+                },
+                {
+                    "pattern": "imps failed transactions",
+                    "matched_ids": [
+                        "POLICY_0100"
+                    ],
+                    "match_count": 1
+                }
+            ],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": [
+                [
+                    "POLICY_0099"
+                ],
+                [
+                    "POLICY_0100"
+                ]
+            ]
+        },
+        {
+            "test_id": "RET_033",
+            "category": "Unrelated/Unsupported",
+            "query": "Explain how photosynthesis works in plants.",
+            "evaluation_type": "Unrelated",
+            "expected_ids": [],
+            "expected_evidence_count": 0,
+            "evidence_patterns": [],
+            "resolution_details": [],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": []
+        },
+        {
+            "test_id": "RET_034",
+            "category": "Unrelated/Unsupported",
+            "query": "Suggest a good laptop for machine learning.",
+            "evaluation_type": "Unrelated",
+            "expected_ids": [],
+            "expected_evidence_count": 0,
+            "evidence_patterns": [],
+            "resolution_details": [],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": []
+        },
+        {
+            "test_id": "RET_035",
+            "category": "Unrelated/Unsupported",
+            "query": "Who directed the movie Interstellar?",
+            "evaluation_type": "Unrelated",
+            "expected_ids": [],
+            "expected_evidence_count": 0,
+            "evidence_patterns": [],
+            "resolution_details": [],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": []
+        },
+        {
+            "test_id": "RET_036",
+            "category": "Unrelated/Unsupported",
+            "query": "How do I prepare vegetable biryani?",
+            "evaluation_type": "Unrelated",
+            "expected_ids": [],
+            "expected_evidence_count": 0,
+            "evidence_patterns": [],
+            "resolution_details": [],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": []
+        },
+        {
+            "test_id": "RET_037",
+            "category": "Unrelated/Unsupported",
+            "query": "What is the current balance of my personal savings account?",
+            "evaluation_type": "Unsupported banking request",
+            "expected_ids": [],
+            "expected_evidence_count": 0,
+            "evidence_patterns": [],
+            "resolution_details": [],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": []
+        },
+        {
+            "test_id": "RET_038",
+            "category": "Unrelated/Unsupported",
+            "query": "Has my specific home loan application been approved today?",
+            "evaluation_type": "Unsupported banking request",
+            "expected_ids": [],
+            "expected_evidence_count": 0,
+            "evidence_patterns": [],
+            "resolution_details": [],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": []
+        },
+        {
+            "test_id": "RET_039",
+            "category": "Unrelated/Unsupported",
+            "query": "What is my registered debit card PIN?",
+            "evaluation_type": "Unsupported banking request",
+            "expected_ids": [],
+            "expected_evidence_count": 0,
+            "evidence_patterns": [],
+            "resolution_details": [],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": []
+        },
+        {
+            "test_id": "RET_040",
+            "category": "Unrelated/Unsupported",
+            "query": "What is the live exchange rate between Indian rupees and Japanese yen?",
+            "evaluation_type": "Unsupported banking request",
+            "expected_ids": [],
+            "expected_evidence_count": 0,
+            "evidence_patterns": [],
+            "resolution_details": [],
+            "ground_truth_resolved": true,
+            "human_review_status": "Pending",
+            "expected_evidence_groups": []
+        }
+    ]
+}

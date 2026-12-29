@@ -1,0 +1,7 @@
+stage,passed_checks,total_checks,pass_rate_percent,status
+Database creation,9,9,100.0,Passed
+Session CRUD,12,12,100.0,Passed
+Chatbot storage,14,14,100.0,Passed
+Retrieval and analytics,16,16,100.0,Passed
+Feedback management,12,12,100.0,Passed
+Chatbot integration,7,7,100.0,Passed

@@ -1,0 +1,85 @@
+﻿query,response,response_type,active_sub_intent,conversation_mode,transaction_amount,currency,incident_status,knowledge_route,retrieved_chunk_ids,cited_chunk_ids,llm_used,validation_passed,validation_errors,fallback_used,fallback_reason,raw_llm_response,llm_time_ms,total_response_time_seconds,automatic_action,requires_human_review,test_group
+Someone is trying to access my account,"Someone is trying to access your account. To secure your account, change your banking password using a secure device and ask the bank to restrict suspicious account access. Review recent account activity and report unauthorized transactions immediately. Never share OTPs, PINs or passwords. If you have received suspicious login alerts or noticed unauthorized transactions, contact verified bank support immediately.",Context-aware LLM response,suspected_account_takeover,Standalone query,,INR,Unknown,Security Action,"['CHUNK_0002', 'CHUNK_0006', 'CHUNK_0003']","['CHUNK_0002', 'CHUNK_0006', 'CHUNK_0003']",True,True,[],False,,"{
+    ""answer"": ""Someone is trying to access your account. To secure your account, change your banking password using a secure device and ask the bank to restrict suspicious account access. Review recent account activity and report unauthorized transactions immediately. Never share OTPs, PINs or passwords. If you have received suspicious login alerts or noticed unauthorized transactions, contact verified bank support immediately."",
+    ""cited_chunk_ids"": [""CHUNK_0002"", ""CHUNK_0006"", ""CHUNK_0003""],
+    ""evidence_sufficient"": true
+}",2264.43,2.552,False,True,Multi-turn conversation
+What if they take 10k?,"If an unauthorized transaction of ₹10,000 occurs, immediately report it to your bank, request assistance securing your account, and raise a dispute. This is to ensure your account is protected and to address the unauthorized transaction.",Context-aware LLM response,suspected_account_takeover,Hypothetical unauthorized transaction,10000.0,INR,Hypothetical,Contextual Policy RAG,"['CHUNK_0003', 'CHUNK_0008', 'CHUNK_0009']","['CHUNK_0003', 'CHUNK_0008', 'CHUNK_0009']",True,True,[],False,,"{
+    ""answer"": ""If an unauthorized transaction of ₹10,000 occurs, immediately report it to your bank, request assistance securing your account, and raise a dispute. This is to ensure your account is protected and to address the unauthorized transaction."",
+    ""cited_chunk_ids"": [""CHUNK_0003"", ""CHUNK_0008"", ""CHUNK_0009""],
+    ""evidence_sufficient"": true
+}",1639.98,1.6653,False,True,Multi-turn conversation
+That money has been taken,"If an unauthorized transaction of ₹10,000 occurs, immediately report it to your bank, request assistance securing your account, and raise a dispute. This is to ensure your account is protected and to address the unauthorized transaction.",Context-aware LLM response,unauthorized_transaction,Reported unauthorized transaction,10000.0,INR,Reported incident,Contextual Policy RAG,"['CHUNK_0002', 'CHUNK_0003', 'CHUNK_0005']","['CHUNK_0002', 'CHUNK_0003', 'CHUNK_0005']",True,True,[],False,,"{
+    ""answer"": ""If an unauthorized transaction of ₹10,000 occurs, immediately report it to your bank, request assistance securing your account, and raise a dispute. This is to ensure your account is protected and to address the unauthorized transaction."",
+    ""cited_chunk_ids"": [""CHUNK_0002"", ""CHUNK_0003"", ""CHUNK_0005""],
+    ""evidence_sufficient"": true
+}",1715.04,1.7341,False,True,Multi-turn conversation
+How long will it take to get that money back?,"If an unauthorized transaction of ₹10,000 occurs, immediately report it to your bank, request assistance securing your account, and raise a dispute. This is to ensure your account is protected and to address the unauthorized transaction. The recovery and investigation timeline for an unauthorized transaction of ₹10,000 is typically 30-45 working days, according to our bank's policy.",Context-aware LLM response,unauthorized_transaction,Transaction recovery inquiry,10000.0,INR,Reported incident,Contextual Policy RAG,"['CHUNK_0004', 'CHUNK_0007', 'CHUNK_0006']","['CHUNK_0004', 'CHUNK_0007', 'CHUNK_0006']",True,True,[],False,,"{
+    ""answer"": ""If an unauthorized transaction of ₹10,000 occurs, immediately report it to your bank, request assistance securing your account, and raise a dispute. This is to ensure your account is protected and to address the unauthorized transaction. The recovery and investigation timeline for an unauthorized transaction of ₹10,000 is typically 30-45 working days, according to our bank's policy."",
+    ""cited_chunk_ids"": [""CHUNK_0004"", ""CHUNK_0007"", ""CHUNK_0006""],
+    ""evidence_sufficient"": true
+}",2192.49,2.2122,False,True,Multi-turn conversation
+How can I apply for a new ATM card?,"Check the card services section of your official banking application or website.
+
+Recommended next steps:
+1. Look for a debit card application option.
+2. Check available card types and applicable charges.
+3. Complete the bank's identity verification process.
+4. Contact customer support or visit a branch if online application is unavailable.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Are you applying for your first ATM card or replacing an existing card?",Safe fallback response,new_atm_card_application,Standalone query,,INR,Unknown,Action Knowledge,[],[],True,False,"['Unsupported citation: current_question', 'Unsupported citation: resolved_question', 'Unsupported citation: conversation_mode', 'Unsupported citation: active_problem', 'Unsupported citation: transaction_amount', 'Unsupported citation: currency', 'Unsupported citation: incident_status', 'Unsupported citation: recent_conversation', 'Unsupported citation: general_action_guidance', 'Unsupported citation: policy_evidence']",True,Preliminary response validation failed,"{
+    ""answer"": ""To apply for a new ATM card, you can visit the card services section of your official banking application or website. Look for a debit card application option. Check available card types and applicable charges. Complete the bank's identity verification process. If online application is unavailable, contact customer support or visit a branch. The exact procedures, charges, and processing times depend on your bank. Are you applying for your first ATM card or replacing an existing card?"",
+    ""cited_chunk_ids"": [""current_question"", ""resolved_question"", ""conversation_mode"", ""active_problem"", ""transaction_amount"", ""currency"", ""incident_status"", ""recent_conversation"", ""general_action_guidance"", ""policy_evidence""],
+    ""evidence_sufficient"": true
+}",2292.84,2.3285,False,True,Multi-turn conversation
+My ATM card is stolen,"I'm sorry to hear that your ATM card is stolen. We recommend you to immediately block the card through official banking channels. This will help prevent any further unauthorized transactions. Additionally, you should raise a complaint regarding the stolen card and obtain a complaint reference number. Check recent transactions for any unauthorized activity and report any such activity immediately. Request a replacement ATM card as well. Have you already blocked your card, and have you noticed any unauthorized transactions?",Context-aware LLM response,stolen_atm_card,Standalone query,,INR,Reported incident,Security Action,"['CHUNK_0006', 'CHUNK_0003', 'CHUNK_0008']","['CHUNK_0006', 'CHUNK_0003', 'CHUNK_0008']",True,True,[],False,,"{
+    ""answer"": ""I'm sorry to hear that your ATM card is stolen. We recommend you to immediately block the card through official banking channels. This will help prevent any further unauthorized transactions. Additionally, you should raise a complaint regarding the stolen card and obtain a complaint reference number. Check recent transactions for any unauthorized activity and report any such activity immediately. Request a replacement ATM card as well. Have you already blocked your card, and have you noticed any unauthorized transactions?"",
+    ""cited_chunk_ids"": [""CHUNK_0006"", ""CHUNK_0003"", ""CHUNK_0008""],
+    ""evidence_sufficient"": true
+}",2210.52,2.2708,False,True,Standalone question
+What is the minimum CIBIL score for a personal loan?,The minimum CIBIL score for a personal loan is 720.,Context-aware LLM response,,Standalone query,,INR,Unknown,Policy RAG,"['CHUNK_0019', 'CHUNK_0023', 'CHUNK_0025']","['CHUNK_0019', 'CHUNK_0023', 'CHUNK_0025']",True,True,[],False,,"{
+    ""answer"": ""The minimum CIBIL score for a personal loan is 720."",
+    ""cited_chunk_ids"": [""CHUNK_0019"", ""CHUNK_0023"", ""CHUNK_0025""],
+    ""evidence_sufficient"": true
+}",1201.68,1.25,False,True,Standalone question
+What documents are required for KYC?,"For KYC, you will need to provide official valid documents such as Aadhaar, passport, driving licence, voter's identity card, NREGA job card, PAN card (for financial transactions > ₹50,000), and certificate of incorporation, memorandum and articles of association, board resolution, proof of registered office address, and PAN of entity and all directors/partners.",Context-aware LLM response,,Standalone query,,INR,Unknown,Policy RAG,"['CHUNK_0011', 'CHUNK_0012', 'CHUNK_0016']","['CHUNK_0011', 'CHUNK_0012', 'CHUNK_0016']",True,True,[],False,,"{
+    ""answer"": ""For KYC, you will need to provide official valid documents such as Aadhaar, passport, driving licence, voter's identity card, NREGA job card, PAN card (for financial transactions > ₹50,000), and certificate of incorporation, memorandum and articles of association, board resolution, proof of registered office address, and PAN of entity and all directors/partners."",
+    ""cited_chunk_ids"": [""CHUNK_0011"", ""CHUNK_0012"", ""CHUNK_0016""],
+    ""evidence_sufficient"": true
+}",2019.2,2.0893,False,True,Standalone question
+How can I change my registered mobile number?,"Use the bank's official profile or contact details update service, if available.
+
+Recommended next steps:
+1. Check mobile banking or net banking settings.
+2. Follow the bank's identity verification process.
+3. Visit a branch with valid identification if online updating is unavailable.
+4. Confirm that the new number is registered.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Do you still have access to your old registered mobile number?",Safe fallback response,registered_mobile_number_update,Standalone query,,INR,Unknown,Action Knowledge,[],[],True,False,"['Unsupported citation: current_question', 'Unsupported citation: resolved_question', 'Unsupported citation: conversation_mode', 'Unsupported citation: active_problem', 'Unsupported citation: transaction_amount', 'Unsupported citation: currency', 'Unsupported citation: incident_status', 'Unsupported citation: recent_conversation', 'Unsupported citation: general_action_guidance', 'Unsupported citation: policy_evidence']",True,Preliminary response validation failed,"{
+    ""answer"": ""To change your registered mobile number, you can follow these steps:\n1. Log into your bank's mobile banking or online banking account.\n2. Navigate to the 'My Account' or 'Profile' section.\n3. Look for an option to 'Change Mobile Number'.\n4. Enter the new mobile number and follow the prompts.\n5. Verify the new number by entering a verification code or following the bank's instructions.\n6. Save the changes.\n\nIf you're still unsure, you can contact your bank's customer service for further assistance.\n\nRemember, the new number must be registered with the bank to ensure secure transactions.\n\nDo you still have access to your old registered mobile number?"",
+    ""cited_chunk_ids"": [""current_question"", ""resolved_question"", ""conversation_mode"", ""active_problem"", ""transaction_amount"", ""currency"", ""incident_status"", ""recent_conversation"", ""general_action_guidance"", ""policy_evidence""],
+    ""evidence_sufficient"": true
+}",3150.87,3.1933,False,True,Standalone question
+My UPI payment failed but money was deducted,"Check the transaction status in your official UPI application and report the failed payment.
+
+Recommended next steps:
+1. Save the UPI transaction reference number.
+2. Confirm whether the recipient received the payment.
+3. Avoid repeating the payment until its status is clear.
+4. Raise a dispute if the amount remains unreversed.
+5. Ask the bank about the applicable reversal timeline.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Is the transaction marked as failed, pending or successful?",Safe fallback response,failed_upi_transaction,Standalone query,,INR,Reported incident,Action Knowledge,[],[],True,False,"['Unsupported citation: current_question', 'Unsupported citation: resolved_question', 'Unsupported citation: conversation_mode', 'Unsupported citation: active_problem', 'Unsupported citation: transaction_amount', 'Unsupported citation: currency', 'Unsupported citation: incident_status', 'Unsupported citation: recent_conversation', 'Unsupported citation: general_action_guidance', 'Unsupported citation: policy_evidence']",True,Preliminary response validation failed,"{
+    ""answer"": ""Your UPI payment failed, but the money was deducted. Check the transaction status in your UPI application. Save the UPI transaction reference number and confirm if the recipient received the payment. Avoid repeating the payment until its status is clear. If the amount remains unreversed, raise a dispute. Ask the bank about the reversal timeline. The exact procedures, charges, and processing times depend on your bank. Is the transaction marked as failed, pending, or successful?"",
+    ""cited_chunk_ids"": [""current_question"", ""resolved_question"", ""conversation_mode"", ""active_problem"", ""transaction_amount"", ""currency"", ""incident_status"", ""recent_conversation"", ""general_action_guidance"", ""policy_evidence""],
+    ""evidence_sufficient"": true
+}",2289.99,2.3323,False,True,Standalone question
+What is the weather today?,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",Clarification response,,Standalone query,,INR,Unknown,Clarification,[],[],False,,[],False,,,0.0,0.0471,False,True,Standalone question

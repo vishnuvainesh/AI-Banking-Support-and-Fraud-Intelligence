@@ -1,0 +1,11 @@
+{
+    "total_tests": 10,
+    "passed_tests": 10,
+    "failed_tests": 0,
+    "functional_pass_rate": 1.0,
+    "routing_test_pass_rate": 1.0,
+    "policy_category_test_pass_rate": 1.0,
+    "average_retrieval_time_ms": 21.06081,
+    "evaluation_type": "Predefined functional routing tests",
+    "semantic_relevance_independently_validated": false
+}

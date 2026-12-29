@@ -1,0 +1,18 @@
+{
+    "total_questions": 20,
+    "successful_responses": 20,
+    "failed_responses": 0,
+    "generation_success_rate": 1.0,
+    "mean_semantic_similarity": 0.7101,
+    "median_semantic_similarity": 0.7107,
+    "minimum_semantic_similarity": 0.3856,
+    "maximum_semantic_similarity": 0.9552,
+    "average_retrieval_time_ms": 86.83,
+    "average_generation_time_seconds": 2.263,
+    "average_total_response_time_seconds": 2.3508,
+    "automated_validation_pass_rate": 0.0,
+    "total_detected_validation_issues": 20,
+    "evaluation_duration_seconds": 52.45,
+    "manual_response_accuracy": null,
+    "manual_review_status": "Pending"
+}

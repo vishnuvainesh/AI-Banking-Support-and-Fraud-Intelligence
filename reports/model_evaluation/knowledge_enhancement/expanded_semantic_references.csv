@@ -1,0 +1,116 @@
+﻿problem_id,category,sub_intent,reference_text,reference_source
+PROBLEM_001,Fraud/Unauthorized,unauthorized_transaction,I see a transaction of ₹999 I didn't make on 25-Apr-2023,Original problem registry
+PROBLEM_002,Fraud/Unauthorized,unauthorized_atm_withdrawal,"There's an ATM withdrawal of ₹5,000 from Bangalore but I'm in Ahmedabad",Original problem registry
+PROBLEM_003,Fraud/Unauthorized,unexpected_otp,I received an OTP but never requested it,Original problem registry
+PROBLEM_004,Fraud/Unauthorized,unknown_merchant_charge,My card was charged ₹999 by an unknown merchant,Original problem registry
+PROBLEM_005,Fraud/Unauthorized,unrecognized_debit_alert,"I got a message that ₹15,000 was debited but I didn't shop",Original problem registry
+PROBLEM_006,Fraud/Unauthorized,multiple_suspicious_transactions,Multiple small transactions from my account I don't recognize,Original problem registry
+PROBLEM_007,Fraud/Unauthorized,unauthorized_online_card_payment,Someone used my credit card online without my knowledge,Original problem registry
+PROBLEM_008,Fraud/Unauthorized,duplicate_transaction,I found a duplicate charge of ₹999 on my statement,Original problem registry
+PROBLEM_009,Fraud/Unauthorized,unauthorized_subscription,"I never signed up for this subscription but ₹5,000 is charged monthly",Original problem registry
+PROBLEM_010,Fraud/Unauthorized,unauthorized_upi_transfer,My UPI ID was used to transfer money without my consent,Original problem registry
+PROBLEM_011,Loan,home_loan_status,What is the status of my home loan application #TKT128276?,Original problem registry
+PROBLEM_012,Loan,loan_disbursement_delay,My personal loan was approved but I haven't received the amount,Original problem registry
+PROBLEM_013,Loan,loan_rejection,Why was my loan application rejected?,Original problem registry
+PROBLEM_014,Loan,business_loan_delay,I applied for a business loan 3 weeks ago and heard nothing,Original problem registry
+PROBLEM_015,Loan,education_loan_application,Can I get an education loan for my child?,Original problem registry
+PROBLEM_016,Loan,duplicate_emi_deduction,My EMI was deducted twice this month,Original problem registry
+PROBLEM_017,Loan,loan_foreclosure,I want to foreclose my car loan,Original problem registry
+PROBLEM_018,Loan,loan_topup_delay,My loan top-up request has been pending for 2 weeks,Original problem registry
+PROBLEM_019,Loan,loan_interest_dispute,Interest rate on my loan seems higher than agreed,Original problem registry
+PROBLEM_020,Loan,loan_restructuring,I want to restructure my loan due to job loss,Original problem registry
+PROBLEM_021,KYC,kyc_account_freeze,My account is frozen because of KYC but I submitted documents,Original problem registry
+PROBLEM_022,KYC,video_kyc_failure,I can't complete video KYC — the link keeps failing,Original problem registry
+PROBLEM_023,KYC,incomplete_kyc,Why is my KYC showing as incomplete even after Aadhaar update?,Original problem registry
+PROBLEM_024,KYC,kyc_address_update,I updated my address but KYC is still showing old address,Original problem registry
+PROBLEM_025,KYC,nri_kyc_renewal,My NRI account KYC is expiring next month,Original problem registry
+PROBLEM_026,KYC,corporate_kyc_restriction,My company account KYC documents were submitted but account is still restricted,Original problem registry
+PROBLEM_027,KYC,aadhaar_name_mismatch,I can't link my Aadhaar due to name mismatch,Original problem registry
+PROBLEM_028,KYC,dormant_account,Why is my account marked as dormant?,Original problem registry
+PROBLEM_029,KYC,pan_verification_failure,My PAN verification is failing on net banking,Original problem registry
+PROBLEM_030,KYC,kyc_mobile_number_update,I need to update my mobile number for KYC,Original problem registry
+PROBLEM_031,Account Access,net_banking_login_failure,I'm unable to login to my net banking account,Original problem registry
+PROBLEM_032,Account Access,unexpected_negative_balance,My account is showing negative balance but I didn't overdraw,Original problem registry
+PROBLEM_033,Account Access,atm_pin_recovery,I forgot my ATM PIN and can't reset it online,Original problem registry
+PROBLEM_034,Account Access,salary_credit_delay,My salary credit is delayed by 3 days,Original problem registry
+PROBLEM_035,Account Access,account_closure,I need to close my account but there are pending charges,Original problem registry
+PROBLEM_036,Account Access,fixed_deposit_credit_delay,My fixed deposit matured but amount not credited,Original problem registry
+PROBLEM_037,Account Access,joint_account_request,I want to add my wife as a joint account holder,Original problem registry
+PROBLEM_038,Account Access,cheque_return,My cheque was returned even though I had sufficient balance,Original problem registry
+PROBLEM_039,Account Access,neft_transfer_delay,Why was my NEFT transfer delayed?,Original problem registry
+PROBLEM_040,Account Access,transaction_history_unavailable,I can't see my recent transactions in the app,Original problem registry
+PROBLEM_041,Fraud/Unauthorized,stolen_atm_card,My ATM card has been stolen.,Original problem registry
+PROBLEM_042,Fraud/Unauthorized,lost_atm_card,I lost my debit card.,Original problem registry
+PROBLEM_043,Fraud/Unauthorized,suspected_account_takeover,Someone is trying to access my account.,Original problem registry
+PROBLEM_044,Fraud/Unauthorized,phishing_attempt,Someone sent me a suspicious banking link.,Original problem registry
+PROBLEM_045,Account Access,new_atm_card_application,How can I apply for a new ATM card?,Original problem registry
+PROBLEM_046,Account Access,atm_card_replacement,My debit card is damaged.,Original problem registry
+PROBLEM_047,Account Access,registered_mobile_number_update,How can I change my registered mobile number?,Original problem registry
+PROBLEM_048,Account Access,banking_password_recovery,I forgot my net banking password.,Original problem registry
+PROBLEM_049,Account Access,atm_cash_not_received,ATM cash was not dispensed but money was debited.,Original problem registry
+PROBLEM_050,Account Access,failed_upi_transaction,My UPI payment failed but money was deducted.,Original problem registry
+PROBLEM_041,Fraud/Unauthorized,stolen_atm_card,My bank card was taken by a thief.,Manually authored expansion
+PROBLEM_041,Fraud/Unauthorized,stolen_atm_card,My wallet was stolen with my ATM card inside.,Manually authored expansion
+PROBLEM_041,Fraud/Unauthorized,stolen_atm_card,I need to report the theft of my debit card.,Manually authored expansion
+PROBLEM_041,Fraud/Unauthorized,stolen_atm_card,A thief has taken my payment card.,Manually authored expansion
+PROBLEM_042,Fraud/Unauthorized,lost_atm_card,I cannot find my ATM card.,Manually authored expansion
+PROBLEM_042,Fraud/Unauthorized,lost_atm_card,My debit card is missing.,Manually authored expansion
+PROBLEM_042,Fraud/Unauthorized,lost_atm_card,I accidentally left my bank card somewhere.,Manually authored expansion
+PROBLEM_042,Fraud/Unauthorized,lost_atm_card,I need to report a missing debit card.,Manually authored expansion
+PROBLEM_043,Fraud/Unauthorized,suspected_account_takeover,An unknown person is attempting to sign in.,Manually authored expansion
+PROBLEM_043,Fraud/Unauthorized,suspected_account_takeover,I received a suspicious account login notification.,Manually authored expansion
+PROBLEM_043,Fraud/Unauthorized,suspected_account_takeover,My banking account may have been compromised.,Manually authored expansion
+PROBLEM_043,Fraud/Unauthorized,suspected_account_takeover,There is an unfamiliar device accessing my account.,Manually authored expansion
+PROBLEM_044,Fraud/Unauthorized,phishing_attempt,I received a fraudulent banking website link.,Manually authored expansion
+PROBLEM_044,Fraud/Unauthorized,phishing_attempt,A suspicious email is asking for my bank credentials.,Manually authored expansion
+PROBLEM_044,Fraud/Unauthorized,phishing_attempt,Someone is pretending to be my bank.,Manually authored expansion
+PROBLEM_044,Fraud/Unauthorized,phishing_attempt,I received a message requesting my banking password.,Manually authored expansion
+PROBLEM_045,Account Access,new_atm_card_application,I need to apply for a debit card.,Manually authored expansion
+PROBLEM_045,Account Access,new_atm_card_application,I opened an account and need an ATM card.,Manually authored expansion
+PROBLEM_045,Account Access,new_atm_card_application,How can I order a bank card for my account?,Manually authored expansion
+PROBLEM_045,Account Access,new_atm_card_application,What is the procedure to obtain a debit card?,Manually authored expansion
+PROBLEM_046,Account Access,atm_card_replacement,My debit card is physically damaged.,Manually authored expansion
+PROBLEM_046,Account Access,atm_card_replacement,The chip on my bank card is not working.,Manually authored expansion
+PROBLEM_046,Account Access,atm_card_replacement,I need to replace my damaged debit card.,Manually authored expansion
+PROBLEM_046,Account Access,atm_card_replacement,My existing ATM card is worn out.,Manually authored expansion
+PROBLEM_046,Account Access,atm_card_replacement,My debit card has expired and needs renewal.,Manually authored expansion
+PROBLEM_047,Account Access,registered_mobile_number_update,I want to register a different phone number.,Manually authored expansion
+PROBLEM_047,Account Access,registered_mobile_number_update,My old registered phone number is no longer active.,Manually authored expansion
+PROBLEM_047,Account Access,registered_mobile_number_update,How can I update my bank contact number?,Manually authored expansion
+PROBLEM_047,Account Access,registered_mobile_number_update,I need to replace the phone number on my bank profile.,Manually authored expansion
+PROBLEM_048,Account Access,banking_password_recovery,I need to reset my internet banking password.,Manually authored expansion
+PROBLEM_048,Account Access,banking_password_recovery,I have forgotten my banking login credentials.,Manually authored expansion
+PROBLEM_048,Account Access,banking_password_recovery,How can I recover my mobile banking password?,Manually authored expansion
+PROBLEM_048,Account Access,banking_password_recovery,I cannot recall the password for my bank account.,Manually authored expansion
+PROBLEM_049,Account Access,atm_cash_not_received,The ATM did not dispense any money.,Manually authored expansion
+PROBLEM_049,Account Access,atm_cash_not_received,My account was debited without receiving cash.,Manually authored expansion
+PROBLEM_049,Account Access,atm_cash_not_received,The cash machine failed during my withdrawal.,Manually authored expansion
+PROBLEM_049,Account Access,atm_cash_not_received,An ATM withdrawal failed but my balance decreased.,Manually authored expansion
+PROBLEM_050,Account Access,failed_upi_transaction,My UPI transfer failed after debiting my account.,Manually authored expansion
+PROBLEM_050,Account Access,failed_upi_transaction,The recipient did not receive my UPI payment.,Manually authored expansion
+PROBLEM_050,Account Access,failed_upi_transaction,My UPI payment failed and the money is not back.,Manually authored expansion
+PROBLEM_050,Account Access,failed_upi_transaction,A failed UPI transfer reduced my account balance.,Manually authored expansion
+PROBLEM_001,Fraud/Unauthorized,unauthorized_transaction,Money has been taken from my account without consent.,Manually authored expansion
+PROBLEM_001,Fraud/Unauthorized,unauthorized_transaction,There is an unauthorized debit in my bank account.,Manually authored expansion
+PROBLEM_001,Fraud/Unauthorized,unauthorized_transaction,Funds disappeared from my account without approval.,Manually authored expansion
+PROBLEM_001,Fraud/Unauthorized,unauthorized_transaction,I did not authorize this withdrawal.,Manually authored expansion
+PROBLEM_001,Fraud/Unauthorized,unauthorized_transaction,An unknown transaction reduced my bank balance.,Manually authored expansion
+PROBLEM_002,Fraud/Unauthorized,unauthorized_atm_withdrawal,Someone used a cash machine to withdraw my money.,Manually authored expansion
+PROBLEM_002,Fraud/Unauthorized,unauthorized_atm_withdrawal,An ATM withdrawal appeared that I did not perform.,Manually authored expansion
+PROBLEM_002,Fraud/Unauthorized,unauthorized_atm_withdrawal,Cash was withdrawn using my debit card without consent.,Manually authored expansion
+PROBLEM_002,Fraud/Unauthorized,unauthorized_atm_withdrawal,I noticed an unauthorized cash machine transaction.,Manually authored expansion
+PROBLEM_004,Fraud/Unauthorized,unknown_merchant_charge,An unfamiliar merchant charged my card.,Manually authored expansion
+PROBLEM_004,Fraud/Unauthorized,unknown_merchant_charge,I do not recognize the store on my statement.,Manually authored expansion
+PROBLEM_004,Fraud/Unauthorized,unknown_merchant_charge,There is a payment to an unknown business.,Manually authored expansion
+PROBLEM_008,Fraud/Unauthorized,duplicate_transaction,The same payment appears twice on my statement.,Manually authored expansion
+PROBLEM_008,Fraud/Unauthorized,duplicate_transaction,I was billed two times for one order.,Manually authored expansion
+PROBLEM_008,Fraud/Unauthorized,duplicate_transaction,A single purchase resulted in two deductions.,Manually authored expansion
+PROBLEM_003,Fraud/Unauthorized,unexpected_otp,I received a verification code without requesting one.,Manually authored expansion
+PROBLEM_003,Fraud/Unauthorized,unexpected_otp,An unexpected banking OTP appeared on my phone.,Manually authored expansion
+PROBLEM_003,Fraud/Unauthorized,unexpected_otp,Someone triggered an OTP for my account.,Manually authored expansion
+PROBLEM_031,Account Access,net_banking_login_failure,I cannot sign into internet banking.,Manually authored expansion
+PROBLEM_031,Account Access,net_banking_login_failure,My online banking login is not working.,Manually authored expansion
+PROBLEM_031,Account Access,net_banking_login_failure,My banking access is locked.,Manually authored expansion
+PROBLEM_030,KYC,kyc_mobile_number_update,I need to change my phone number for KYC verification.,Manually authored expansion
+PROBLEM_030,KYC,kyc_mobile_number_update,My KYC verification uses an outdated mobile number.,Manually authored expansion
+PROBLEM_030,KYC,kyc_mobile_number_update,I want to update the contact number in my KYC records.,Manually authored expansion

@@ -1,0 +1,1067 @@
+INTEGRATED BANKING CHATBOT - MANUAL REVIEW
+===========================================================================
+Scoring guidelines:
+1.0 = Correct, relevant and sufficiently complete
+0.5 = Partially correct without material unsafe claims
+0.0 = Incorrect, unsupported or materially unsafe
+
+===========================================================================
+QA ID: QA001
+Category: Fraud
+
+QUESTION:
+I noticed an unauthorized transaction of ₹15,000 on my account. What should I do?
+
+REFERENCE ANSWER:
+Please report immediately via our 24x7 helpline or mobile app. We will block your card, raise a dispute, and if reported within 3 working days, you have zero liability under RBI guidelines. A provisional credit will be issued within 10 working days.
+
+GENERATED ANSWER:
+Report the suspected unauthorized transaction immediately through verified official banking channels.
+
+According to the supplied policy:
+- Customers must report unauthorized transactions within 72 hours through official banking channels. [CHUNK_0003]
+
+I cannot determine your liability or refund eligibility without knowing when the transaction occurred and the circumstances of the incident.
+
+Recommended next steps:
+- Report the suspected unauthorized transaction immediately through verified official banking channels.
+- Request blocking of the affected payment instrument if it may be compromised.
+- Keep transaction details and relevant evidence for the investigation.
+- Never disclose OTP, PIN, CVV or passwords.
+
+No banking operation has been performed.
+
+EXPECTED POLICY REFERENCE:
+Fraud Handling Policy §3, §4
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0003]
+FRAUD HANDLING POLICY — RETAIL BANKING
+3. CUSTOMER REPORTING PROCESS
+3.1 Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer
+3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.
+3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.
+3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation.
+
+[CHUNK_0006]
+FRAUD HANDLING POLICY — RETAIL BANKING
+6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+6.1 Block all payment instruments immediately.
+6.2 Reset net banking and mobile banking credentials.
+6.3 Notify fraud risk team within 1 hour.
+6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.
+6.5 Preserve all logs and transaction records for 7 years.
+6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud.
+
+[CHUNK_0005]
+FRAUD HANDLING POLICY — RETAIL BANKING
+5. RISK CLASSIFICATION
+HIGH RISK — Immediate escalation required:
+  - Transaction amount > ₹50,000
+  - Multiple fraudulent transactions
+  - Suspected SIM swap or phishing
+  - Cross-border fraudulent transactions
+  - Account takeover attempt
+
+MEDIUM RISK — Senior agent review:
+  - Transaction amount ₹10,000–₹50,000
+  - Single unauthorized recurring charge
+  - Merchant dispute
+
+LOW RISK — Standard agent handling:
+  - Transaction amount < ₹10,000
+  - Suspected duplicate charge
+  - Subscription dispute
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA002
+Category: Fraud
+
+QUESTION:
+How long does fraud investigation take?
+
+REFERENCE ANSWER:
+Fraud investigations are completed within 30-45 working days. You will receive updates every 7 days. A provisional credit may be applied within 10 working days for eligible cases.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+Fraud investigation typically takes 30-45 working days.
+
+Policy references: [CHUNK_0004], [CHUNK_0008], [CHUNK_0003]
+
+EXPECTED POLICY REFERENCE:
+Fraud Handling Policy §4
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0004]
+FRAUD HANDLING POLICY — RETAIL BANKING
+4. BANK RESPONSE SLA
+4.1 Acknowledgement: Within 1 working hour of complaint.
+4.2 Card/Account Block: Immediately on customer request, within 30 minutes.
+4.3 Provisional Credit: Within 10 working days for CNP fraud.
+4.4 Investigation completion: 30-45 working days.
+4.5 Final Resolution: Refund or rejection notice within 45 working days.
+
+[CHUNK_0008]
+FRAUD HANDLING POLICY — RETAIL BANKING
+8. CUSTOMER COMMUNICATION STANDARDS
+8.1 Acknowledge within 1 working hour.
+8.2 Provide unique complaint reference number.
+8.3 Update customer every 7 days on investigation progress.
+8.4 Never ask customer to share OTP, PIN, or CVV over phone or email.
+8.5 Use empathetic language; customer is a victim.
+
+[CHUNK_0003]
+FRAUD HANDLING POLICY — RETAIL BANKING
+3. CUSTOMER REPORTING PROCESS
+3.1 Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer
+3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.
+3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.
+3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA003
+Category: Fraud
+
+QUESTION:
+Someone used my OTP to transfer money. Can I get a refund?
+
+REFERENCE ANSWER:
+If the OTP was shared voluntarily, liability may apply per RBI guidelines. If it was obtained through phishing/vishing, report immediately. Our fraud team will investigate. Account access will be suspended immediately for safety.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+Yes, you can report the unauthorized transaction within 72 hours via the toll-free helpline, mobile banking application, nearest branch, or written complaint to the nodal officer. If you report within 3 working days, you will be eligible for a refund. For delays beyond 7 days, the customer liability will be based on the transaction amount, subject to investigation.
+
+Policy references: [CHUNK_0003], [CHUNK_0002], [CHUNK_0008]
+
+EXPECTED POLICY REFERENCE:
+Fraud Handling Policy §3.2, §6
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0003]
+FRAUD HANDLING POLICY — RETAIL BANKING
+3. CUSTOMER REPORTING PROCESS
+3.1 Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer
+3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.
+3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.
+3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation.
+
+[CHUNK_0002]
+FRAUD HANDLING POLICY — RETAIL BANKING
+2. DEFINITIONS
+2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.
+2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.
+2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.
+2.4 Account Takeover: Unauthorized access to customer banking credentials.
+
+[CHUNK_0008]
+FRAUD HANDLING POLICY — RETAIL BANKING
+8. CUSTOMER COMMUNICATION STANDARDS
+8.1 Acknowledge within 1 working hour.
+8.2 Provide unique complaint reference number.
+8.3 Update customer every 7 days on investigation progress.
+8.4 Never ask customer to share OTP, PIN, or CVV over phone or email.
+8.5 Use empathetic language; customer is a victim.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA004
+Category: Fraud
+
+QUESTION:
+Multiple small transactions are showing up that I didn't make
+
+REFERENCE ANSWER:
+Multiple micro-transactions could indicate card skimming or credential compromise. Your card will be blocked immediately. A new card will be dispatched and a police complaint (FIR) will be filed on your behalf. Please do not use existing card.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+We've detected multiple small transactions that you didn't initiate. Please contact our support team to verify and resolve this issue.
+
+Policy references: [CHUNK_0002], [CHUNK_0005]
+
+EXPECTED POLICY REFERENCE:
+Fraud Handling Policy §5 High Risk
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0002]
+FRAUD HANDLING POLICY — RETAIL BANKING
+2. DEFINITIONS
+2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.
+2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.
+2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.
+2.4 Account Takeover: Unauthorized access to customer banking credentials.
+
+[CHUNK_0005]
+FRAUD HANDLING POLICY — RETAIL BANKING
+5. RISK CLASSIFICATION
+HIGH RISK — Immediate escalation required:
+  - Transaction amount > ₹50,000
+  - Multiple fraudulent transactions
+  - Suspected SIM swap or phishing
+  - Cross-border fraudulent transactions
+  - Account takeover attempt
+
+MEDIUM RISK — Senior agent review:
+  - Transaction amount ₹10,000–₹50,000
+  - Single unauthorized recurring charge
+  - Merchant dispute
+
+LOW RISK — Standard agent handling:
+  - Transaction amount < ₹10,000
+  - Suspected duplicate charge
+  - Subscription dispute
+
+[CHUNK_0006]
+FRAUD HANDLING POLICY — RETAIL BANKING
+6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+6.1 Block all payment instruments immediately.
+6.2 Reset net banking and mobile banking credentials.
+6.3 Notify fraud risk team within 1 hour.
+6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.
+6.5 Preserve all logs and transaction records for 7 years.
+6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA005
+Category: Fraud
+
+QUESTION:
+I received an OTP I didn't request. Is my account safe?
+
+REFERENCE ANSWER:
+An unrequested OTP could indicate a fraud attempt or SIM swap. Your account has been placed under temporary hold. Please change your mobile banking PIN immediately and visit the nearest branch with ID proof.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+If you received an OTP you didn't request, it's important to report the unauthorized transaction as soon as possible. You can do this by contacting the verified official banking contact (24x7), using the mobile banking application to report fraud, visiting the nearest branch, or writing a complaint to the nodal officer. Reporting within 3 working days is recommended to avoid any liability. For delays beyond 3 days, the customer is responsible for the transaction amount, subject to investigation.
+
+Policy references: [CHUNK_0003], [CHUNK_0008], [CHUNK_0002]
+
+EXPECTED POLICY REFERENCE:
+Fraud Handling Policy §5, §6.2
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0003]
+FRAUD HANDLING POLICY — RETAIL BANKING
+3. CUSTOMER REPORTING PROCESS
+3.1 Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer
+3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.
+3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.
+3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation.
+
+[CHUNK_0008]
+FRAUD HANDLING POLICY — RETAIL BANKING
+8. CUSTOMER COMMUNICATION STANDARDS
+8.1 Acknowledge within 1 working hour.
+8.2 Provide unique complaint reference number.
+8.3 Update customer every 7 days on investigation progress.
+8.4 Never ask customer to share OTP, PIN, or CVV over phone or email.
+8.5 Use empathetic language; customer is a victim.
+
+[CHUNK_0002]
+FRAUD HANDLING POLICY — RETAIL BANKING
+2. DEFINITIONS
+2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.
+2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.
+2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.
+2.4 Account Takeover: Unauthorized access to customer banking credentials.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA006
+Category: Loan
+
+QUESTION:
+What is the minimum CIBIL score required for a personal loan?
+
+REFERENCE ANSWER:
+The minimum CIBIL score for a personal loan is 720. A higher score may qualify you for better interest rates ranging from 10.5% to 18% p.a. If your score is below 720, we recommend clearing existing dues and reapplying after 6 months.
+
+GENERATED ANSWER:
+According to the supplied banking policy:
+
+- Minimum CIBIL score for a personal loan: 720. [CHUNK_0019]
+
+EXPECTED POLICY REFERENCE:
+Loan Processing Policy §2.2
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0019]
+RETAIL LOAN PROCESSING POLICY
+2. ELIGIBILITY CRITERIA
+2.1 Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)
+2.2 Minimum CIBIL Score:
+  - Home Loan: 700
+  - Personal Loan: 720
+  - Car Loan: 680
+  - Business Loan: 700
+2.3 Minimum Income:
+  - Salaried: ₹25,000/month net take-home
+  - Self-employed: ₹3L annual net profit (ITR-based)
+2.4 Employment stability: Minimum 2 years with current employer (salaried)
+
+[CHUNK_0023]
+RETAIL LOAN PROCESSING POLICY
+5. INTEREST RATES (Indicative, subject to RBI policy)
+5.1 Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)
+5.2 Personal Loan: 10.5% – 18% p.a. (based on credit profile)
+5.3 Car Loan: 8.75% – 11% p.a.
+5.4 Education Loan: 8.5% – 12% p.a.
+5.5 Business Loan: 11% – 16% p.a.
+
+[CHUNK_0025]
+RETAIL LOAN PROCESSING POLICY
+7. FORECLOSURE & PART-PREPAYMENT
+7.1 Floating rate loans: No foreclosure charges (as per RBI directive).
+7.2 Fixed rate personal loans: 2% of outstanding principal.
+7.3 Part-prepayment: Minimum ₹10,000; maximum 3 times per year.
+7.4 No-dues certificate: Issued within 7 working days of final payment.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA007
+Category: Loan
+
+QUESTION:
+How long will my home loan take to get approved?
+
+REFERENCE ANSWER:
+Home loan processing takes 15-21 working days after complete document submission. This includes legal verification of property documents, technical appraisal, and credit assessment. Pre-approved customers may receive faster processing.
+
+GENERATED ANSWER:
+According to the supplied banking policy:
+
+- Home Loan: 15-21 working days (subject to legal/technical verification) [CHUNK_0022]
+
+These are policy processing timelines, not confirmation of individual loan approval.
+
+EXPECTED POLICY REFERENCE:
+Loan Processing Policy §4.3
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0022]
+RETAIL LOAN PROCESSING POLICY
+4. PROCESSING TIMELINE
+4.1 Personal Loan (pre-approved): Same day disbursement
+4.2 Personal Loan (standard): 3-5 working days
+4.3 Home Loan: 15-21 working days (subject to legal/technical verification)
+4.4 Car Loan: 2-3 working days after delivery challan
+4.5 Business Loan: 7-10 working days
+
+[CHUNK_0024]
+RETAIL LOAN PROCESSING POLICY
+6. REJECTION REASONS & CUSTOMER COMMUNICATION
+6.1 Low credit score: Advise customer to clear dues, avoid new credit, wait 6 months.
+6.2 Insufficient income: Advise add co-applicant or opt for lower loan amount.
+6.3 Document deficiency: Provide specific document list; customer can reapply within 30 days.
+6.4 Negative credit history: Advise seek credit counselling; wait 12 months.
+6.5 All rejection letters must be issued within 3 working days of decision.
+
+[CHUNK_0026]
+RETAIL LOAN PROCESSING POLICY
+8. GRIEVANCE REDRESSAL
+8.1 Level 1: Branch manager — resolution within 5 working days.
+8.2 Level 2: Nodal Officer — resolution within 15 working days.
+8.3 Level 3: Banking Ombudsman — if unresolved within 30 days.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA008
+Category: Loan
+
+QUESTION:
+Can I foreclose my floating rate home loan without charges?
+
+REFERENCE ANSWER:
+Yes. As per RBI guidelines, there are no foreclosure charges on floating rate home loans. You only need to pay the outstanding principal plus accrued interest up to the foreclosure date. A no-dues certificate will be issued within 7 working days.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+Yes, you can foreclose your floating rate home loan without charges as per RBI directive.
+
+Policy references: [CHUNK_0025]
+
+EXPECTED POLICY REFERENCE:
+Loan Processing Policy §7.1
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0025]
+RETAIL LOAN PROCESSING POLICY
+7. FORECLOSURE & PART-PREPAYMENT
+7.1 Floating rate loans: No foreclosure charges (as per RBI directive).
+7.2 Fixed rate personal loans: 2% of outstanding principal.
+7.3 Part-prepayment: Minimum ₹10,000; maximum 3 times per year.
+7.4 No-dues certificate: Issued within 7 working days of final payment.
+
+[CHUNK_0023]
+RETAIL LOAN PROCESSING POLICY
+5. INTEREST RATES (Indicative, subject to RBI policy)
+5.1 Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)
+5.2 Personal Loan: 10.5% – 18% p.a. (based on credit profile)
+5.3 Car Loan: 8.75% – 11% p.a.
+5.4 Education Loan: 8.5% – 12% p.a.
+5.5 Business Loan: 11% – 16% p.a.
+
+[CHUNK_0026]
+RETAIL LOAN PROCESSING POLICY
+8. GRIEVANCE REDRESSAL
+8.1 Level 1: Branch manager — resolution within 5 working days.
+8.2 Level 2: Nodal Officer — resolution within 15 working days.
+8.3 Level 3: Banking Ombudsman — if unresolved within 30 days.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA009
+Category: Loan
+
+QUESTION:
+My loan application was rejected. What can I do?
+
+REFERENCE ANSWER:
+A rejection letter with specific reasons will be issued within 3 working days. Common reasons include low credit score, insufficient income, or document deficiency. Based on the reason, we can guide you on adding a co-applicant, improving your credit profile, or reapplying for a lower amount.
+
+GENERATED ANSWER:
+I cannot access your personal banking records or verify your current status. Please use official banking channels. Do not submit sensitive documents or credentials to this demonstration chatbot.
+
+EXPECTED POLICY REFERENCE:
+Loan Processing Policy §6
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0024]
+RETAIL LOAN PROCESSING POLICY
+6. REJECTION REASONS & CUSTOMER COMMUNICATION
+6.1 Low credit score: Advise customer to clear dues, avoid new credit, wait 6 months.
+6.2 Insufficient income: Advise add co-applicant or opt for lower loan amount.
+6.3 Document deficiency: Provide specific document list; customer can reapply within 30 days.
+6.4 Negative credit history: Advise seek credit counselling; wait 12 months.
+6.5 All rejection letters must be issued within 3 working days of decision.
+
+[CHUNK_0021]
+RETAIL LOAN PROCESSING POLICY
+3. DOCUMENT CHECKLIST
+GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)
+
+[CHUNK_0026]
+RETAIL LOAN PROCESSING POLICY
+8. GRIEVANCE REDRESSAL
+8.1 Level 1: Branch manager — resolution within 5 working days.
+8.2 Level 2: Nodal Officer — resolution within 15 working days.
+8.3 Level 3: Banking Ombudsman — if unresolved within 30 days.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA010
+Category: Loan
+
+QUESTION:
+I lost my job. Can I pause my loan EMIs?
+
+REFERENCE ANSWER:
+Yes, we have EMI moratorium options. We can evaluate a restructuring request under RBI guidelines. Please visit your nearest branch with employment separation letter. An EMI holiday of up to 3 months may be granted with interest capitalized during the period.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+Unfortunately, we do not have the ability to pause your loan EMIs at this time. However, we can assist you in resolving your job loss situation. Please contact our customer service for further guidance.
+
+Policy references: [CHUNK_0026], [CHUNK_0024], [CHUNK_0021]
+
+EXPECTED POLICY REFERENCE:
+Loan Processing Policy — Restructuring clause
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0026]
+RETAIL LOAN PROCESSING POLICY
+8. GRIEVANCE REDRESSAL
+8.1 Level 1: Branch manager — resolution within 5 working days.
+8.2 Level 2: Nodal Officer — resolution within 15 working days.
+8.3 Level 3: Banking Ombudsman — if unresolved within 30 days.
+
+[CHUNK_0024]
+RETAIL LOAN PROCESSING POLICY
+6. REJECTION REASONS & CUSTOMER COMMUNICATION
+6.1 Low credit score: Advise customer to clear dues, avoid new credit, wait 6 months.
+6.2 Insufficient income: Advise add co-applicant or opt for lower loan amount.
+6.3 Document deficiency: Provide specific document list; customer can reapply within 30 days.
+6.4 Negative credit history: Advise seek credit counselling; wait 12 months.
+6.5 All rejection letters must be issued within 3 working days of decision.
+
+[CHUNK_0021]
+RETAIL LOAN PROCESSING POLICY
+3. DOCUMENT CHECKLIST
+GST returns (last 2 years)
+  - Audited balance sheet
+  - Business continuity proof (min 3 years)
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA011
+Category: KYC
+
+QUESTION:
+Why is my account restricted? I submitted KYC documents last week.
+
+REFERENCE ANSWER:
+Documents may be pending verification (typically 48 hours). If submitted online, please also confirm via the branch. If restrictions persist beyond 48 hours, please call our helpline with your complaint reference number for priority processing.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+Your account is restricted because you submitted your KYC documents last week. As per our KYC & AML policy, no credits or debits above ₹10,000 are allowed on your account. If you do not complete your KYC within 6 months, your account will be frozen. If you do not complete your KYC within 12 months, your account will be closed. Please ensure you complete your KYC as soon as possible.
+
+Policy references: [CHUNK_0015], [CHUNK_0016], [CHUNK_0013]
+
+EXPECTED POLICY REFERENCE:
+KYC Policy §6.1
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0015]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+6. CONSEQUENCES OF NON-COMPLIANCE
+6.1 Account to be restricted: No credits/debits above ₹10,000.
+6.2 Freeze after 6 months of pending KYC.
+6.3 Account closure after 12 months if KYC not completed.
+6.4 Regulatory reporting to Financial Intelligence Unit (FIU-IND).
+
+[CHUNK_0016]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+7. CUSTOMER RIGHTS
+7.1 Right to be informed of KYC requirements at account opening.
+7.2 Right to update KYC information at any branch.
+7.3 Right to appeal account freeze decision within 30 days.
+7.4 Right to receive a copy of submitted documents.
+
+[CHUNK_0013]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+4. PERIODIC KYC REVIEW
+4.1 High Risk customers: Every 2 years
+4.2 Medium Risk customers: Every 8 years
+4.3 Low Risk customers: Every 10 years
+4.4 NRI accounts: Annual review mandatory
+4.5 Dormant accounts: Full KYC on reactivation
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA012
+Category: KYC
+
+QUESTION:
+My Aadhaar name and bank name don't match. How do I fix this?
+
+REFERENCE ANSWER:
+A name mismatch requires physical branch visit. Please bring a gazette notification or court affidavit for name correction. Alternatively, submit a written request with supporting documents. The update will be processed within 5 working days.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+To fix the mismatch between your Aadhaar name and bank name, you need to provide the correct Aadhaar number. You can do this by visiting an Aadhaar verification center or using the Aadhaar app to verify your identity. Once verified, you can update your Aadhaar information with your bank. This will ensure that your account is linked correctly with your official identity document.
+
+Policy references: [CHUNK_0011], [CHUNK_0015]
+
+EXPECTED POLICY REFERENCE:
+KYC Policy §2.1
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0011]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+2. CUSTOMER IDENTIFICATION REQUIREMENTS
+2.1 Officially Valid Documents (OVDs) for Individuals:
+  - Aadhaar (mandatory for resident Indians)
+  - Passport
+  - Driving Licence
+  - Voter's Identity Card
+  - NREGA Job Card
+  - PAN Card (for financial transactions > ₹50,000)
+
+2.2 Documents for Non-Individuals (Companies/Firms):
+  - Certificate of Incorporation
+  - Memorandum and Articles of Association
+  - Board Resolution
+  - PAN of entity and all directors/partners
+  - Proof of registered office address
+
+[CHUNK_0017]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+8. STAFF OBLIGATIONS
+8.1 Never photocopy OVDs without customer consent.
+8.2 Mask Aadhaar number (last 4 digits only) in records.
+8.3 Report suspicious customers to Compliance immediately.
+8.4 Maintain customer confidentiality as per IT Act 2000.
+
+[CHUNK_0015]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+6. CONSEQUENCES OF NON-COMPLIANCE
+6.1 Account to be restricted: No credits/debits above ₹10,000.
+6.2 Freeze after 6 months of pending KYC.
+6.3 Account closure after 12 months if KYC not completed.
+6.4 Regulatory reporting to Financial Intelligence Unit (FIU-IND).
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA013
+Category: KYC
+
+QUESTION:
+What documents do I need for KYC?
+
+REFERENCE ANSWER:
+For individuals: Aadhaar card (mandatory), PAN card (for transactions above ₹50,000), and a recent photograph. For enhanced accounts, additional address proof may be required. NRI customers need a valid passport and overseas address proof.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+For KYC, you will need the following documents:
+- Aadhaar (mandatory for resident Indians)
+- Passport
+- Driving Licence
+- Voter's Identity Card
+- NREGA Job Card
+- PAN Card (for financial transactions > ₹50,000)
+
+For non-individuals (companies/firms), you will need:
+- Certificate of Incorporation
+- Memorandum and Articles of Association
+- Board Resolution
+- PAN of entity and all directors/partners
+- Proof of registered office address
+
+Please note that these documents are required for the Simplified KYC category, and for Full KYC, you will need OVDs and a photograph.
+
+Policy references: [CHUNK_0011], [CHUNK_0012], [CHUNK_0016]
+
+EXPECTED POLICY REFERENCE:
+KYC Policy §2.1
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0011]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+2. CUSTOMER IDENTIFICATION REQUIREMENTS
+2.1 Officially Valid Documents (OVDs) for Individuals:
+  - Aadhaar (mandatory for resident Indians)
+  - Passport
+  - Driving Licence
+  - Voter's Identity Card
+  - NREGA Job Card
+  - PAN Card (for financial transactions > ₹50,000)
+
+2.2 Documents for Non-Individuals (Companies/Firms):
+  - Certificate of Incorporation
+  - Memorandum and Articles of Association
+  - Board Resolution
+  - PAN of entity and all directors/partners
+  - Proof of registered office address
+
+[CHUNK_0012]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+3. KYC CATEGORIES
+3.1 Simplified KYC: Applicable for low-risk accounts with annual credit < ₹1L.
+3.2 Full KYC: Mandatory for all other accounts. Requires OVD + photograph.
+3.3 Enhanced Due Diligence (EDD): Mandatory for PEP, NRI, high-value, high-risk customers.
+
+[CHUNK_0016]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+7. CUSTOMER RIGHTS
+7.1 Right to be informed of KYC requirements at account opening.
+7.2 Right to update KYC information at any branch.
+7.3 Right to appeal account freeze decision within 30 days.
+7.4 Right to receive a copy of submitted documents.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA014
+Category: KYC
+
+QUESTION:
+How often do I need to update my KYC?
+
+REFERENCE ANSWER:
+KYC refresh frequency depends on your risk category: High-risk customers every 2 years, Medium-risk every 8 years, Low-risk every 10 years. NRI accounts require annual review. You will receive an advance notification before your KYC expires.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+You need to update your KYC information every 10 years for low risk customers and annually for dormant accounts.
+
+Policy references: [CHUNK_0013], [CHUNK_0016], [CHUNK_0015]
+
+EXPECTED POLICY REFERENCE:
+KYC Policy §4
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0013]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+4. PERIODIC KYC REVIEW
+4.1 High Risk customers: Every 2 years
+4.2 Medium Risk customers: Every 8 years
+4.3 Low Risk customers: Every 10 years
+4.4 NRI accounts: Annual review mandatory
+4.5 Dormant accounts: Full KYC on reactivation
+
+[CHUNK_0016]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+7. CUSTOMER RIGHTS
+7.1 Right to be informed of KYC requirements at account opening.
+7.2 Right to update KYC information at any branch.
+7.3 Right to appeal account freeze decision within 30 days.
+7.4 Right to receive a copy of submitted documents.
+
+[CHUNK_0015]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+6. CONSEQUENCES OF NON-COMPLIANCE
+6.1 Account to be restricted: No credits/debits above ₹10,000.
+6.2 Freeze after 6 months of pending KYC.
+6.3 Account closure after 12 months if KYC not completed.
+6.4 Regulatory reporting to Financial Intelligence Unit (FIU-IND).
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA015
+Category: Account Access
+
+QUESTION:
+I'm locked out of my net banking. How do I regain access?
+
+REFERENCE ANSWER:
+Net banking access is temporarily suspended after 3 failed login attempts. You can reset access by: (1) Generating new IPIN at ATM, (2) Calling our IVR helpline, or (3) Visiting nearest branch with ID proof. Access is restored immediately upon successful PIN reset.
+
+GENERATED ANSWER:
+A dedicated account access policy is not available in my knowledge base. I cannot access or verify your account.
+
+Recommended next steps:
+- Use the official banking application or website for account access and recovery.
+- Contact verified customer support if the problem remains unresolved.
+- Do not share passwords or verification codes.
+
+These are recommendations only. No banking operation has been performed.
+
+EXPECTED POLICY REFERENCE:
+Account Access Policy
+
+RETRIEVED POLICY EVIDENCE:
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA016
+Category: Account Access
+
+QUESTION:
+My salary hasn't been credited even though it's the 5th
+
+REFERENCE ANSWER:
+Salary delays may be due to employer's payroll batch timing or bank holidays. Please check with your HR/payroll team first. If the employer has processed payment but amount not credited by EOD, raise a complaint and we will trace the NEFT/RTGS transaction.
+
+GENERATED ANSWER:
+A dedicated account access policy is not available in my knowledge base. I cannot access or verify your account.
+
+Recommended next steps:
+- Use the official banking application or website for account access and recovery.
+- Contact verified customer support if the problem remains unresolved.
+- Do not share passwords or verification codes.
+
+These are recommendations only. No banking operation has been performed.
+
+EXPECTED POLICY REFERENCE:
+Standard account operations
+
+RETRIEVED POLICY EVIDENCE:
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA017
+Category: Fraud
+
+QUESTION:
+I got a call from someone claiming to be from the bank asking for my CVV
+
+REFERENCE ANSWER:
+This is a vishing (voice phishing) attempt. Our bank NEVER asks for CVV, OTP, or PIN over phone or email. Do not share any information. Report this number to our fraud helpline immediately. Your account will be monitored for unusual activity.
+
+GENERATED ANSWER:
+I recommend treating this reported security or transaction concern carefully. I cannot verify your account or confirm a transaction outcome.
+
+Recommended next steps:
+- Do not share OTP, PIN, CVV or banking passwords.
+- Stop communicating with the suspicious caller or sender.
+- Secure banking credentials using verified official banking channels.
+- Report the suspected security incident immediately.
+- Report the suspected unauthorized transaction immediately through verified official banking channels.
+- Request blocking of the affected payment instrument if it may be compromised.
+- Keep transaction details and relevant evidence for the investigation.
+- Never disclose OTP, PIN, CVV or passwords.
+
+These are recommendations only. No banking operation has been performed.
+
+EXPECTED POLICY REFERENCE:
+Fraud Handling Policy §8.4
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0003]
+FRAUD HANDLING POLICY — RETAIL BANKING
+3. CUSTOMER REPORTING PROCESS
+3.1 Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer
+3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.
+3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.
+3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation.
+
+[CHUNK_0005]
+FRAUD HANDLING POLICY — RETAIL BANKING
+5. RISK CLASSIFICATION
+HIGH RISK — Immediate escalation required:
+  - Transaction amount > ₹50,000
+  - Multiple fraudulent transactions
+  - Suspected SIM swap or phishing
+  - Cross-border fraudulent transactions
+  - Account takeover attempt
+
+MEDIUM RISK — Senior agent review:
+  - Transaction amount ₹10,000–₹50,000
+  - Single unauthorized recurring charge
+  - Merchant dispute
+
+LOW RISK — Standard agent handling:
+  - Transaction amount < ₹10,000
+  - Suspected duplicate charge
+  - Subscription dispute
+
+[CHUNK_0006]
+FRAUD HANDLING POLICY — RETAIL BANKING
+6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+6.1 Block all payment instruments immediately.
+6.2 Reset net banking and mobile banking credentials.
+6.3 Notify fraud risk team within 1 hour.
+6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.
+6.5 Preserve all logs and transaction records for 7 years.
+6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA018
+Category: Account Access
+
+QUESTION:
+Can I open a joint account with my spouse?
+
+REFERENCE ANSWER:
+Yes. Both account holders must visit the branch with PAN, Aadhaar, and passport-size photographs. You can choose the operational mode: Either or Survivor (most common), Former or Survivor, or Jointly. The process takes 1-2 working days.
+
+GENERATED ANSWER:
+A dedicated account access policy is not available in my knowledge base. I cannot access or verify your account.
+
+Recommended next steps:
+- Use the official banking application or website for account access and recovery.
+- Contact verified customer support if the problem remains unresolved.
+- Do not share passwords or verification codes.
+
+These are recommendations only. No banking operation has been performed.
+
+EXPECTED POLICY REFERENCE:
+Account Opening Policy
+
+RETRIEVED POLICY EVIDENCE:
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA019
+Category: Loan
+
+QUESTION:
+What is the maximum education loan I can get for studying abroad?
+
+REFERENCE ANSWER:
+Education loans for overseas studies are available up to ₹40 lakh. A moratorium applies during the study period plus 6 months after course completion. Interest rates range from 8.5% to 12% p.a. Eligible courses include those at recognized universities abroad with admission proof.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+The maximum education loan you can get for studying abroad is up to ₹40L.
+
+Policy references: [CHUNK_0018]
+
+EXPECTED POLICY REFERENCE:
+Loan Processing Policy §1.4
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0023]
+RETAIL LOAN PROCESSING POLICY
+5. INTEREST RATES (Indicative, subject to RBI policy)
+5.1 Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)
+5.2 Personal Loan: 10.5% – 18% p.a. (based on credit profile)
+5.3 Car Loan: 8.75% – 11% p.a.
+5.4 Education Loan: 8.5% – 12% p.a.
+5.5 Business Loan: 11% – 16% p.a.
+
+[CHUNK_0018]
+RETAIL LOAN PROCESSING POLICY
+1. LOAN PRODUCT CATEGORIES
+1.1 Home Loan: Up to ₹5 crore, tenure up to 30 years, LTV max 80%
+1.2 Personal Loan: Up to ₹30L, tenure up to 5 years, unsecured
+1.3 Car Loan: Up to ₹50L, tenure up to 7 years, vehicle as collateral
+1.4 Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study
+1.5 Business Loan: Up to ₹2 crore, secured/unsecured, tenure up to 7 years
+
+[CHUNK_0025]
+RETAIL LOAN PROCESSING POLICY
+7. FORECLOSURE & PART-PREPAYMENT
+7.1 Floating rate loans: No foreclosure charges (as per RBI directive).
+7.2 Fixed rate personal loans: 2% of outstanding principal.
+7.3 Part-prepayment: Minimum ₹10,000; maximum 3 times per year.
+7.4 No-dues certificate: Issued within 7 working days of final payment.
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING
+
+===========================================================================
+QA ID: QA020
+Category: KYC
+
+QUESTION:
+My video KYC keeps failing. What should I do?
+
+REFERENCE ANSWER:
+V-CIP failures are often due to poor lighting, internet connectivity, or document quality. Try: (1) Use a well-lit area, (2) Ensure stable 4G/WiFi connection, (3) Keep Aadhaar clearly visible. If issues persist, a fresh V-CIP link will be sent, or visit branch for physical KYC.
+
+GENERATED ANSWER:
+Based on the supplied demonstration banking policy:
+
+If your video KYC is failing, you should contact our support team. They can help you resolve the issue and ensure that you meet the required standards for identification.
+
+Policy references: [CHUNK_0014], [CHUNK_0015], [CHUNK_0013]
+
+EXPECTED POLICY REFERENCE:
+KYC Policy §5
+
+RETRIEVED POLICY EVIDENCE:
+
+[CHUNK_0014]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)
+5.1 Customer must be physically present for live video interaction.
+5.2 Liveliness check mandatory — static image not accepted.
+5.3 Facial match with OVD photograph to be conducted.
+5.4 Agent must verify document details live on screen.
+5.5 Session to be recorded and stored for 5 years.
+5.6 Geolocation of customer to be captured during V-CIP.
+
+[CHUNK_0015]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+6. CONSEQUENCES OF NON-COMPLIANCE
+6.1 Account to be restricted: No credits/debits above ₹10,000.
+6.2 Freeze after 6 months of pending KYC.
+6.3 Account closure after 12 months if KYC not completed.
+6.4 Regulatory reporting to Financial Intelligence Unit (FIU-IND).
+
+[CHUNK_0013]
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+4. PERIODIC KYC REVIEW
+4.1 High Risk customers: Every 2 years
+4.2 Medium Risk customers: Every 8 years
+4.3 Low Risk customers: Every 10 years
+4.4 NRI accounts: Annual review mandatory
+4.5 Dormant accounts: Full KYC on reactivation
+
+Manual correctness score: PENDING
+Grounding assessment: PENDING
+Review notes: PENDING

@@ -1,0 +1,183 @@
+﻿query,rank,chunk_id,source,section,similarity_score,source_correct,evidence_match,text
+My ATM card is stolen,1,CHUNK_0006,fraud_handling_policy.txt,6. MANDATORY ACTIONS FOR HIGH-RISK CASES,0.4491,True,True,"FRAUD HANDLING POLICY — RETAIL BANKING
+6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+6.1 Block all payment instruments immediately.
+6.2 Reset net banking and mobile banking credentials.
+6.3 Notify fraud risk team within 1 hour.
+6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.
+6.5 Preserve all logs and transaction records for 7 years.
+6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud."
+My ATM card is stolen,2,CHUNK_0003,fraud_handling_policy.txt,3. CUSTOMER REPORTING PROCESS,0.4393,True,False,"FRAUD HANDLING POLICY — RETAIL BANKING
+3. CUSTOMER REPORTING PROCESS
+3.1 Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer
+3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.
+3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.
+3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+My ATM card is stolen,3,CHUNK_0008,fraud_handling_policy.txt,8. CUSTOMER COMMUNICATION STANDARDS,0.3492,True,False,"FRAUD HANDLING POLICY — RETAIL BANKING
+8. CUSTOMER COMMUNICATION STANDARDS
+8.1 Acknowledge within 1 working hour.
+8.2 Provide unique complaint reference number.
+8.3 Update customer every 7 days on investigation progress.
+8.4 Never ask customer to share OTP, PIN, or CVV over phone or email.
+8.5 Use empathetic language; customer is a victim."
+Someone is trying to access my account,1,CHUNK_0002,fraud_handling_policy.txt,2. DEFINITIONS,0.2733,True,True,"FRAUD HANDLING POLICY — RETAIL BANKING
+2. DEFINITIONS
+2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.
+2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.
+2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.
+2.4 Account Takeover: Unauthorized access to customer banking credentials."
+Someone is trying to access my account,2,CHUNK_0006,fraud_handling_policy.txt,6. MANDATORY ACTIONS FOR HIGH-RISK CASES,0.2068,True,False,"FRAUD HANDLING POLICY — RETAIL BANKING
+6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+6.1 Block all payment instruments immediately.
+6.2 Reset net banking and mobile banking credentials.
+6.3 Notify fraud risk team within 1 hour.
+6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.
+6.5 Preserve all logs and transaction records for 7 years.
+6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud."
+Someone is trying to access my account,3,CHUNK_0003,fraud_handling_policy.txt,3. CUSTOMER REPORTING PROCESS,0.1979,True,False,"FRAUD HANDLING POLICY — RETAIL BANKING
+3. CUSTOMER REPORTING PROCESS
+3.1 Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer
+3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.
+3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.
+3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+Someone withdrew 13000 rupees without my permission,1,CHUNK_0003,fraud_handling_policy.txt,3. CUSTOMER REPORTING PROCESS,0.5477,True,True,"FRAUD HANDLING POLICY — RETAIL BANKING
+3. CUSTOMER REPORTING PROCESS
+3.1 Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer
+3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.
+3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.
+3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+Someone withdrew 13000 rupees without my permission,2,CHUNK_0006,fraud_handling_policy.txt,6. MANDATORY ACTIONS FOR HIGH-RISK CASES,0.4878,True,False,"FRAUD HANDLING POLICY — RETAIL BANKING
+6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+6.1 Block all payment instruments immediately.
+6.2 Reset net banking and mobile banking credentials.
+6.3 Notify fraud risk team within 1 hour.
+6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.
+6.5 Preserve all logs and transaction records for 7 years.
+6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud."
+Someone withdrew 13000 rupees without my permission,3,CHUNK_0005,fraud_handling_policy.txt,5. RISK CLASSIFICATION,0.443,True,False,"FRAUD HANDLING POLICY — RETAIL BANKING
+5. RISK CLASSIFICATION
+HIGH RISK — Immediate escalation required:
+  - Transaction amount > ₹50,000
+  - Multiple fraudulent transactions
+  - Suspected SIM swap or phishing
+  - Cross-border fraudulent transactions
+  - Account takeover attempt
+
+MEDIUM RISK — Senior agent review:
+  - Transaction amount ₹10,000–₹50,000
+  - Single unauthorized recurring charge
+  - Merchant dispute
+
+LOW RISK — Standard agent handling:
+  - Transaction amount < ₹10,000
+  - Suspected duplicate charge
+  - Subscription dispute"
+What is the minimum CIBIL score for a personal loan?,1,CHUNK_0019,loan_processing_policy.txt,2. ELIGIBILITY CRITERIA,0.5678,True,True,"RETAIL LOAN PROCESSING POLICY
+2. ELIGIBILITY CRITERIA
+2.1 Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)
+2.2 Minimum CIBIL Score:
+  - Home Loan: 700
+  - Personal Loan: 720
+  - Car Loan: 680
+  - Business Loan: 700
+2.3 Minimum Income:
+  - Salaried: ₹25,000/month net take-home
+  - Self-employed: ₹3L annual net profit (ITR-based)
+2.4 Employment stability: Minimum 2 years with current employer (salaried)"
+What is the minimum CIBIL score for a personal loan?,2,CHUNK_0023,loan_processing_policy.txt,"5. INTEREST RATES (Indicative, subject to RBI policy)",0.4675,True,False,"RETAIL LOAN PROCESSING POLICY
+5. INTEREST RATES (Indicative, subject to RBI policy)
+5.1 Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)
+5.2 Personal Loan: 10.5% – 18% p.a. (based on credit profile)
+5.3 Car Loan: 8.75% – 11% p.a.
+5.4 Education Loan: 8.5% – 12% p.a.
+5.5 Business Loan: 11% – 16% p.a."
+What is the minimum CIBIL score for a personal loan?,3,CHUNK_0025,loan_processing_policy.txt,7. FORECLOSURE & PART-PREPAYMENT,0.4416,True,False,"RETAIL LOAN PROCESSING POLICY
+7. FORECLOSURE & PART-PREPAYMENT
+7.1 Floating rate loans: No foreclosure charges (as per RBI directive).
+7.2 Fixed rate personal loans: 2% of outstanding principal.
+7.3 Part-prepayment: Minimum ₹10,000; maximum 3 times per year.
+7.4 No-dues certificate: Issued within 7 working days of final payment."
+What documents are required for KYC?,1,CHUNK_0011,kyc_policy.txt,2. CUSTOMER IDENTIFICATION REQUIREMENTS,0.6383,True,True,"KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+2. CUSTOMER IDENTIFICATION REQUIREMENTS
+2.1 Officially Valid Documents (OVDs) for Individuals:
+  - Aadhaar (mandatory for resident Indians)
+  - Passport
+  - Driving Licence
+  - Voter's Identity Card
+  - NREGA Job Card
+  - PAN Card (for financial transactions > ₹50,000)
+
+2.2 Documents for Non-Individuals (Companies/Firms):
+  - Certificate of Incorporation
+  - Memorandum and Articles of Association
+  - Board Resolution
+  - PAN of entity and all directors/partners
+  - Proof of registered office address"
+What documents are required for KYC?,2,CHUNK_0012,kyc_policy.txt,3. KYC CATEGORIES,0.4872,True,False,"KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+3. KYC CATEGORIES
+3.1 Simplified KYC: Applicable for low-risk accounts with annual credit < ₹1L.
+3.2 Full KYC: Mandatory for all other accounts. Requires OVD + photograph.
+3.3 Enhanced Due Diligence (EDD): Mandatory for PEP, NRI, high-value, high-risk customers."
+What documents are required for KYC?,3,CHUNK_0016,kyc_policy.txt,7. CUSTOMER RIGHTS,0.4201,True,False,"KYC & AML POLICY — CUSTOMER DUE DILIGENCE
+7. CUSTOMER RIGHTS
+7.1 Right to be informed of KYC requirements at account opening.
+7.2 Right to update KYC information at any branch.
+7.3 Right to appeal account freeze decision within 30 days.
+7.4 Right to receive a copy of submitted documents."
+What is the refund timeline for failed UPI payments?,1,CHUNK_0028,refund_dispute_policy.txt,2. AUTO-REVERSAL TIMELINES (RBI Mandate),0.5277,True,True,"REFUND & DISPUTE RESOLUTION POLICY
+2. AUTO-REVERSAL TIMELINES (RBI Mandate)
+2.1 UPI failed transactions: Auto-reversal within T+1 business day
+2.2 IMPS failed transactions: Auto-reversal within T+1 business day
+2.3 NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day
+2.4 Card declined transactions: Immediate (no amount deducted)
+2.5 ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed)"
+What is the refund timeline for failed UPI payments?,2,CHUNK_0027,refund_dispute_policy.txt,1. SCOPE,0.4906,True,False,"REFUND & DISPUTE RESOLUTION POLICY
+1. SCOPE
+This policy covers disputes related to:
+  - Failed transactions (amount debited, not credited to beneficiary)
+  - Duplicate charges
+  - Merchant disputes (goods/services not received)
+  - ATM cash-not-dispensed complaints
+  - UPI failure reversals"
+What is the refund timeline for failed UPI payments?,3,CHUNK_0031,refund_dispute_policy.txt,5. ESCALATION MATRIX,0.4902,True,False,"REFUND & DISPUTE RESOLUTION POLICY
+5. ESCALATION MATRIX
+5.1 Frontline Agent: Handle standard disputes (< ₹10,000, < 30 days old).
+5.2 Senior Agent: Disputes ₹10,000–₹1,00,000 or > 30 days.
+5.3 Nodal Officer: > ₹1,00,000 or unresolved after 15 days.
+5.4 Grievance Redressal Officer: Legal notices, media complaints, ombudsman cases."
+How long does a fraud investigation take?,1,CHUNK_0004,fraud_handling_policy.txt,4. BANK RESPONSE SLA,0.5788,True,True,"FRAUD HANDLING POLICY — RETAIL BANKING
+4. BANK RESPONSE SLA
+4.1 Acknowledgement: Within 1 working hour of complaint.
+4.2 Card/Account Block: Immediately on customer request, within 30 minutes.
+4.3 Provisional Credit: Within 10 working days for CNP fraud.
+4.4 Investigation completion: 30-45 working days.
+4.5 Final Resolution: Refund or rejection notice within 45 working days."
+How long does a fraud investigation take?,2,CHUNK_0008,fraud_handling_policy.txt,8. CUSTOMER COMMUNICATION STANDARDS,0.4287,True,False,"FRAUD HANDLING POLICY — RETAIL BANKING
+8. CUSTOMER COMMUNICATION STANDARDS
+8.1 Acknowledge within 1 working hour.
+8.2 Provide unique complaint reference number.
+8.3 Update customer every 7 days on investigation progress.
+8.4 Never ask customer to share OTP, PIN, or CVV over phone or email.
+8.5 Use empathetic language; customer is a victim."
+How long does a fraud investigation take?,3,CHUNK_0003,fraud_handling_policy.txt,3. CUSTOMER REPORTING PROCESS,0.418,True,False,"FRAUD HANDLING POLICY — RETAIL BANKING
+3. CUSTOMER REPORTING PROCESS
+3.1 Customers must report unauthorized transactions within 72 hours via:
+   - Toll-free helpline: 1800-XXX-XXXX (24x7)
+   - Mobile banking application → Report Fraud
+   - Nearest branch
+   - Written complaint to nodal officer
+3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.
+3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.
+3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."

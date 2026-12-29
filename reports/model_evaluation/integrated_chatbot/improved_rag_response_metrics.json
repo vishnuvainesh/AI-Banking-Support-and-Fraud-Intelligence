@@ -1,0 +1,15 @@
+{
+    "prompt_version": "3.0",
+    "validator_tests": 7,
+    "validator_tests_passed": 7,
+    "response_tests": 6,
+    "functional_tests_passed": 6,
+    "generation_attempts": 5,
+    "accepted_llm_responses": 0,
+    "fallback_responses": 6,
+    "generation_acceptance_rate": 0.0,
+    "average_response_time_seconds": 0.94585,
+    "semantic_response_accuracy_evaluated": false,
+    "citation_entailment_verified": false,
+    "production_ready": false
+}

@@ -1,0 +1,7 @@
+{
+    "minimum_similarity": 0.55,
+    "minimum_margin": 0.04,
+    "threshold_status": "Experimental",
+    "independent_validation": false,
+    "automatic_action": false
+}

@@ -1,0 +1,45 @@
+{
+    "version": "1.0",
+    "intent_policy_mapping": {
+        "Fraud/Unauthorized": "Fraud/Unauthorized",
+        "KYC": "KYC",
+        "Loan": "Loan",
+        "Account Access": null
+    },
+    "action_policy_mapping": {
+        "fraud_reporting": "Fraud/Unauthorized",
+        "credential_security": "Fraud/Unauthorized",
+        "kyc_support": "KYC",
+        "loan_support": "Loan",
+        "loan_repayment_support": "Loan",
+        "payment_refund_support": "Refund/Dispute",
+        "account_access_support": null,
+        "general_support": null
+    },
+    "refund_query_patterns": [
+        "\\brefund\\b",
+        "\\breversal\\b",
+        "\\bchargeback\\b",
+        "\\bmerchant dispute\\b",
+        "\\bduplicate (?:payment|charge|debit)\\b",
+        "\\bcharged twice\\b",
+        "\\bdebited twice\\b",
+        "\\b(?:upi|imps|neft|payment|transaction).{0,60}\\b(?:failed|failure|unsuccessful)\\b",
+        "\\b(?:failed|unsuccessful).{0,60}\\b(?:upi|payment|transaction)\\b",
+        "\\batm\\b.{0,80}\\b(?:no cash|not dispensed|did not dispense|didn't dispense|not received|debited)\\b",
+        "\\bcash\\b.{0,40}\\b(?:not dispensed|not received)\\b"
+    ],
+    "routing_priority": [
+        "Fraud and credential security",
+        "Payment and refund issues",
+        "Action recommendation categories",
+        "Predicted intent"
+    ],
+    "policy_top_k": 3,
+    "case_top_k": 2,
+    "category_filtering": true,
+    "shared_embedding_model": true,
+    "historical_cases_secondary": true,
+    "missing_policy_handling": true,
+    "similarity_threshold_applied": false
+}

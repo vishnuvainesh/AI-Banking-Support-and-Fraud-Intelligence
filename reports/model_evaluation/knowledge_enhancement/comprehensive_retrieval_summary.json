@@ -1,0 +1,22 @@
+{
+    "total_questions": 40,
+    "policy_questions": 32,
+    "unrelated_questions": 4,
+    "unsupported_banking_questions": 4,
+    "multi_provision_questions": 2,
+    "successful_executions": 40,
+    "execution_errors": 0,
+    "verified_evidence_alternatives": 2,
+    "improved_questions": 7,
+    "regressed_questions": 4,
+    "incomplete_evidence_questions": 3,
+    "incorrect_top1_questions": 7,
+    "configuration_hash": "eab525f2032580a9c399f5115148377daa1a5fee676e22f47ffc02c8c9636f96",
+    "ground_truth_hash": "6f5581a835943325fff0f7ebe9f0af0a96ac1308852ca42dfc6114c5fbf269ac",
+    "retrieval_configuration_unchanged": true,
+    "human_review_completed": false,
+    "external_benchmark": false,
+    "retrieval_evaluation_completed": true,
+    "response_accuracy_evaluated": false,
+    "original_index_modified": false
+}

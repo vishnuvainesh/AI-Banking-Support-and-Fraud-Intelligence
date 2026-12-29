@@ -1,0 +1,8 @@
+﻿metric,baseline,hybrid,difference
+Hit@1,0.875,0.875,0.0
+Hit@3,1.0,1.0,0.0
+MRR@3,0.9375,0.9375,0.0
+Recall@3,1.0,1.0,0.0
+Precision@3,0.375,0.375,0.0
+Unrelated query rejection,0.0,1.0,1.0
+Average latency (ms),30.598875000000003,30.787375,0.18849999999999767

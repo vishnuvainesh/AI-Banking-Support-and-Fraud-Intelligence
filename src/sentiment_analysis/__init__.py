@@ -1,0 +1,1 @@
+from .sentiment_predictor import BankingSentimentPredictor

@@ -1,0 +1,26 @@
+{
+    "server_url": "http://127.0.0.1:8080",
+    "model_id": "D:\\Project5_GUVI\\models\\response_generation\\qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "backend": "llama.cpp",
+    "deployment": "Local",
+    "checks": {
+        "server_connection": true,
+        "expected_model_available": true,
+        "response_interface": true,
+        "basic_llm_inference": true
+    },
+    "generation_time_seconds": 0.5663,
+    "generated_response": "I am a banking support assistant dedicated to providing efficient and helpful support to customers seeking assistance with their banking needs.",
+    "token_usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 38,
+        "total_tokens": 61,
+        "prompt_tokens_details": {
+            "cached_tokens": 37
+        }
+    },
+    "finish_reason": "stop",
+    "server_activation_passed": true,
+    "rag_response_quality_tested": false,
+    "model_retraining_performed": false
+}

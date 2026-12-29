@@ -1,0 +1,15 @@
+{
+    "index_type": "IndexFlatIP",
+    "similarity_metric": "cosine",
+    "embedding_model": "all-mpnet-base-v2",
+    "embedding_model_path": "models\\intent_classification\\mpnet_embedding_model",
+    "embedding_dimension": 768,
+    "max_sequence_length": 128,
+    "normalized_embeddings": true,
+    "total_vectors": 66,
+    "source_ticket_count": 200,
+    "index_file": "support_cases.index",
+    "case_metadata_file": "support_case_metadata.json",
+    "source_priority": "secondary",
+    "policy_override_allowed": false
+}

@@ -1,0 +1,5 @@
+﻿category,total_questions,weighted_score,mean_semantic_similarity,average_response_time,weighted_score_percentage
+Account Access,3,0.5,0.7132,1.6771,50.0
+Fraud,6,0.3333,0.6766,3.1506,33.3333
+KYC,5,0.5,0.6493,2.5272,50.0
+Loan,6,0.5833,0.7927,1.7409,58.3333

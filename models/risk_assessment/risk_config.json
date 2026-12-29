@@ -1,0 +1,99 @@
+{
+    "version": "1.0",
+    "assessment_type": "Policy-based rule system",
+    "risk_levels": [
+        "High",
+        "Medium",
+        "Low"
+    ],
+    "fraud_risk_rules": {
+        "High": {
+            "priority": 3,
+            "handling": "Immediate escalation",
+            "conditions": [
+                "Fraudulent transaction above 50000 INR",
+                "Multiple fraudulent transactions",
+                "Suspected SIM swap",
+                "Suspected phishing",
+                "Cross-border fraudulent transaction",
+                "Account takeover attempt"
+            ],
+            "policy_reference": "Fraud Handling Policy §5",
+            "chunk_id": "CHUNK_0005"
+        },
+        "Medium": {
+            "priority": 2,
+            "handling": "Senior agent review",
+            "conditions": [
+                "Fraud-related transaction from 10000 to 50000 INR",
+                "Single unauthorized recurring charge",
+                "Merchant dispute"
+            ],
+            "policy_reference": "Fraud Handling Policy §5",
+            "chunk_id": "CHUNK_0005"
+        },
+        "Low": {
+            "priority": 1,
+            "handling": "Standard agent handling",
+            "conditions": [
+                "Fraud-related transaction below 10000 INR",
+                "Suspected duplicate charge",
+                "Subscription dispute"
+            ],
+            "policy_reference": "Fraud Handling Policy §5",
+            "chunk_id": "CHUNK_0005"
+        }
+    },
+    "fraud_amount_thresholds": {
+        "currency": "INR",
+        "low_upper_exclusive": 10000,
+        "medium_lower_inclusive": 10000,
+        "medium_upper_inclusive": 50000,
+        "high_lower_exclusive": 50000,
+        "applies_only_to_fraud_related_transactions": true
+    },
+    "general_support_rules": {
+        "High": [
+            "Credible account takeover attempt",
+            "Suspected credential compromise",
+            "Active phishing or SIM swap incident"
+        ],
+        "Medium": [
+            "Account restriction",
+            "Account freeze",
+            "Unresolved payment dispute",
+            "Loan repayment difficulty",
+            "Unresolved account access problem"
+        ],
+        "Low": [
+            "General loan eligibility inquiry",
+            "Interest rate inquiry",
+            "KYC document inquiry",
+            "Routine KYC update inquiry",
+            "General account information inquiry"
+        ]
+    },
+    "assessment_principles": {
+        "highest_applicable_risk_takes_priority": true,
+        "sentiment_independent": true,
+        "transaction_model_independent": true,
+        "missing_amount_is_not_zero": true,
+        "fraud_intent_alone_does_not_confirm_fraud": true,
+        "reported_fraud_requires_prompt_reporting": true,
+        "unknown_risk_requires_review": true,
+        "automatic_banking_actions_allowed": false
+    },
+    "source": {
+        "document": "fraud_handling_policy.txt",
+        "version": "3.2",
+        "section": "5. RISK CLASSIFICATION"
+    },
+    "general_rules_source": "Prototype operational rules defined for banking support triage",
+    "limitations": [
+        "Synthetic banking policy documents",
+        "General support rules require validation",
+        "Risk classification is not proof of fraud",
+        "Customer emotion does not determine risk",
+        "No autonomous banking operations"
+    ]
+}

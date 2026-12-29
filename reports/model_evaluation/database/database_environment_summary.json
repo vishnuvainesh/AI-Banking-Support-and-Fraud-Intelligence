@@ -1,0 +1,36 @@
+{
+    "timestamp": "2026-12-28T20:03:21.212862",
+    "database_engine": "SQLite",
+    "sqlite_version": "3.50.4",
+    "python_version": "3.13.15",
+    "database_path": "D:\\Project5_GUVI\\database\\banking_intelligence.db",
+    "database_module_directory": "D:\\Project5_GUVI\\src\\database",
+    "journal_mode": "wal",
+    "foreign_keys_enabled": true,
+    "integrity_check": "ok",
+    "existing_tables": [
+        "chat_interactions",
+        "chat_sessions",
+        "feedback",
+        "fraud_assessments",
+        "recommended_actions",
+        "retrieved_sources"
+    ],
+    "existing_table_count": 6,
+    "external_server_required": false,
+    "model_loading_required": false,
+    "environment_checks": {
+        "project_directory_available": true,
+        "database_directory_available": true,
+        "database_module_directory_available": true,
+        "report_directory_available": true,
+        "chatbot_module_available": true,
+        "database_file_created": true,
+        "database_connection_verified": true,
+        "foreign_keys_enabled": true,
+        "wal_mode_enabled": true,
+        "database_integrity_verified": true
+    },
+    "passed_checks": 10,
+    "total_checks": 10
+}

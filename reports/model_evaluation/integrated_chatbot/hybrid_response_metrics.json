@@ -1,0 +1,11 @@
+{
+    "total_tests": 11,
+    "direct_policy_answers": 8,
+    "accepted_llm_answers": 0,
+    "llm_generation_attempts": 1,
+    "fallback_responses": 3,
+    "non_fallback_response_rate": 0.7272727272727273,
+    "average_response_time_seconds": 0.25286363636363635,
+    "independent_response_accuracy_evaluated": false,
+    "production_ready": false
+}

@@ -1,0 +1,20 @@
+{
+    "total_questions": 20,
+    "correct_responses": 5,
+    "partially_correct_responses": 9,
+    "incorrect_responses": 6,
+    "weighted_reference_answer_score": 0.475,
+    "weighted_score_percentage": 47.5,
+    "strict_reference_accuracy": 0.25,
+    "partial_response_rate": 0.45,
+    "incorrect_response_rate": 0.3,
+    "policy_reference_coverage": 0.8,
+    "review_method": "Preliminary manual reference-answer assessment",
+    "scoring_scheme": {
+        "correct": 1.0,
+        "partially_correct": 0.5,
+        "incorrect": 0.0
+    },
+    "policy_grounding_accuracy": null,
+    "production_ready": false
+}

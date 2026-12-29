@@ -1,0 +1,67 @@
+query_text,refined_urgency,distilroberta_emotion,distilroberta_confidence,goemotions_emotion,goemotions_confidence,distilroberta_banking_emotion,goemotions_banking_emotion,models_agree
+Can I get an education loan for my child?,Low,sadness,0.8468109965324402,curiosity,0.6717005968093872,Anxious,Other,False
+I applied for a business loan 3 weeks ago and heard nothing,Medium,sadness,0.5511060357093811,disappointment,0.5051403045654297,Anxious,Frustrated,False
+I can't complete video KYC — the link keeps failing,Medium,sadness,0.7797232866287231,disapproval,0.4827536344528198,Anxious,Frustrated,False
+I can't link my Aadhaar due to name mismatch,Medium,sadness,0.5449842214584351,disapproval,0.6067871451377869,Anxious,Frustrated,False
+I can't see my recent transactions in the app,Medium,neutral,0.6458064317703247,neutral,0.8039070963859558,Neutral,Neutral,True
+I forgot my ATM PIN and can't reset it online,Medium,sadness,0.6576394438743591,neutral,0.4233303666114807,Anxious,Neutral,False
+"I found a duplicate charge of ₹1,500 on my statement",Low,neutral,0.553128182888031,neutral,0.930463433265686,Neutral,Neutral,True
+"I found a duplicate charge of ₹2,000 on my statement",Low,neutral,0.4231041669845581,neutral,0.9225455522537231,Neutral,Neutral,True
+"I found a duplicate charge of ₹25,000 on my statement",Low,neutral,0.462959885597229,neutral,0.9276294708251953,Neutral,Neutral,True
+"I found a duplicate charge of ₹7,500 on my statement",Low,neutral,0.5698426961898804,neutral,0.9318190813064575,Neutral,Neutral,True
+I found a duplicate charge of ₹999 on my statement,Low,neutral,0.6887602806091309,neutral,0.9342558979988098,Neutral,Neutral,True
+"I got a message that ₹1,500 was debited but I didn't shop",Critical,sadness,0.7506237030029297,neutral,0.5883879661560059,Anxious,Neutral,False
+"I got a message that ₹15,000 was debited but I didn't shop",Critical,sadness,0.7367104291915894,neutral,0.5466199517250061,Anxious,Neutral,False
+"I got a message that ₹25,000 was debited but I didn't shop",Critical,sadness,0.7527930736541748,neutral,0.5511475801467896,Anxious,Neutral,False
+"I got a message that ₹3,500 was debited but I didn't shop",Critical,sadness,0.7416660189628601,neutral,0.5797309875488281,Anxious,Neutral,False
+"I got a message that ₹7,500 was debited but I didn't shop",Critical,sadness,0.7456751465797424,neutral,0.5700374841690063,Anxious,Neutral,False
+I need to close my account but there are pending charges,Medium,sadness,0.8913936614990234,neutral,0.7113332152366638,Anxious,Neutral,False
+I need to update my mobile number for KYC,Low,neutral,0.8321605920791626,neutral,0.8831685781478882,Neutral,Neutral,True
+"I never signed up for this subscription but ₹25,000 is charged monthly",High,neutral,0.7053002119064331,disapproval,0.5848127007484436,Neutral,Frustrated,False
+"I never signed up for this subscription but ₹5,000 is charged monthly",High,neutral,0.7223052978515625,disapproval,0.5920509099960327,Neutral,Frustrated,False
+I never signed up for this subscription but ₹500 is charged monthly,High,neutral,0.6758681535720825,disapproval,0.6192936897277832,Neutral,Frustrated,False
+I never signed up for this subscription but ₹999 is charged monthly,High,neutral,0.741665780544281,disapproval,0.6151536703109741,Neutral,Frustrated,False
+I received an OTP but never requested it,High,sadness,0.6633816361427307,neutral,0.8342841863632202,Anxious,Neutral,False
+"I see a transaction of ₹25,000 I didn't make on 24-Dec-2023",Critical,neutral,0.5179546475410461,neutral,0.7878998517990112,Neutral,Neutral,True
+"I see a transaction of ₹25,000 I didn't make on 24-Jan-2023",Critical,neutral,0.5373165607452393,neutral,0.8096626400947571,Neutral,Neutral,True
+I see a transaction of ₹500 I didn't make on 16-Sep-2023,Critical,neutral,0.5640731453895569,neutral,0.7999215722084045,Neutral,Neutral,True
+I see a transaction of ₹999 I didn't make on 16-May-2023,Critical,neutral,0.6146257519721985,neutral,0.8158206343650818,Neutral,Neutral,True
+I see a transaction of ₹999 I didn't make on 25-Apr-2023,Critical,neutral,0.5514644980430603,neutral,0.7927365303039551,Neutral,Neutral,True
+I updated my address but KYC is still showing old address,Low,neutral,0.4013139009475708,neutral,0.7792431116104126,Neutral,Neutral,True
+I want to add my wife as a joint account holder,Low,joy,0.4962077736854553,desire,0.755238950252533,Other,Other,True
+I want to foreclose my car loan,Low,sadness,0.9315948486328125,desire,0.5442408323287964,Anxious,Other,False
+I want to restructure my loan due to job loss,Low,sadness,0.9013102650642395,desire,0.7631638050079346,Anxious,Other,False
+I'm unable to login to my net banking account,Medium,sadness,0.9211961030960083,disappointment,0.49796009063720703,Anxious,Frustrated,False
+Interest rate on my loan seems higher than agreed,Medium,neutral,0.7863272428512573,neutral,0.44478991627693176,Neutral,Neutral,True
+Multiple small transactions from my account I don't recognize,High,surprise,0.40809395909309387,confusion,0.4409143924713135,Other,Confused,False
+My account is frozen because of KYC but I submitted documents,Low,anger,0.5091999769210815,neutral,0.9282799959182739,Angry,Neutral,False
+My account is showing negative balance but I didn't overdraw,High,neutral,0.4999031126499176,disappointment,0.33562687039375305,Neutral,Frustrated,False
+"My card was charged ₹15,000 by an unknown merchant",Critical,anger,0.6568188071250916,neutral,0.8852103352546692,Angry,Neutral,False
+"My card was charged ₹25,000 by an unknown merchant",Critical,anger,0.6679646372795105,neutral,0.8900243043899536,Angry,Neutral,False
+My card was charged ₹500 by an unknown merchant,Critical,anger,0.587530255317688,neutral,0.8792830109596252,Angry,Neutral,False
+My card was charged ₹999 by an unknown merchant,Critical,neutral,0.3625115752220154,neutral,0.8764954209327698,Neutral,Neutral,True
+My cheque was returned even though I had sufficient balance,Low,anger,0.6591483950614929,neutral,0.7116681933403015,Angry,Neutral,False
+My company account KYC documents were submitted but account is still restricted,Low,neutral,0.482157826423645,neutral,0.89427649974823,Neutral,Neutral,True
+My EMI was deducted twice this month,Medium,sadness,0.5338698029518127,neutral,0.6580648422241211,Anxious,Neutral,False
+My fixed deposit matured but amount not credited,Medium,sadness,0.8505868911743164,neutral,0.8695469498634338,Anxious,Neutral,False
+My loan top-up request has been pending for 2 weeks,Medium,neutral,0.7821078300476074,neutral,0.8974901437759399,Neutral,Neutral,True
+My NRI account KYC is expiring next month,Low,sadness,0.5686116218566895,neutral,0.9576402902603149,Anxious,Neutral,False
+My PAN verification is failing on net banking,Low,sadness,0.6225417256355286,disappointment,0.6921648979187012,Anxious,Frustrated,False
+My personal loan was approved but I haven't received the amount,Low,sadness,0.9390556812286377,neutral,0.416235089302063,Anxious,Neutral,False
+My salary credit is delayed by 3 days,Medium,sadness,0.7205058336257935,disappointment,0.5255197286605835,Anxious,Frustrated,False
+My UPI ID was used to transfer money without my consent,Critical,anger,0.9091838002204895,neutral,0.9277593493461609,Angry,Neutral,False
+Someone used my credit card online without my knowledge,Critical,anger,0.9018926620483398,neutral,0.914317786693573,Angry,Neutral,False
+"There's an ATM withdrawal of ₹15,000 from Hyderabad but I'm in Chandigarh",Critical,neutral,0.4892716705799103,neutral,0.941011369228363,Neutral,Neutral,True
+"There's an ATM withdrawal of ₹2,000 from Hyderabad but I'm in Jaipur",Critical,neutral,0.501940906047821,neutral,0.938271701335907,Neutral,Neutral,True
+"There's an ATM withdrawal of ₹5,000 from Bangalore but I'm in Ahmedabad",Critical,neutral,0.41616666316986084,neutral,0.9317319989204407,Neutral,Neutral,True
+There's an ATM withdrawal of ₹500 from Hyderabad but I'm in Ahmedabad,Critical,neutral,0.4143398702144623,neutral,0.9371458292007446,Neutral,Neutral,True
+"There's an ATM withdrawal of ₹7,500 from Hyderabad but I'm in Chandigarh",Critical,neutral,0.5284008979797363,neutral,0.9405170679092407,Neutral,Neutral,True
+What is the status of my home loan application #TKT128276?,Low,neutral,0.5570534467697144,curiosity,0.732694149017334,Neutral,Other,False
+What is the status of my home loan application #TKT497519?,Low,neutral,0.6963493824005127,curiosity,0.7352320551872253,Neutral,Other,False
+What is the status of my home loan application #TKT593152?,Low,fear,0.40113967657089233,curiosity,0.7362374663352966,Anxious,Other,False
+What is the status of my home loan application #TKT904150?,Low,neutral,0.6702700257301331,curiosity,0.7363901138305664,Neutral,Other,False
+What is the status of my home loan application #TKT979995?,Low,neutral,0.7349429726600647,curiosity,0.7362996935844421,Neutral,Other,False
+Why is my account marked as dormant?,Low,neutral,0.39081037044525146,confusion,0.5127211213111877,Neutral,Confused,False
+Why is my KYC showing as incomplete even after Aadhaar update?,Low,surprise,0.49950018525123596,confusion,0.6034731268882751,Other,Confused,False
+Why was my loan application rejected?,Low,anger,0.52253258228302,disappointment,0.3750804662704468,Angry,Frustrated,False
+Why was my NEFT transfer delayed?,Medium,surprise,0.32827407121658325,curiosity,0.447675883769989,Other,Other,True

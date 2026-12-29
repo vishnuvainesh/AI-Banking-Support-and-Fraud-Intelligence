@@ -1,0 +1,110 @@
+{
+    "conversation_tests": [
+        {
+            "turn": 1,
+            "query": "Someone is trying to access my account",
+            "context_used": false,
+            "active_sub_intent": "suspected_account_takeover",
+            "amount": null,
+            "currency": "INR",
+            "incident_status": "Unknown",
+            "contextual_query": "Current customer question: Someone is trying to access my account"
+        },
+        {
+            "turn": 2,
+            "query": "What if they take 10k?",
+            "context_used": true,
+            "active_sub_intent": "suspected_account_takeover",
+            "amount": 10000.0,
+            "currency": "INR",
+            "incident_status": "Hypothetical",
+            "contextual_query": "Previous customer problem: Someone is trying to access my account\nPrevious sub-intent: suspected_account_takeover\nPrevious incident status: Unknown\nCurrent customer question: What if they take 10k?"
+        },
+        {
+            "turn": 3,
+            "query": "That money has been taken",
+            "context_used": true,
+            "active_sub_intent": "suspected_account_takeover",
+            "amount": 10000.0,
+            "currency": "INR",
+            "incident_status": "Reported incident",
+            "contextual_query": "Previous customer problem: Someone is trying to access my account\nPrevious sub-intent: suspected_account_takeover\nPreviously discussed amount: INR 10,000.00\nPrevious incident status: Hypothetical\nCurrent customer question: That money has been taken"
+        },
+        {
+            "turn": 4,
+            "query": "How long will it take to get that money back?",
+            "context_used": true,
+            "active_sub_intent": "suspected_account_takeover",
+            "amount": 10000.0,
+            "currency": "INR",
+            "incident_status": "Reported incident",
+            "contextual_query": "Previous customer problem: Someone is trying to access my account\nPrevious sub-intent: suspected_account_takeover\nPreviously discussed amount: INR 10,000.00\nPrevious incident status: Reported incident\nCurrent customer question: How long will it take to get that money back?"
+        }
+    ],
+    "currency_tests": [
+        {
+            "query": "Someone took ₹10,000",
+            "extracted_amounts": [
+                {
+                    "amount": 10000.0,
+                    "currency": "INR",
+                    "original_text": "₹10,000",
+                    "currency_explicit": true
+                }
+            ]
+        },
+        {
+            "query": "I lost 10k",
+            "extracted_amounts": [
+                {
+                    "amount": 10000.0,
+                    "currency": null,
+                    "original_text": "10k",
+                    "currency_explicit": false
+                }
+            ]
+        },
+        {
+            "query": "An unauthorized payment of Rs. 5000",
+            "extracted_amounts": [
+                {
+                    "amount": 5000.0,
+                    "currency": "INR",
+                    "original_text": "Rs. 5000",
+                    "currency_explicit": true
+                }
+            ]
+        },
+        {
+            "query": "Someone transferred $200",
+            "extracted_amounts": [
+                {
+                    "amount": 200.0,
+                    "currency": "USD",
+                    "original_text": "$200",
+                    "currency_explicit": true
+                }
+            ]
+        },
+        {
+            "query": "A transaction of 2 lakh rupees",
+            "extracted_amounts": [
+                {
+                    "amount": 200000.0,
+                    "currency": "INR",
+                    "original_text": "2 lakh rupees",
+                    "currency_explicit": true
+                }
+            ]
+        },
+        {
+            "query": "I received an OTP 123456",
+            "extracted_amounts": []
+        }
+    ],
+    "session_isolation_passed": true,
+    "cleanup_passed": true,
+    "storage_type": "Temporary in-memory storage",
+    "test_data_type": "Synthetic development queries",
+    "persistent_customer_memory": false
+}

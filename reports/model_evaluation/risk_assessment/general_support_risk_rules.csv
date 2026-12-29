@@ -1,0 +1,14 @@
+﻿risk_level,condition,source
+High,Credible account takeover attempt,Prototype operational rule
+High,Suspected credential compromise,Prototype operational rule
+High,Active phishing or SIM swap incident,Prototype operational rule
+Medium,Account restriction,Prototype operational rule
+Medium,Account freeze,Prototype operational rule
+Medium,Unresolved payment dispute,Prototype operational rule
+Medium,Loan repayment difficulty,Prototype operational rule
+Medium,Unresolved account access problem,Prototype operational rule
+Low,General loan eligibility inquiry,Prototype operational rule
+Low,Interest rate inquiry,Prototype operational rule
+Low,KYC document inquiry,Prototype operational rule
+Low,Routine KYC update inquiry,Prototype operational rule
+Low,General account information inquiry,Prototype operational rule

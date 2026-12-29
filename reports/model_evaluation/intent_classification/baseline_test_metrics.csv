@@ -1,0 +1,9 @@
+﻿Metric,Score
+Accuracy,0.7857142857142857
+Balanced Accuracy,0.8035714285714286
+Macro Precision,0.7291666666666666
+Macro Recall,0.8035714285714286
+Macro F1,0.7476190476190477
+Weighted F1,0.7860544217687074
+Template-Balanced Accuracy,0.7
+Template-Balanced Macro F1,0.6642857142857143

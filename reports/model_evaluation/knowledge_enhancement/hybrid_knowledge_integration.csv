@@ -1,0 +1,13 @@
+﻿query,sub_intent,knowledge_route,policy_categories,expected_sources,risk_level,urgency,retrieved_policy_count,evidence_status,retrieval_time_ms,automatic_action,requires_human_review
+My ATM card is stolen,stolen_atm_card,Security Action,['Fraud/Unauthorized'],['fraud_handling_policy.txt'],High,Immediate,3,Policy candidates retrieved,191.63,False,True
+Someone is trying to access my account,suspected_account_takeover,Security Action,['Fraud/Unauthorized'],['fraud_handling_policy.txt'],High,Immediate,3,Policy candidates retrieved,59.57,False,True
+Someone withdrew 13000 rupees without my permission,unauthorized_transaction,Security Action,['Fraud/Unauthorized'],['fraud_handling_policy.txt'],High,Immediate,3,Policy candidates retrieved,28.14,False,True
+What is the minimum CIBIL score for a personal loan?,,Policy RAG,['Loan'],['loan_processing_policy.txt'],Not assessed,Not assessed,3,Policy candidates retrieved,27.36,False,True
+What documents are required for KYC?,,Policy RAG,['KYC'],['kyc_policy.txt'],Not assessed,Not assessed,3,Policy candidates retrieved,29.24,False,True
+What is the refund timeline for failed UPI payments?,failed_upi_transaction,Policy RAG,['Refund/Dispute'],['refund_dispute_policy.txt'],Medium,Prompt,3,Policy candidates retrieved,31.45,False,True
+How long does a fraud investigation take?,,Policy RAG,['Fraud/Unauthorized'],['fraud_handling_policy.txt'],Not assessed,Not assessed,3,Policy candidates retrieved,29.64,False,True
+How can I apply for a new ATM card?,new_atm_card_application,Action Knowledge,[],[],Low,Routine,0,Draft action guidance only,20.42,False,True
+How can I change my registered mobile number?,registered_mobile_number_update,Action Knowledge,[],[],Medium,Routine,0,Draft action guidance only,19.77,False,True
+Why was my loan application rejected?,loan_rejection,Existing RAG,['Loan'],['loan_processing_policy.txt'],Not assessed,Not assessed,3,Policy candidates retrieved,37.42,False,True
+I need another bank card,,Clarification,[],[],Not assessed,Not assessed,0,No policy evidence retrieved,13.84,False,True
+What is the weather today?,,Clarification,[],[],Not assessed,Not assessed,0,No policy evidence retrieved,14.38,False,True

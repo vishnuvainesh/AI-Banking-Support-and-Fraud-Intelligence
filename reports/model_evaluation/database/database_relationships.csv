@@ -1,0 +1,6 @@
+﻿parent_table,child_table,foreign_key,relationship
+chat_sessions,chat_interactions,session_id,One-to-Many
+chat_interactions,fraud_assessments,interaction_id,One-to-Zero-or-One
+chat_interactions,recommended_actions,interaction_id,One-to-Many
+chat_interactions,retrieved_sources,interaction_id,One-to-Many
+chat_interactions,feedback,interaction_id,One-to-Many

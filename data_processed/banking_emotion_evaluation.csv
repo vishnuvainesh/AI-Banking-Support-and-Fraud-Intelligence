@@ -1,0 +1,31 @@
+﻿query_text,expected_emotion,source
+How do I update my registered mobile number?,Neutral,Synthetic evaluation example
+I am not sure which account type I should select.,Confused,Synthetic evaluation example
+I am disappointed that the banking app keeps crashing.,Frustrated,Synthetic evaluation example
+I am confused about the difference between NEFT and RTGS.,Confused,Synthetic evaluation example
+I am nervous because I cannot access my money.,Anxious,Synthetic evaluation example
+I am afraid my banking credentials have been stolen.,Anxious,Synthetic evaluation example
+What are the charges for an international transfer?,Neutral,Synthetic evaluation example
+What is the minimum balance for a savings account?,Neutral,Synthetic evaluation example
+I don't understand why my available balance is different.,Confused,Synthetic evaluation example
+I am furious that you charged me without permission!,Angry,Synthetic evaluation example
+I am outraged that my complaint was ignored.,Angry,Synthetic evaluation example
+I don't understand what this transaction status means.,Confused,Synthetic evaluation example
+I am angry because you blocked my card for no reason.,Angry,Synthetic evaluation example
+I am confused about the documents required for KYC.,Confused,Synthetic evaluation example
+I am panicking because my account balance suddenly dropped.,Anxious,Synthetic evaluation example
+I am frustrated that my loan application keeps getting delayed.,Frustrated,Synthetic evaluation example
+This is unacceptable! Return my money immediately.,Angry,Synthetic evaluation example
+I am extremely angry about these hidden bank charges.,Angry,Synthetic evaluation example
+How can I download my bank statement?,Neutral,Synthetic evaluation example
+Your bank has made another mistake and I am furious.,Angry,Synthetic evaluation example
+I have contacted support five times and nothing has changed.,Frustrated,Synthetic evaluation example
+What documents are required for a personal loan?,Neutral,Synthetic evaluation example
+I am tired of trying to complete my KYC again and again.,Frustrated,Synthetic evaluation example
+How can I open a fixed deposit account?,Neutral,Synthetic evaluation example
+I am fed up with waiting for my refund.,Frustrated,Synthetic evaluation example
+I am worried about the unknown transaction in my account.,Anxious,Synthetic evaluation example
+I am really worried about missing my loan payment.,Anxious,Synthetic evaluation example
+I cannot understand how my loan interest is calculated.,Confused,Synthetic evaluation example
+This repeated login problem is really frustrating.,Frustrated,Synthetic evaluation example
+I am scared someone might steal my savings.,Anxious,Synthetic evaluation example

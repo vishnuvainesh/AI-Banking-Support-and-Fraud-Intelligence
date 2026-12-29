@@ -1,0 +1,32 @@
+{
+    "module": "BankingRiskAssessor",
+    "version": "1.0",
+    "assessment_type": "Policy-based risk assessment with optional ML transaction fraud prediction",
+    "functional_tests": 12,
+    "passed_tests": 12,
+    "failed_tests": 0,
+    "functional_pass_rate": 1.0,
+    "class_method_checks": {
+        "assess_query": true,
+        "recommend_actions": true,
+        "predict_transaction": true,
+        "assess": true
+    },
+    "input_validation_tests": 8,
+    "input_validation_passed": 8,
+    "average_assessment_time_ms": 6.4927,
+    "module_initialization_seconds": 0.06517600012011826,
+    "functional_integration_passed": true,
+    "transaction_analysis_optional": true,
+    "automatic_banking_operations": false,
+    "production_ready": false,
+    "evaluation_type": "Predefined functional testing",
+    "limitations": [
+        "Synthetic banking datasets and policies",
+        "Rule-based query interpretation",
+        "Limited contextual and negation understanding",
+        "Fraud model scores are not calibrated",
+        "No independent external validation",
+        "Human review required for banking decisions"
+    ]
+}

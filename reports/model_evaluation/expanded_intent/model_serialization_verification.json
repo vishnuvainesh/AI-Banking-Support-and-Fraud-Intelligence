@@ -1,0 +1,10 @@
+{
+    "classifier_saved": true,
+    "classifier_reloaded": true,
+    "embedding_model_saved": true,
+    "embedding_model_reloaded": true,
+    "embedding_consistency": true,
+    "prediction_consistency": true,
+    "test_predictions_verified": 14,
+    "all_checks_passed": true
+}

@@ -1,0 +1,264 @@
+{
+    "database_engine": "SQLite",
+    "source": "D:\\Project5_GUVI\\reports\\model_evaluation\\integrated_chatbot\\chatbot_module_runtime_tests.json",
+    "actual_saved_chatbot_outputs_used": true,
+    "fresh_chatbot_inference_performed": false,
+    "models_reloaded": false,
+    "passed_tests": 7,
+    "total_tests": 7,
+    "database_integrity": "ok",
+    "foreign_key_violations": 0,
+    "test_data_removed": true,
+    "integration_verified": true,
+    "statistics": {
+        "total_sessions": 1,
+        "active_sessions": 1,
+        "closed_sessions": 0,
+        "total_interactions": 7,
+        "high_risk_interactions": 1,
+        "medium_risk_interactions": 5,
+        "low_risk_interactions": 1,
+        "fallback_interactions": 2,
+        "average_response_time_seconds": 0.604,
+        "total_transactions_assessed": 2,
+        "flagged_transactions": 1,
+        "not_flagged_transactions": 1,
+        "model_rule_disagreements": 0,
+        "total_feedback": 0,
+        "average_rating": null,
+        "fallback_rate_percent": 28.57,
+        "transaction_flag_rate_percent": 50.0,
+        "intent_distribution": [
+            {
+                "category": "Fraud/Unauthorized",
+                "count": 5
+            },
+            {
+                "category": "Account Access",
+                "count": 1
+            },
+            {
+                "category": "Loan",
+                "count": 1
+            }
+        ],
+        "risk_distribution": [
+            {
+                "category": "High",
+                "count": 1
+            },
+            {
+                "category": "Low",
+                "count": 1
+            },
+            {
+                "category": "Medium",
+                "count": 5
+            }
+        ],
+        "emotion_distribution": [
+            {
+                "category": "Neutral",
+                "count": 7
+            }
+        ],
+        "response_type_distribution": [
+            {
+                "category": "Direct policy evidence",
+                "count": 2
+            },
+            {
+                "category": "Model-based transaction assessment",
+                "count": 2
+            },
+            {
+                "category": "Controlled fallback",
+                "count": 1
+            },
+            {
+                "category": "Structured LLM-generated response",
+                "count": 1
+            },
+            {
+                "category": "Transaction information required",
+                "count": 1
+            }
+        ],
+        "daily_interactions": [
+            {
+                "date": "2026-12-28",
+                "count": 7
+            }
+        ]
+    },
+    "results": [
+        {
+            "test_name": "Fraud policy response",
+            "interaction_id": 12,
+            "predicted_intent": "Fraud/Unauthorized",
+            "risk_level": "Medium",
+            "response_type": "Direct policy evidence",
+            "fraud_assessment_saved": false,
+            "checks": {
+                "interaction_saved": true,
+                "query_preserved": true,
+                "response_preserved": true,
+                "intent_preserved": true,
+                "risk_preserved": true,
+                "emotion_preserved": true,
+                "customer_actions_preserved": true,
+                "staff_actions_preserved": true,
+                "citations_preserved": true,
+                "retrieved_sources_preserved": true,
+                "automatic_actions_disabled": true,
+                "human_review_required": true,
+                "transaction_preserved": true
+            },
+            "passed": true
+        },
+        {
+            "test_name": "Loan policy response",
+            "interaction_id": 13,
+            "predicted_intent": "Loan",
+            "risk_level": "Low",
+            "response_type": "Direct policy evidence",
+            "fraud_assessment_saved": false,
+            "checks": {
+                "interaction_saved": true,
+                "query_preserved": true,
+                "response_preserved": true,
+                "intent_preserved": true,
+                "risk_preserved": true,
+                "emotion_preserved": true,
+                "customer_actions_preserved": true,
+                "staff_actions_preserved": true,
+                "citations_preserved": true,
+                "retrieved_sources_preserved": true,
+                "automatic_actions_disabled": true,
+                "human_review_required": true,
+                "transaction_preserved": true
+            },
+            "passed": true
+        },
+        {
+            "test_name": "Structured LLM response",
+            "interaction_id": 14,
+            "predicted_intent": "Fraud/Unauthorized",
+            "risk_level": "Medium",
+            "response_type": "Structured LLM-generated response",
+            "fraud_assessment_saved": false,
+            "checks": {
+                "interaction_saved": true,
+                "query_preserved": true,
+                "response_preserved": true,
+                "intent_preserved": true,
+                "risk_preserved": true,
+                "emotion_preserved": true,
+                "customer_actions_preserved": true,
+                "staff_actions_preserved": true,
+                "citations_preserved": true,
+                "retrieved_sources_preserved": true,
+                "automatic_actions_disabled": true,
+                "human_review_required": true,
+                "transaction_preserved": true
+            },
+            "passed": true
+        },
+        {
+            "test_name": "Account access fallback",
+            "interaction_id": 15,
+            "predicted_intent": "Account Access",
+            "risk_level": "Medium",
+            "response_type": "Controlled fallback",
+            "fraud_assessment_saved": false,
+            "checks": {
+                "interaction_saved": true,
+                "query_preserved": true,
+                "response_preserved": true,
+                "intent_preserved": true,
+                "risk_preserved": true,
+                "emotion_preserved": true,
+                "customer_actions_preserved": true,
+                "staff_actions_preserved": true,
+                "citations_preserved": true,
+                "retrieved_sources_preserved": true,
+                "automatic_actions_disabled": true,
+                "human_review_required": true,
+                "transaction_preserved": true
+            },
+            "passed": true
+        },
+        {
+            "test_name": "Missing transaction information",
+            "interaction_id": 16,
+            "predicted_intent": "Fraud/Unauthorized",
+            "risk_level": "Medium",
+            "response_type": "Transaction information required",
+            "fraud_assessment_saved": false,
+            "checks": {
+                "interaction_saved": true,
+                "query_preserved": true,
+                "response_preserved": true,
+                "intent_preserved": true,
+                "risk_preserved": true,
+                "emotion_preserved": true,
+                "customer_actions_preserved": true,
+                "staff_actions_preserved": true,
+                "citations_preserved": true,
+                "retrieved_sources_preserved": true,
+                "automatic_actions_disabled": true,
+                "human_review_required": true,
+                "transaction_preserved": true
+            },
+            "passed": true
+        },
+        {
+            "test_name": "Suspicious transaction assessment",
+            "interaction_id": 17,
+            "predicted_intent": "Fraud/Unauthorized",
+            "risk_level": "High",
+            "response_type": "Model-based transaction assessment",
+            "fraud_assessment_saved": true,
+            "checks": {
+                "interaction_saved": true,
+                "query_preserved": true,
+                "response_preserved": true,
+                "intent_preserved": true,
+                "risk_preserved": true,
+                "emotion_preserved": true,
+                "customer_actions_preserved": true,
+                "staff_actions_preserved": true,
+                "citations_preserved": true,
+                "retrieved_sources_preserved": true,
+                "automatic_actions_disabled": true,
+                "human_review_required": true,
+                "transaction_preserved": true
+            },
+            "passed": true
+        },
+        {
+            "test_name": "Transaction not flagged",
+            "interaction_id": 18,
+            "predicted_intent": "Fraud/Unauthorized",
+            "risk_level": "Medium",
+            "response_type": "Model-based transaction assessment",
+            "fraud_assessment_saved": true,
+            "checks": {
+                "interaction_saved": true,
+                "query_preserved": true,
+                "response_preserved": true,
+                "intent_preserved": true,
+                "risk_preserved": true,
+                "emotion_preserved": true,
+                "customer_actions_preserved": true,
+                "staff_actions_preserved": true,
+                "citations_preserved": true,
+                "retrieved_sources_preserved": true,
+                "automatic_actions_disabled": true,
+                "human_review_required": true,
+                "transaction_preserved": true
+            },
+            "passed": true
+        }
+    ]
+}

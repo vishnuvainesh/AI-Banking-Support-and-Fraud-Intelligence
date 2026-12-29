@@ -1,0 +1,16 @@
+﻿query,expected_sub_intent,predicted_sub_intent,similarity_score,similarity_margin,top_1_correct,top_3_correct,top_3_predictions
+Somebody stole my debit card,stolen_atm_card,stolen_atm_card,0.7568,0.0263,True,True,stolen_atm_card | lost_atm_card | atm_card_replacement
+I misplaced my bank card yesterday,lost_atm_card,lost_atm_card,0.8457,0.1695,True,True,lost_atm_card | stolen_atm_card | atm_card_replacement
+I think someone is logging into my bank account,suspected_account_takeover,suspected_account_takeover,0.7297,0.116,True,True,suspected_account_takeover | stolen_atm_card | phishing_attempt
+I got a fake message asking me to click a bank link,phishing_attempt,phishing_attempt,0.8015,0.3024,True,True,phishing_attempt | suspected_account_takeover | unrecognized_debit_alert
+How do I request my first debit card,new_atm_card_application,new_atm_card_application,0.662,0.0338,True,True,new_atm_card_application | lost_atm_card | atm_card_replacement
+My ATM card is broken and needs replacing,atm_card_replacement,new_atm_card_application,0.7714,0.0392,False,True,new_atm_card_application | atm_card_replacement | stolen_atm_card
+How to change mobile no linked to my account,registered_mobile_number_update,registered_mobile_number_update,0.7112,0.1386,True,True,registered_mobile_number_update | kyc_mobile_number_update | aadhaar_name_mismatch
+I cannot remember my online banking password,banking_password_recovery,banking_password_recovery,0.8222,0.1098,True,True,banking_password_recovery | atm_pin_recovery | net_banking_login_failure
+The cash machine deducted money but gave me no cash,atm_cash_not_received,atm_cash_not_received,0.738,0.2179,True,True,atm_cash_not_received | unrecognized_debit_alert | lost_atm_card
+Money deducted but my UPI payment was unsuccessful,failed_upi_transaction,failed_upi_transaction,0.9335,0.2998,True,True,failed_upi_transaction | unauthorized_upi_transfer | duplicate_emi_deduction
+Someone withdrew 13000 rupees without my permission,unauthorized_atm_withdrawal,unknown_merchant_charge,0.5536,0.0142,False,False,unknown_merchant_charge | unauthorized_upi_transfer | unauthorized_transaction
+Why did the bank reject my loan request,loan_rejection,loan_rejection,0.8915,0.2966,True,True,loan_rejection | business_loan_delay | loan_disbursement_delay
+My video verification link is not working,video_kyc_failure,video_kyc_failure,0.7197,0.3737,True,True,video_kyc_failure | pan_verification_failure | phishing_attempt
+My employer sent my salary but it has not arrived,salary_credit_delay,salary_credit_delay,0.6,0.0679,True,True,salary_credit_delay | loan_disbursement_delay | fixed_deposit_credit_delay
+I have been charged twice for the same purchase,duplicate_transaction,duplicate_transaction,0.6177,0.0863,True,True,duplicate_transaction | duplicate_emi_deduction | unknown_merchant_charge

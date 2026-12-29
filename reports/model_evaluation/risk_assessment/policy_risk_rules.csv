@@ -1,0 +1,13 @@
+﻿risk_level,priority,condition,handling,policy_reference
+High,3,Fraudulent transaction above 50000 INR,Immediate escalation,Fraud Handling Policy §5
+High,3,Multiple fraudulent transactions,Immediate escalation,Fraud Handling Policy §5
+High,3,Suspected SIM swap,Immediate escalation,Fraud Handling Policy §5
+High,3,Suspected phishing,Immediate escalation,Fraud Handling Policy §5
+High,3,Cross-border fraudulent transaction,Immediate escalation,Fraud Handling Policy §5
+High,3,Account takeover attempt,Immediate escalation,Fraud Handling Policy §5
+Medium,2,Fraud-related transaction from 10000 to 50000 INR,Senior agent review,Fraud Handling Policy §5
+Medium,2,Single unauthorized recurring charge,Senior agent review,Fraud Handling Policy §5
+Medium,2,Merchant dispute,Senior agent review,Fraud Handling Policy §5
+Low,1,Fraud-related transaction below 10000 INR,Standard agent handling,Fraud Handling Policy §5
+Low,1,Suspected duplicate charge,Standard agent handling,Fraud Handling Policy §5
+Low,1,Subscription dispute,Standard agent handling,Fraud Handling Policy §5

@@ -1,0 +1,12 @@
+{
+    "total_qa_questions": 20,
+    "evaluable_questions": 16,
+    "excluded_questions": 4,
+    "reference_coverage": 0.8,
+    "hit_rate_at_1": 0.6875,
+    "hit_rate_at_3": 0.875,
+    "precision_at_3": 0.29166666666666663,
+    "recall_at_3": 0.8125,
+    "mrr_at_3": 0.7708333333333333,
+    "average_retrieval_time_ms": 38.345625
+}

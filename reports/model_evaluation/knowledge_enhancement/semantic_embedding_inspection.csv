@@ -1,0 +1,23 @@
+﻿query,rank,knowledge_id,parent_chunk_id,category,section,subsection,similarity_score,content
+What is the minimum age for a bank loan?,1,POLICY_0068,CHUNK_0019,Loan,2. ELIGIBILITY CRITERIA,2.1,0.667,"Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)"
+What is the minimum age for a bank loan?,2,POLICY_0071,CHUNK_0019,Loan,2. ELIGIBILITY CRITERIA,2.4,0.526,Employment stability: Minimum 2 years with current employer (salaried)
+What is the minimum age for a bank loan?,3,POLICY_0069,CHUNK_0019,Loan,2. ELIGIBILITY CRITERIA,2.2,0.5149,"Minimum CIBIL Score:
+  - Home Loan: 700
+  - Personal Loan: 720
+  - Car Loan: 680
+  - Business Loan: 700"
+How frequently must high-risk customers renew KYC?,1,POLICY_0040,CHUNK_0013,KYC,4. PERIODIC KYC REVIEW,4.1,0.6711,High Risk customers: Every 2 years
+How frequently must high-risk customers renew KYC?,2,POLICY_0042,CHUNK_0013,KYC,4. PERIODIC KYC REVIEW,4.3,0.6438,Low Risk customers: Every 10 years
+How frequently must high-risk customers renew KYC?,3,POLICY_0041,CHUNK_0013,KYC,4. PERIODIC KYC REVIEW,4.2,0.6196,Medium Risk customers: Every 8 years
+What is the reversal period for a failed IMPS payment?,1,POLICY_0100,CHUNK_0028,Refund/Dispute,2. AUTO-REVERSAL TIMELINES (RBI Mandate),2.2,0.6319,IMPS failed transactions: Auto-reversal within T+1 business day
+What is the reversal period for a failed IMPS payment?,2,POLICY_0014,CHUNK_0004,Fraud/Unauthorized,4. BANK RESPONSE SLA,4.5,0.5233,Final Resolution: Refund or rejection notice within 45 working days.
+What is the reversal period for a failed IMPS payment?,3,POLICY_0101,CHUNK_0028,Refund/Dispute,2. AUTO-REVERSAL TIMELINES (RBI Mandate),2.3,0.5215,NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day
+How much can I borrow for overseas education?,1,POLICY_0084,CHUNK_0023,Loan,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.4,0.391,Education Loan: 8.5% – 12% p.a.
+How much can I borrow for overseas education?,2,POLICY_0066,CHUNK_0018,Loan,1. LOAN PRODUCT CATEGORIES,1.4,0.3561,"Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study"
+How much can I borrow for overseas education?,3,POLICY_0082,CHUNK_0023,Loan,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.2,0.2811,Personal Loan: 10.5% – 18% p.a. (based on credit profile)
+How long does an unauthorized transaction investigation take?,1,POLICY_0013,CHUNK_0004,Fraud/Unauthorized,4. BANK RESPONSE SLA,4.4,0.5903,Investigation completion: 30-45 working days.
+How long does an unauthorized transaction investigation take?,2,POLICY_0014,CHUNK_0004,Fraud/Unauthorized,4. BANK RESPONSE SLA,4.5,0.4702,Final Resolution: Refund or rejection notice within 45 working days.
+How long does an unauthorized transaction investigation take?,3,POLICY_0012,CHUNK_0004,Fraud/Unauthorized,4. BANK RESPONSE SLA,4.3,0.4669,Provisional Credit: Within 10 working days for CNP fraud.
+Can I repay a floating-rate loan early without charges?,1,POLICY_0091,CHUNK_0025,Loan,7. FORECLOSURE & PART-PREPAYMENT,7.1,0.2837,Floating rate loans: No foreclosure charges (as per RBI directive).
+Can I repay a floating-rate loan early without charges?,2,POLICY_0094,CHUNK_0025,Loan,7. FORECLOSURE & PART-PREPAYMENT,7.4,0.2647,No-dues certificate: Issued within 7 working days of final payment.
+Can I repay a floating-rate loan early without charges?,3,POLICY_0084,CHUNK_0023,Loan,"5. INTEREST RATES (Indicative, subject to RBI policy)",5.4,0.1989,Education Loan: 8.5% – 12% p.a.

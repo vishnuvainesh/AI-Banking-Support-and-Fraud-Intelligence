@@ -1,0 +1,120 @@
+{
+    "checks": {
+        "intent_classification": true,
+        "sentiment_analysis": true,
+        "risk_assessment": true,
+        "urgency_assessment": true,
+        "knowledge_retrieval": true,
+        "response_generation": true,
+        "action_recommendations": true,
+        "optional_transaction_handling": true,
+        "automatic_action_disabled": true,
+        "human_review_enabled": true
+    },
+    "passed_checks": 10,
+    "total_checks": 10,
+    "integration_passed": true,
+    "test_result": {
+        "query": "I am really worried because someone transferred ₹75,000 from my account without my permission.",
+        "predicted_intent": "Fraud/Unauthorized",
+        "knowledge_route": "Fraud/Unauthorized",
+        "emotion": "Anxious",
+        "emotion_score": 0.5774,
+        "risk_level": "High",
+        "urgency": "Immediate",
+        "escalation": "Immediate escalation",
+        "risk_reason": "Reported amount: INR 75,000.00",
+        "response": "Report the suspected unauthorized transaction immediately through verified official banking channels.\n\nAccording to the supplied policy:\n- Customers must report unauthorized transactions within 72 hours through official banking channels. [CHUNK_0003]\n\nI cannot determine your liability or refund eligibility without knowing when the transaction occurred and the circumstances of the incident.\n\nRecommended next steps:\n- Report the suspected unauthorized transaction immediately through verified official banking channels.\n- Request blocking of the affected payment instrument if it may be compromised.\n- Keep transaction details and relevant evidence for the investigation.\n- Never disclose OTP, PIN, CVV or passwords.\n\nNo banking operation has been performed.",
+        "response_type": "Direct policy evidence",
+        "customer_actions": [
+            "Report the suspected unauthorized transaction immediately through verified official banking channels.",
+            "Request blocking of the affected payment instrument if it may be compromised.",
+            "Keep transaction details and relevant evidence for the investigation.",
+            "Never disclose OTP, PIN, CVV or passwords."
+        ],
+        "staff_actions": [
+            "Immediately escalate the case to an authorized specialist.",
+            "Register the reported fraud complaint.",
+            "Review the affected transaction and account security indicators.",
+            "Process blocking requests according to policy.",
+            "Assess dispute and investigation requirements."
+        ],
+        "transaction_analysis": null,
+        "transaction_analysis_status": "Not requested",
+        "cited_sources": [
+            {
+                "chunk_id": "CHUNK_0003",
+                "source": "fraud_handling_policy.txt",
+                "section": "3. CUSTOMER REPORTING PROCESS",
+                "similarity_score": 0.58
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "chunk_id": "CHUNK_0003",
+                "source": "fraud_handling_policy.txt",
+                "section": "3. CUSTOMER REPORTING PROCESS",
+                "similarity_score": 0.58
+            },
+            {
+                "chunk_id": "CHUNK_0005",
+                "source": "fraud_handling_policy.txt",
+                "section": "5. RISK CLASSIFICATION",
+                "similarity_score": 0.5242
+            },
+            {
+                "chunk_id": "CHUNK_0006",
+                "source": "fraud_handling_policy.txt",
+                "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES",
+                "similarity_score": 0.5106
+            }
+        ],
+        "historical_cases": [
+            {
+                "rank": 1,
+                "case_id": "CASE_0002",
+                "source": "01_support_tickets.csv",
+                "categories": [
+                    "Fraud/Unauthorized"
+                ],
+                "historical_query": "I see a transaction of ₹500 I didn't make on 16-Sep-2023",
+                "historical_resolutions": [
+                    "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT131244). Refund initiated within 7-10 working days after investigation."
+                ],
+                "similarity_score": 0.5799,
+                "ticket_count": 1
+            },
+            {
+                "rank": 2,
+                "case_id": "CASE_0015",
+                "source": "01_support_tickets.csv",
+                "categories": [
+                    "Fraud/Unauthorized"
+                ],
+                "historical_query": "My card was charged ₹15,000 by an unknown merchant",
+                "historical_resolutions": [
+                    "Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹15,000 applied. Merchant notified for chargeback."
+                ],
+                "similarity_score": 0.5695,
+                "ticket_count": 1
+            }
+        ],
+        "fallback_used": false,
+        "fallback_reason": null,
+        "validation_passed": true,
+        "component_timings_ms": {
+            "intent_ms": 140.3618,
+            "sentiment_ms": 637.8048,
+            "risk_ms": 0.4163,
+            "retrieval_ms": 105.9596,
+            "response_ms": 3.6707
+        },
+        "total_response_time_seconds": 0.8884,
+        "requires_review": true,
+        "automatic_action": false,
+        "deployment": "Local demonstration prototype"
+    },
+    "model_retraining_performed": false,
+    "independent_accuracy_evaluated": false,
+    "production_ready": false
+}

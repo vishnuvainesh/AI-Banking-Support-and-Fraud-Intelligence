@@ -1,0 +1,627 @@
+[
+    {
+        "interaction_id": 1,
+        "timestamp": "2026-12-28T11:47:20.284027",
+        "result": {
+            "query": "Someone used my debit card without my permission.",
+            "predicted_intent": "Fraud/Unauthorized",
+            "knowledge_route": "Fraud/Unauthorized",
+            "emotion": "Neutral",
+            "emotion_score": 0.9004,
+            "risk_level": "Medium",
+            "urgency": "Immediate",
+            "escalation": "Senior agent review",
+            "risk_reason": "Suspected fraud with insufficient details",
+            "response": "Report the suspected unauthorized transaction immediately through verified official banking channels.\n\nAccording to the supplied policy:\n- Customers must report unauthorized transactions within 72 hours through official banking channels. [CHUNK_0003]\n\nI cannot determine your liability or refund eligibility without knowing when the transaction occurred and the circumstances of the incident.\n\nRecommended next steps:\n- Report the suspected unauthorized transaction immediately through verified official banking channels.\n- Request blocking of the affected payment instrument if it may be compromised.\n- Keep transaction details and relevant evidence for the investigation.\n- Never disclose OTP, PIN, CVV or passwords.\n\nNo banking operation has been performed.",
+            "response_type": "Direct policy evidence",
+            "customer_actions": [
+                "Report the suspected unauthorized transaction immediately through verified official banking channels.",
+                "Request blocking of the affected payment instrument if it may be compromised.",
+                "Keep transaction details and relevant evidence for the investigation.",
+                "Never disclose OTP, PIN, CVV or passwords."
+            ],
+            "staff_actions": [
+                "Route the case for senior agent review.",
+                "Register the reported fraud complaint.",
+                "Review the affected transaction and account security indicators.",
+                "Process blocking requests according to policy.",
+                "Assess dispute and investigation requirements."
+            ],
+            "transaction_analysis": null,
+            "transaction_analysis_status": "Not requested",
+            "cited_sources": [
+                {
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "similarity_score": 0.4495
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "chunk_id": "CHUNK_0006",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES",
+                    "similarity_score": 0.4524
+                },
+                {
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "similarity_score": 0.4495
+                },
+                {
+                    "chunk_id": "CHUNK_0002",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "2. DEFINITIONS",
+                    "similarity_score": 0.4407
+                }
+            ],
+            "historical_cases": [
+                {
+                    "rank": 1,
+                    "case_id": "CASE_0022",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "Someone used my credit card online without my knowledge",
+                    "historical_resolutions": [
+                        "Card-not-present fraud detected. Credit card blocked. Dispute filed. Refund processed in 5-7 days after merchant response."
+                    ],
+                    "similarity_score": 0.7482,
+                    "ticket_count": 5
+                },
+                {
+                    "rank": 2,
+                    "case_id": "CASE_0015",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "My card was charged ₹15,000 by an unknown merchant",
+                    "historical_resolutions": [
+                        "Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹15,000 applied. Merchant notified for chargeback."
+                    ],
+                    "similarity_score": 0.5848,
+                    "ticket_count": 1
+                }
+            ],
+            "fallback_used": false,
+            "fallback_reason": null,
+            "validation_passed": true,
+            "component_timings_ms": {
+                "intent_ms": 103.5834,
+                "sentiment_ms": 93.4382,
+                "risk_ms": 0.5334,
+                "retrieval_ms": 96.9272,
+                "response_ms": 3.2155
+            },
+            "total_response_time_seconds": 0.2977,
+            "requires_review": true,
+            "automatic_action": false,
+            "deployment": "Local demonstration prototype"
+        }
+    },
+    {
+        "interaction_id": 2,
+        "timestamp": "2026-12-28T11:48:06.965767",
+        "result": {
+            "query": "What documents are required for KYC?",
+            "predicted_intent": "KYC",
+            "knowledge_route": "KYC",
+            "emotion": "Neutral",
+            "emotion_score": 0.5145,
+            "risk_level": "Low",
+            "urgency": "Routine",
+            "escalation": "Standard agent handling",
+            "risk_reason": "Routine banking information request",
+            "response": "Based on the supplied demonstration banking policy:\n\nFor KYC, you will need the following documents:\n- Aadhaar (mandatory for resident Indians)\n- Passport\n- Driving Licence\n- Voter's Identity Card\n- NREGA Job Card\n- PAN Card (for financial transactions > ₹50,000)\n- Certificate of Incorporation\n- Memorandum and Articles of Association\n- Board Resolution\n- PAN of entity and all directors/partners\n- Proof of registered office address\n- Photographs for high-value, high-risk customers.\n\nPlease note that the documents required may vary based on the account type and risk level.\n\nPolicy references: [CHUNK_0011], [CHUNK_0012], [CHUNK_0016]",
+            "response_type": "Structured LLM-generated response",
+            "customer_actions": [
+                "Review the applicable KYC document requirements.",
+                "Submit required documents through verified official banking channels.",
+                "Visit an authorized branch if additional verification is required."
+            ],
+            "staff_actions": [
+                "Identify the applicable KYC category.",
+                "Provide the relevant document checklist.",
+                "Review verification and compliance requirements."
+            ],
+            "transaction_analysis": null,
+            "transaction_analysis_status": "Not requested",
+            "cited_sources": [
+                {
+                    "chunk_id": "CHUNK_0011",
+                    "source": "kyc_policy.txt",
+                    "section": "2. CUSTOMER IDENTIFICATION REQUIREMENTS",
+                    "similarity_score": 0.6383
+                },
+                {
+                    "chunk_id": "CHUNK_0012",
+                    "source": "kyc_policy.txt",
+                    "section": "3. KYC CATEGORIES",
+                    "similarity_score": 0.4872
+                },
+                {
+                    "chunk_id": "CHUNK_0016",
+                    "source": "kyc_policy.txt",
+                    "section": "7. CUSTOMER RIGHTS",
+                    "similarity_score": 0.4201
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "chunk_id": "CHUNK_0011",
+                    "source": "kyc_policy.txt",
+                    "section": "2. CUSTOMER IDENTIFICATION REQUIREMENTS",
+                    "similarity_score": 0.6383
+                },
+                {
+                    "chunk_id": "CHUNK_0012",
+                    "source": "kyc_policy.txt",
+                    "section": "3. KYC CATEGORIES",
+                    "similarity_score": 0.4872
+                },
+                {
+                    "chunk_id": "CHUNK_0016",
+                    "source": "kyc_policy.txt",
+                    "section": "7. CUSTOMER RIGHTS",
+                    "similarity_score": 0.4201
+                }
+            ],
+            "historical_cases": [
+                {
+                    "rank": 1,
+                    "case_id": "CASE_0047",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "KYC"
+                    ],
+                    "historical_query": "My account is frozen because of KYC but I submitted documents",
+                    "historical_resolutions": [
+                        "Documents received but not yet verified. Account unfreezing expected within 48 hours. Customer to re-submit Aadhaar and PAN via net banking portal."
+                    ],
+                    "similarity_score": 0.4215,
+                    "ticket_count": 5
+                },
+                {
+                    "rank": 2,
+                    "case_id": "CASE_0056",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "KYC"
+                    ],
+                    "historical_query": "I need to update my mobile number for KYC",
+                    "historical_resolutions": [
+                        "Mobile number update request received. OTP sent to old number for confirmation. If old number unavailable, branch visit with ID proof required."
+                    ],
+                    "similarity_score": 0.4204,
+                    "ticket_count": 5
+                }
+            ],
+            "fallback_used": false,
+            "fallback_reason": null,
+            "validation_passed": true,
+            "component_timings_ms": {
+                "intent_ms": 96.0759,
+                "sentiment_ms": 165.4297,
+                "risk_ms": 0.2403,
+                "retrieval_ms": 101.0717,
+                "response_ms": 3150.3002
+            },
+            "total_response_time_seconds": 3.5132,
+            "requires_review": true,
+            "automatic_action": false,
+            "deployment": "Local demonstration prototype"
+        }
+    },
+    {
+        "interaction_id": 3,
+        "timestamp": "2026-12-28T11:48:14.279623",
+        "result": {
+            "query": "I forgot my internet banking password.",
+            "predicted_intent": "Account Access",
+            "knowledge_route": "Account Access",
+            "emotion": "Neutral",
+            "emotion_score": 0.4138,
+            "risk_level": "Medium",
+            "urgency": "Priority",
+            "escalation": "Senior agent review",
+            "risk_reason": "Insufficient information; review required",
+            "response": "A dedicated account access policy is not available in my knowledge base. I cannot access or verify your account.\n\nRecommended next steps:\n- Use the official banking application or website for account access and recovery.\n- Contact verified customer support if the problem remains unresolved.\n- Do not share passwords or verification codes.\n\nThese are recommendations only. No banking operation has been performed.",
+            "response_type": "Controlled fallback",
+            "customer_actions": [
+                "Use the official banking application or website for account access and recovery.",
+                "Contact verified customer support if the problem remains unresolved.",
+                "Do not share passwords or verification codes."
+            ],
+            "staff_actions": [
+                "Route the case for senior agent review.",
+                "Verify customer identity through approved procedures.",
+                "Investigate the reported account access issue.",
+                "Refer the customer to authorized recovery procedures."
+            ],
+            "transaction_analysis": null,
+            "transaction_analysis_status": "Not requested",
+            "cited_sources": [],
+            "retrieved_sources": [],
+            "historical_cases": [
+                {
+                    "rank": 1,
+                    "case_id": "CASE_0059",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Account Access"
+                    ],
+                    "historical_query": "I forgot my ATM PIN and can't reset it online",
+                    "historical_resolutions": [
+                        "ATM PIN reset link sent to registered email. Alternatively, regenerate PIN via IVR by pressing *2 after balance enquiry."
+                    ],
+                    "similarity_score": 0.6658,
+                    "ticket_count": 5
+                },
+                {
+                    "rank": 2,
+                    "case_id": "CASE_0057",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Account Access"
+                    ],
+                    "historical_query": "I'm unable to login to my net banking account",
+                    "historical_resolutions": [
+                        "Net banking access suspended after 3 failed login attempts. Account unlocked. New IPIN to be generated via ATM or branch."
+                    ],
+                    "similarity_score": 0.5836,
+                    "ticket_count": 5
+                }
+            ],
+            "fallback_used": true,
+            "fallback_reason": "No dedicated policy evidence",
+            "validation_passed": false,
+            "component_timings_ms": {
+                "intent_ms": 101.7143,
+                "sentiment_ms": 89.8808,
+                "risk_ms": 4.0252,
+                "retrieval_ms": 90.1936,
+                "response_ms": 0.0322
+            },
+            "total_response_time_seconds": 0.2859,
+            "requires_review": true,
+            "automatic_action": false,
+            "deployment": "Local demonstration prototype"
+        }
+    },
+    {
+        "interaction_id": 4,
+        "timestamp": "2026-12-28T11:49:55.294347",
+        "result": {
+            "query": "Please check whether this transaction is suspicious.",
+            "predicted_intent": "Fraud/Unauthorized",
+            "knowledge_route": "Fraud/Unauthorized",
+            "emotion": "Neutral",
+            "emotion_score": 0.8513,
+            "risk_level": "Medium",
+            "urgency": "Priority",
+            "escalation": "Senior agent review",
+            "risk_reason": "Insufficient information; review required",
+            "response": "Based on the supplied demonstration banking policy:\n\nThe transaction amount is ₹50,000, which falls under the 'High Risk' category. Immediate escalation is required.\n\nPolicy references: [CHUNK_0005], [CHUNK_0003]",
+            "response_type": "Structured LLM-generated response",
+            "customer_actions": [
+                "Provide additional non-sensitive details about the banking issue.",
+                "Contact verified official banking support if further assistance is required."
+            ],
+            "staff_actions": [
+                "Route the case for senior agent review.",
+                "Clarify the customer's request.",
+                "Identify the applicable banking policy.",
+                "Route the request to the appropriate department."
+            ],
+            "transaction_analysis": null,
+            "transaction_analysis_status": "Not requested",
+            "cited_sources": [
+                {
+                    "chunk_id": "CHUNK_0005",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "5. RISK CLASSIFICATION",
+                    "similarity_score": 0.4212
+                },
+                {
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "similarity_score": 0.4041
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "chunk_id": "CHUNK_0005",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "5. RISK CLASSIFICATION",
+                    "similarity_score": 0.4212
+                },
+                {
+                    "chunk_id": "CHUNK_0006",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES",
+                    "similarity_score": 0.4065
+                },
+                {
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "similarity_score": 0.4041
+                }
+            ],
+            "historical_cases": [
+                {
+                    "rank": 1,
+                    "case_id": "CASE_0002",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "I see a transaction of ₹500 I didn't make on 16-Sep-2023",
+                    "historical_resolutions": [
+                        "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT131244). Refund initiated within 7-10 working days after investigation."
+                    ],
+                    "similarity_score": 0.6029,
+                    "ticket_count": 1
+                },
+                {
+                    "rank": 2,
+                    "case_id": "CASE_0001",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "I see a transaction of ₹999 I didn't make on 25-Apr-2023",
+                    "historical_resolutions": [
+                        "Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT126225). Refund initiated within 7-10 working days after investigation."
+                    ],
+                    "similarity_score": 0.5993,
+                    "ticket_count": 1
+                }
+            ],
+            "fallback_used": false,
+            "fallback_reason": null,
+            "validation_passed": true,
+            "component_timings_ms": {
+                "intent_ms": 96.1355,
+                "sentiment_ms": 91.1643,
+                "risk_ms": 0.3606,
+                "retrieval_ms": 95.1853,
+                "response_ms": 1520.0061
+            },
+            "total_response_time_seconds": 1.8029,
+            "requires_review": true,
+            "automatic_action": false,
+            "deployment": "Local demonstration prototype"
+        }
+    },
+    {
+        "interaction_id": 5,
+        "timestamp": "2026-12-28T11:50:46.639633",
+        "result": {
+            "query": "n",
+            "predicted_intent": "Account Access",
+            "knowledge_route": "Account Access",
+            "emotion": "Neutral",
+            "emotion_score": 0.9679,
+            "risk_level": "High",
+            "urgency": "Immediate",
+            "escalation": "Immediate escalation",
+            "risk_reason": "Insufficient information; review required",
+            "response": "A dedicated account access policy is not available in my knowledge base. I cannot access or verify your account.\n\nRecommended next steps:\n- Use the official banking application or website for account access and recovery.\n- Contact verified customer support if the problem remains unresolved.\n- Do not share passwords or verification codes.\n- Verify the transaction through official banking channels. Report it immediately if you do not recognize it.\n\nThese are recommendations only. No banking operation has been performed.",
+            "response_type": "Controlled fallback",
+            "customer_actions": [
+                "Use the official banking application or website for account access and recovery.",
+                "Contact verified customer support if the problem remains unresolved.",
+                "Do not share passwords or verification codes.",
+                "Verify the transaction through official banking channels. Report it immediately if you do not recognize it."
+            ],
+            "staff_actions": [
+                "Immediately refer the flagged transaction for authorized fraud investigation.",
+                "Route the case for senior agent review.",
+                "Verify customer identity through approved procedures.",
+                "Investigate the reported account access issue.",
+                "Refer the customer to authorized recovery procedures."
+            ],
+            "transaction_analysis": {
+                "transaction_features": {
+                    "amount_inr": 75000.0,
+                    "hour_of_day": 4,
+                    "day_of_week": "Sunday"
+                },
+                "fraud_score": 0.999632,
+                "classification_threshold": 0.95,
+                "fraud_prediction": 1,
+                "prediction_label": "Suspected Fraud",
+                "amount_rule_prediction": 1,
+                "model_rule_agreement": true,
+                "inference_time_ms": 134.4571,
+                "model_name": "Gradient Boosting Classifier",
+                "score_calibrated": false,
+                "automatic_action": false
+            },
+            "transaction_analysis_status": "Completed",
+            "cited_sources": [],
+            "retrieved_sources": [],
+            "historical_cases": [
+                {
+                    "rank": 1,
+                    "case_id": "CASE_0057",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Account Access"
+                    ],
+                    "historical_query": "I'm unable to login to my net banking account",
+                    "historical_resolutions": [
+                        "Net banking access suspended after 3 failed login attempts. Account unlocked. New IPIN to be generated via ATM or branch."
+                    ],
+                    "similarity_score": 0.1747,
+                    "ticket_count": 5
+                },
+                {
+                    "rank": 2,
+                    "case_id": "CASE_0065",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Account Access"
+                    ],
+                    "historical_query": "Why was my NEFT transfer delayed?",
+                    "historical_resolutions": [
+                        "NEFT transfer queued in last batch of the day. Amount credited next working day. Customer informed of NEFT cut-off timings."
+                    ],
+                    "similarity_score": 0.1276,
+                    "ticket_count": 5
+                }
+            ],
+            "fallback_used": true,
+            "fallback_reason": "No dedicated policy evidence",
+            "validation_passed": false,
+            "component_timings_ms": {
+                "intent_ms": 117.7172,
+                "sentiment_ms": 78.3404,
+                "risk_ms": 162.4859,
+                "retrieval_ms": 87.829,
+                "response_ms": 0.0258
+            },
+            "total_response_time_seconds": 0.4464,
+            "requires_review": true,
+            "automatic_action": false,
+            "deployment": "Local demonstration prototype"
+        }
+    },
+    {
+        "interaction_id": 6,
+        "timestamp": "2026-12-28T11:51:14.779002",
+        "result": {
+            "query": "Suspected Fraud",
+            "predicted_intent": "Fraud/Unauthorized",
+            "knowledge_route": "Fraud/Unauthorized",
+            "emotion": "Neutral",
+            "emotion_score": 0.9509,
+            "risk_level": "High",
+            "urgency": "Immediate",
+            "escalation": "Immediate escalation",
+            "risk_reason": "Insufficient information; review required",
+            "response": "Based on the supplied demonstration banking policy:\n\nSuspected Fraud: Please report any unauthorized transactions within 72 hours. You can do this by calling the toll-free helpline, using the mobile banking application, visiting the nearest branch, or writing a complaint to the nodal officer. If you report within 3 working days, you will not be held liable for any unauthorized transactions. For delays of 4-7 days, your liability will be limited to ₹10,000. Beyond 7 days, your liability will be based on the transaction amount, subject to investigation.\n\nPolicy references: [CHUNK_0003], [CHUNK_0005], [CHUNK_0002]",
+            "response_type": "Structured LLM-generated response",
+            "customer_actions": [
+                "Provide additional non-sensitive details about the banking issue.",
+                "Contact verified official banking support if further assistance is required.",
+                "Verify the transaction through official banking channels. Report it immediately if you do not recognize it."
+            ],
+            "staff_actions": [
+                "Immediately refer the flagged transaction for authorized fraud investigation.",
+                "Route the case for senior agent review.",
+                "Clarify the customer's request.",
+                "Identify the applicable banking policy.",
+                "Route the request to the appropriate department."
+            ],
+            "transaction_analysis": {
+                "transaction_features": {
+                    "amount_inr": 41478.01,
+                    "hour_of_day": 2,
+                    "day_of_week": "Sunday"
+                },
+                "fraud_score": 0.999939,
+                "classification_threshold": 0.95,
+                "fraud_prediction": 1,
+                "prediction_label": "Suspected Fraud",
+                "amount_rule_prediction": 1,
+                "model_rule_agreement": true,
+                "inference_time_ms": 14.9421,
+                "model_name": "Gradient Boosting Classifier",
+                "score_calibrated": false,
+                "automatic_action": false
+            },
+            "transaction_analysis_status": "Completed",
+            "cited_sources": [
+                {
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "similarity_score": 0.5013
+                },
+                {
+                    "chunk_id": "CHUNK_0005",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "5. RISK CLASSIFICATION",
+                    "similarity_score": 0.4901
+                },
+                {
+                    "chunk_id": "CHUNK_0002",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "2. DEFINITIONS",
+                    "similarity_score": 0.4802
+                }
+            ],
+            "retrieved_sources": [
+                {
+                    "chunk_id": "CHUNK_0003",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "3. CUSTOMER REPORTING PROCESS",
+                    "similarity_score": 0.5013
+                },
+                {
+                    "chunk_id": "CHUNK_0005",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "5. RISK CLASSIFICATION",
+                    "similarity_score": 0.4901
+                },
+                {
+                    "chunk_id": "CHUNK_0002",
+                    "source": "fraud_handling_policy.txt",
+                    "section": "2. DEFINITIONS",
+                    "similarity_score": 0.4802
+                }
+            ],
+            "historical_cases": [
+                {
+                    "rank": 1,
+                    "case_id": "CASE_0021",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "Multiple small transactions from my account I don't recognize",
+                    "historical_resolutions": [
+                        "Pattern of micro-transactions detected — possible card skimming. Card blocked. New card dispatched. FIR lodged on behalf of customer."
+                    ],
+                    "similarity_score": 0.4377,
+                    "ticket_count": 5
+                },
+                {
+                    "rank": 2,
+                    "case_id": "CASE_0022",
+                    "source": "01_support_tickets.csv",
+                    "categories": [
+                        "Fraud/Unauthorized"
+                    ],
+                    "historical_query": "Someone used my credit card online without my knowledge",
+                    "historical_resolutions": [
+                        "Card-not-present fraud detected. Credit card blocked. Dispute filed. Refund processed in 5-7 days after merchant response."
+                    ],
+                    "similarity_score": 0.4318,
+                    "ticket_count": 5
+                }
+            ],
+            "fallback_used": false,
+            "fallback_reason": null,
+            "validation_passed": true,
+            "component_timings_ms": {
+                "intent_ms": 98.6578,
+                "sentiment_ms": 87.3595,
+                "risk_ms": 15.929,
+                "retrieval_ms": 87.4142,
+                "response_ms": 2759.8113
+            },
+            "total_response_time_seconds": 3.0492,
+            "requires_review": true,
+            "automatic_action": false,
+            "deployment": "Local demonstration prototype"
+        }
+    }
+]

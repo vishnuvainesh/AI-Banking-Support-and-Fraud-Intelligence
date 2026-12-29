@@ -1,0 +1,525 @@
+[
+    {
+        "query": "What is the minimum age for a bank loan?",
+        "retrieved_policies": [
+            {
+                "rank": 1,
+                "vector_id": 42,
+                "knowledge_id": "POLICY_0068",
+                "parent_chunk_id": "CHUNK_0019",
+                "source_chunk_ids": [
+                    "CHUNK_0019"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "2. ELIGIBILITY CRITERIA",
+                "subsection": "2.1",
+                "audience": "Customer-facing",
+                "similarity_score": 0.6669512987136841,
+                "content": "Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)"
+            },
+            {
+                "rank": 2,
+                "vector_id": 45,
+                "knowledge_id": "POLICY_0071",
+                "parent_chunk_id": "CHUNK_0019",
+                "source_chunk_ids": [
+                    "CHUNK_0019"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "2. ELIGIBILITY CRITERIA",
+                "subsection": "2.4",
+                "audience": "Customer-facing",
+                "similarity_score": 0.5260213613510132,
+                "content": "Employment stability: Minimum 2 years with current employer (salaried)"
+            },
+            {
+                "rank": 3,
+                "vector_id": 43,
+                "knowledge_id": "POLICY_0069",
+                "parent_chunk_id": "CHUNK_0019",
+                "source_chunk_ids": [
+                    "CHUNK_0019"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "2. ELIGIBILITY CRITERIA",
+                "subsection": "2.2",
+                "audience": "Customer-facing",
+                "similarity_score": 0.5149192214012146,
+                "content": "Minimum CIBIL Score:\n  - Home Loan: 700\n  - Personal Loan: 720\n  - Car Loan: 680\n  - Business Loan: 700"
+            }
+        ],
+        "retrieved_count": 3,
+        "retrieval_time_ms": 100.7347,
+        "retrieval_method": "Subsection-level FAISS IndexFlatIP",
+        "reranking_applied": false,
+        "automatic_action": false
+    },
+    {
+        "query": "How frequently must high-risk customers renew KYC?",
+        "retrieved_policies": [
+            {
+                "rank": 1,
+                "vector_id": 23,
+                "knowledge_id": "POLICY_0040",
+                "parent_chunk_id": "CHUNK_0013",
+                "source_chunk_ids": [
+                    "CHUNK_0013"
+                ],
+                "source": "kyc_policy.txt",
+                "category": "KYC",
+                "section": "4. PERIODIC KYC REVIEW",
+                "subsection": "4.1",
+                "audience": "Customer-facing",
+                "similarity_score": 0.6710991859436035,
+                "content": "High Risk customers: Every 2 years"
+            },
+            {
+                "rank": 2,
+                "vector_id": 25,
+                "knowledge_id": "POLICY_0042",
+                "parent_chunk_id": "CHUNK_0013",
+                "source_chunk_ids": [
+                    "CHUNK_0013"
+                ],
+                "source": "kyc_policy.txt",
+                "category": "KYC",
+                "section": "4. PERIODIC KYC REVIEW",
+                "subsection": "4.3",
+                "audience": "Customer-facing",
+                "similarity_score": 0.6438425779342651,
+                "content": "Low Risk customers: Every 10 years"
+            },
+            {
+                "rank": 3,
+                "vector_id": 24,
+                "knowledge_id": "POLICY_0041",
+                "parent_chunk_id": "CHUNK_0013",
+                "source_chunk_ids": [
+                    "CHUNK_0013"
+                ],
+                "source": "kyc_policy.txt",
+                "category": "KYC",
+                "section": "4. PERIODIC KYC REVIEW",
+                "subsection": "4.2",
+                "audience": "Customer-facing",
+                "similarity_score": 0.6196472644805908,
+                "content": "Medium Risk customers: Every 8 years"
+            }
+        ],
+        "retrieved_count": 3,
+        "retrieval_time_ms": 89.5312,
+        "retrieval_method": "Subsection-level FAISS IndexFlatIP",
+        "reranking_applied": false,
+        "automatic_action": false
+    },
+    {
+        "query": "What is the reversal period for a failed IMPS payment?",
+        "retrieved_policies": [
+            {
+                "rank": 1,
+                "vector_id": 73,
+                "knowledge_id": "POLICY_0100",
+                "parent_chunk_id": "CHUNK_0028",
+                "source_chunk_ids": [
+                    "CHUNK_0028"
+                ],
+                "source": "refund_dispute_policy.txt",
+                "category": "Refund/Dispute",
+                "section": "2. AUTO-REVERSAL TIMELINES (RBI Mandate)",
+                "subsection": "2.2",
+                "audience": "Customer-facing",
+                "similarity_score": 0.6318536996841431,
+                "content": "IMPS failed transactions: Auto-reversal within T+1 business day"
+            },
+            {
+                "rank": 2,
+                "vector_id": 13,
+                "knowledge_id": "POLICY_0014",
+                "parent_chunk_id": "CHUNK_0004",
+                "source_chunk_ids": [
+                    "CHUNK_0004"
+                ],
+                "source": "fraud_handling_policy.txt",
+                "category": "Fraud/Unauthorized",
+                "section": "4. BANK RESPONSE SLA",
+                "subsection": "4.5",
+                "audience": "Customer-facing",
+                "similarity_score": 0.5232790112495422,
+                "content": "Final Resolution: Refund or rejection notice within 45 working days."
+            },
+            {
+                "rank": 3,
+                "vector_id": 74,
+                "knowledge_id": "POLICY_0101",
+                "parent_chunk_id": "CHUNK_0028",
+                "source_chunk_ids": [
+                    "CHUNK_0028"
+                ],
+                "source": "refund_dispute_policy.txt",
+                "category": "Refund/Dispute",
+                "section": "2. AUTO-REVERSAL TIMELINES (RBI Mandate)",
+                "subsection": "2.3",
+                "audience": "Customer-facing",
+                "similarity_score": 0.5215009450912476,
+                "content": "NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day"
+            }
+        ],
+        "retrieved_count": 3,
+        "retrieval_time_ms": 70.6866,
+        "retrieval_method": "Subsection-level FAISS IndexFlatIP",
+        "reranking_applied": false,
+        "automatic_action": false
+    },
+    {
+        "query": "How much can I borrow for overseas education?",
+        "retrieved_policies": [
+            {
+                "rank": 1,
+                "vector_id": 57,
+                "knowledge_id": "POLICY_0084",
+                "parent_chunk_id": "CHUNK_0023",
+                "source_chunk_ids": [
+                    "CHUNK_0023"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "5. INTEREST RATES (Indicative, subject to RBI policy)",
+                "subsection": "5.4",
+                "audience": "Customer-facing",
+                "similarity_score": 0.3909946084022522,
+                "content": "Education Loan: 8.5% – 12% p.a."
+            },
+            {
+                "rank": 2,
+                "vector_id": 40,
+                "knowledge_id": "POLICY_0066",
+                "parent_chunk_id": "CHUNK_0018",
+                "source_chunk_ids": [
+                    "CHUNK_0018"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "1. LOAN PRODUCT CATEGORIES",
+                "subsection": "1.4",
+                "audience": "Customer-facing",
+                "similarity_score": 0.3561343252658844,
+                "content": "Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study"
+            },
+            {
+                "rank": 3,
+                "vector_id": 55,
+                "knowledge_id": "POLICY_0082",
+                "parent_chunk_id": "CHUNK_0023",
+                "source_chunk_ids": [
+                    "CHUNK_0023"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "5. INTEREST RATES (Indicative, subject to RBI policy)",
+                "subsection": "5.2",
+                "audience": "Customer-facing",
+                "similarity_score": 0.2811395823955536,
+                "content": "Personal Loan: 10.5% – 18% p.a. (based on credit profile)"
+            }
+        ],
+        "retrieved_count": 3,
+        "retrieval_time_ms": 22.5401,
+        "retrieval_method": "Subsection-level FAISS IndexFlatIP",
+        "reranking_applied": false,
+        "automatic_action": false
+    },
+    {
+        "query": "How long does an unauthorized transaction investigation take?",
+        "retrieved_policies": [
+            {
+                "rank": 1,
+                "vector_id": 12,
+                "knowledge_id": "POLICY_0013",
+                "parent_chunk_id": "CHUNK_0004",
+                "source_chunk_ids": [
+                    "CHUNK_0004"
+                ],
+                "source": "fraud_handling_policy.txt",
+                "category": "Fraud/Unauthorized",
+                "section": "4. BANK RESPONSE SLA",
+                "subsection": "4.4",
+                "audience": "Customer-facing",
+                "similarity_score": 0.5902677178382874,
+                "content": "Investigation completion: 30-45 working days."
+            },
+            {
+                "rank": 2,
+                "vector_id": 13,
+                "knowledge_id": "POLICY_0014",
+                "parent_chunk_id": "CHUNK_0004",
+                "source_chunk_ids": [
+                    "CHUNK_0004"
+                ],
+                "source": "fraud_handling_policy.txt",
+                "category": "Fraud/Unauthorized",
+                "section": "4. BANK RESPONSE SLA",
+                "subsection": "4.5",
+                "audience": "Customer-facing",
+                "similarity_score": 0.4702194333076477,
+                "content": "Final Resolution: Refund or rejection notice within 45 working days."
+            },
+            {
+                "rank": 3,
+                "vector_id": 11,
+                "knowledge_id": "POLICY_0012",
+                "parent_chunk_id": "CHUNK_0004",
+                "source_chunk_ids": [
+                    "CHUNK_0004"
+                ],
+                "source": "fraud_handling_policy.txt",
+                "category": "Fraud/Unauthorized",
+                "section": "4. BANK RESPONSE SLA",
+                "subsection": "4.3",
+                "audience": "Customer-facing",
+                "similarity_score": 0.4668640196323395,
+                "content": "Provisional Credit: Within 10 working days for CNP fraud."
+            }
+        ],
+        "retrieved_count": 3,
+        "retrieval_time_ms": 13.2591,
+        "retrieval_method": "Subsection-level FAISS IndexFlatIP",
+        "reranking_applied": false,
+        "automatic_action": false
+    },
+    {
+        "query": "Can I repay a floating-rate loan early without charges?",
+        "retrieved_policies": [
+            {
+                "rank": 1,
+                "vector_id": 64,
+                "knowledge_id": "POLICY_0091",
+                "parent_chunk_id": "CHUNK_0025",
+                "source_chunk_ids": [
+                    "CHUNK_0025"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "7. FORECLOSURE & PART-PREPAYMENT",
+                "subsection": "7.1",
+                "audience": "Customer-facing",
+                "similarity_score": 0.28370803594589233,
+                "content": "Floating rate loans: No foreclosure charges (as per RBI directive)."
+            },
+            {
+                "rank": 2,
+                "vector_id": 67,
+                "knowledge_id": "POLICY_0094",
+                "parent_chunk_id": "CHUNK_0025",
+                "source_chunk_ids": [
+                    "CHUNK_0025"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "7. FORECLOSURE & PART-PREPAYMENT",
+                "subsection": "7.4",
+                "audience": "Customer-facing",
+                "similarity_score": 0.2647327184677124,
+                "content": "No-dues certificate: Issued within 7 working days of final payment."
+            },
+            {
+                "rank": 3,
+                "vector_id": 57,
+                "knowledge_id": "POLICY_0084",
+                "parent_chunk_id": "CHUNK_0023",
+                "source_chunk_ids": [
+                    "CHUNK_0023"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "5. INTEREST RATES (Indicative, subject to RBI policy)",
+                "subsection": "5.4",
+                "audience": "Customer-facing",
+                "similarity_score": 0.19892509281635284,
+                "content": "Education Loan: 8.5% – 12% p.a."
+            }
+        ],
+        "retrieved_count": 3,
+        "retrieval_time_ms": 11.9225,
+        "retrieval_method": "Subsection-level FAISS IndexFlatIP",
+        "reranking_applied": false,
+        "automatic_action": false
+    },
+    {
+        "query": "What is the minimum monthly income required for a loan?",
+        "retrieved_policies": [
+            {
+                "rank": 1,
+                "vector_id": 44,
+                "knowledge_id": "POLICY_0070",
+                "parent_chunk_id": "CHUNK_0019",
+                "source_chunk_ids": [
+                    "CHUNK_0019"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "2. ELIGIBILITY CRITERIA",
+                "subsection": "2.3",
+                "audience": "Customer-facing",
+                "similarity_score": 0.5836565494537354,
+                "content": "Minimum Income:\n  - Salaried: ₹25,000/month net take-home\n  - Self-employed: ₹3L annual net profit (ITR-based)"
+            },
+            {
+                "rank": 2,
+                "vector_id": 43,
+                "knowledge_id": "POLICY_0069",
+                "parent_chunk_id": "CHUNK_0019",
+                "source_chunk_ids": [
+                    "CHUNK_0019"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "2. ELIGIBILITY CRITERIA",
+                "subsection": "2.2",
+                "audience": "Customer-facing",
+                "similarity_score": 0.5186522006988525,
+                "content": "Minimum CIBIL Score:\n  - Home Loan: 700\n  - Personal Loan: 720\n  - Car Loan: 680\n  - Business Loan: 700"
+            },
+            {
+                "rank": 3,
+                "vector_id": 45,
+                "knowledge_id": "POLICY_0071",
+                "parent_chunk_id": "CHUNK_0019",
+                "source_chunk_ids": [
+                    "CHUNK_0019"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "2. ELIGIBILITY CRITERIA",
+                "subsection": "2.4",
+                "audience": "Customer-facing",
+                "similarity_score": 0.49649110436439514,
+                "content": "Employment stability: Minimum 2 years with current employer (salaried)"
+            }
+        ],
+        "retrieved_count": 3,
+        "retrieval_time_ms": 14.9019,
+        "retrieval_method": "Subsection-level FAISS IndexFlatIP",
+        "reranking_applied": false,
+        "automatic_action": false
+    },
+    {
+        "query": "What documents are required for business loan applications?",
+        "retrieved_policies": [
+            {
+                "rank": 1,
+                "vector_id": 46,
+                "knowledge_id": "POLICY_0072",
+                "parent_chunk_id": "CHUNK_0020",
+                "source_chunk_ids": [
+                    "CHUNK_0020"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "3. DOCUMENT CHECKLIST",
+                "subsection": "3.1",
+                "audience": "Customer-facing",
+                "similarity_score": 0.6124131679534912,
+                "content": "Common documents (all loans):\n  - KYC documents (Aadhaar + PAN)\n  - Last 6-month bank statement\n  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)\n  - Loan application form"
+            },
+            {
+                "rank": 2,
+                "vector_id": 48,
+                "knowledge_id": "POLICY_0074",
+                "parent_chunk_id": "CHUNK_0020",
+                "source_chunk_ids": [
+                    "CHUNK_0020",
+                    "CHUNK_0021"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "3. DOCUMENT CHECKLIST",
+                "subsection": "3.3",
+                "audience": "Customer-facing",
+                "similarity_score": 0.6060223579406738,
+                "content": "Additional (Business Loan):\n  - GST returns (last 2 years)\n  - Audited balance sheet\n  - Business continuity proof (min 3 years)"
+            },
+            {
+                "rank": 3,
+                "vector_id": 47,
+                "knowledge_id": "POLICY_0073",
+                "parent_chunk_id": "CHUNK_0020",
+                "source_chunk_ids": [
+                    "CHUNK_0020"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "3. DOCUMENT CHECKLIST",
+                "subsection": "3.2",
+                "audience": "Customer-facing",
+                "similarity_score": 0.5709372758865356,
+                "content": "Additional (Home Loan):\n  - Property documents, Title deed, Sale agreement\n  - NOC from builder/society\n  - Approved building plan"
+            }
+        ],
+        "retrieved_count": 3,
+        "retrieval_time_ms": 19.0392,
+        "retrieval_method": "Subsection-level FAISS IndexFlatIP",
+        "reranking_applied": false,
+        "automatic_action": false
+    },
+    {
+        "query": "What is tomorrow's weather?",
+        "retrieved_policies": [
+            {
+                "rank": 1,
+                "vector_id": 54,
+                "knowledge_id": "POLICY_0081",
+                "parent_chunk_id": "CHUNK_0023",
+                "source_chunk_ids": [
+                    "CHUNK_0023"
+                ],
+                "source": "loan_processing_policy.txt",
+                "category": "Loan",
+                "section": "5. INTEREST RATES (Indicative, subject to RBI policy)",
+                "subsection": "5.1",
+                "audience": "Customer-facing",
+                "similarity_score": 0.08969950675964355,
+                "content": "Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)"
+            },
+            {
+                "rank": 2,
+                "vector_id": 85,
+                "knowledge_id": "POLICY_0117",
+                "parent_chunk_id": "CHUNK_0032",
+                "source_chunk_ids": [
+                    "CHUNK_0032"
+                ],
+                "source": "refund_dispute_policy.txt",
+                "category": "Refund/Dispute",
+                "section": "6. CUSTOMER COMPENSATION",
+                "subsection": "6.1",
+                "audience": "Customer-facing",
+                "similarity_score": 0.07822659611701965,
+                "content": "If ATM delay > 5 days: ₹100 per day credited automatically."
+            },
+            {
+                "rank": 3,
+                "vector_id": 16,
+                "knowledge_id": "POLICY_0028",
+                "parent_chunk_id": "CHUNK_0008",
+                "source_chunk_ids": [
+                    "CHUNK_0008"
+                ],
+                "source": "fraud_handling_policy.txt",
+                "category": "Fraud/Unauthorized",
+                "section": "8. CUSTOMER COMMUNICATION STANDARDS",
+                "subsection": "8.3",
+                "audience": "Customer-facing",
+                "similarity_score": 0.07561886310577393,
+                "content": "Update customer every 7 days on investigation progress."
+            }
+        ],
+        "retrieved_count": 3,
+        "retrieval_time_ms": 10.5558,
+        "retrieval_method": "Subsection-level FAISS IndexFlatIP",
+        "reranking_applied": false,
+        "automatic_action": false
+    }
+]

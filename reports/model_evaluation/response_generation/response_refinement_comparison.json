@@ -1,0 +1,93 @@
+{
+    "query": "Someone transferred Rs. 10,000 from my bank account without my permission. What should I do?",
+    "previous_response": "Dear customer,\n\nThank you for reaching out to us regarding the unauthorized transfer of Rs. 10,000 from your account. We understand that this is a concerning situation, and we are here to help.\n\nAccording to our fraud handling policy, you should report the unauthorized transaction within 72 hours. You can do this by calling the toll-free helpline: 1800-XXX-XXXX (24x7), using the mobile banking application to report fraud, visiting the nearest branch, or writing a complaint to the nodal officer.\n\nIf you report the transaction within 3 working days, you will not be held liable for any losses. However, if you report it later, you may be held responsible for the amount up to ₹10,000. For transactions that occur beyond 7 days, you will be responsible for the full transaction amount, subject to investigation.\n\nAdditionally, we recommend that you block all payment instruments immediately, reset your net banking and mobile banking credentials, and notify the fraud risk team within 1 hour. You should also file a Suspicious Activity Report (SAR) with the Financial Intelligence Unit (FIU-IND) if the amount exceeds ₹50,000.\n\nPlease follow these steps and contact us if you have any further questions or concerns.\n\nThank you for your cooperation.\n\nBest regards,\n[Your Name]",
+    "refined_response": "Dear customer,\n\nThank you for reaching out to us regarding the unauthorized transfer of Rs. 10,000 from your account. According to our fraud handling policy, you should report this incident within 72 hours via the following methods:\n\n1. Toll-free helpline: [Use verified official banking contact] (24x7)\n2. Mobile banking application → Report Fraud\n3. Nearest branch\n4. Written complaint to the nodal officer\n\nIf you report the transaction within 3 working days, you will be eligible for zero liability. For delays of 4-7 days, your liability will be limited to Rs. 10,000. Beyond 7 days, your liability will be based on the transaction amount, subject to investigation.\n\nWe recommend you to follow the steps outlined in our fraud handling policy to ensure the best possible outcome. If you have any questions or need further assistance, please contact our support team.\n\nThank you for your cooperation.\n\nBest regards,\n[Your Name]",
+    "previous_validation": {
+        "passed": false,
+        "issues": [
+            "Placeholder telephone number detected.",
+            "Placeholder signature detected.",
+            "Possible incorrect customer SAR instruction.",
+            "No policy references cited; review required."
+        ],
+        "cited_references": [],
+        "invalid_references": []
+    },
+    "refined_validation": {
+        "passed": false,
+        "issues": [
+            "Placeholder signature detected.",
+            "No policy references cited; review required."
+        ],
+        "cited_references": [],
+        "invalid_references": []
+    },
+    "policy_results": [
+        {
+            "rank": 1,
+            "chunk_id": "CHUNK_0003",
+            "source": "fraud_handling_policy.txt",
+            "category": "Fraud/Unauthorized",
+            "section": "3. CUSTOMER REPORTING PROCESS",
+            "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+            "similarity_score": 0.5469,
+            "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.\n3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation."
+        },
+        {
+            "rank": 2,
+            "chunk_id": "CHUNK_0006",
+            "source": "fraud_handling_policy.txt",
+            "category": "Fraud/Unauthorized",
+            "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES",
+            "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+            "similarity_score": 0.4869,
+            "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n6. MANDATORY ACTIONS FOR HIGH-RISK CASES\n6.1 Block all payment instruments immediately.\n6.2 Reset net banking and mobile banking credentials.\n6.3 Notify fraud risk team within 1 hour.\n6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.\n6.5 Preserve all logs and transaction records for 7 years.\n6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud."
+        },
+        {
+            "rank": 3,
+            "chunk_id": "CHUNK_0005",
+            "source": "fraud_handling_policy.txt",
+            "category": "Fraud/Unauthorized",
+            "section": "5. RISK CLASSIFICATION",
+            "document_header": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+            "similarity_score": 0.4439,
+            "text": "FRAUD HANDLING POLICY — RETAIL BANKING\n5. RISK CLASSIFICATION\nHIGH RISK — Immediate escalation required:\n  - Transaction amount > ₹50,000\n  - Multiple fraudulent transactions\n  - Suspected SIM swap or phishing\n  - Cross-border fraudulent transactions\n  - Account takeover attempt\n\nMEDIUM RISK — Senior agent review:\n  - Transaction amount ₹10,000–₹50,000\n  - Single unauthorized recurring charge\n  - Merchant dispute\n\nLOW RISK — Standard agent handling:\n  - Transaction amount < ₹10,000\n  - Suspected duplicate charge\n  - Subscription dispute"
+        }
+    ],
+    "support_case_results": [
+        {
+            "rank": 1,
+            "case_id": "CASE_0032",
+            "source": "01_support_tickets.csv",
+            "categories": [
+                "Fraud/Unauthorized"
+            ],
+            "historical_query": "My UPI ID was used to transfer money without my consent",
+            "historical_resolutions": [
+                "UPI transaction flagged. Complaint raised with NPCI. Account temporarily restricted. Customer advised to change UPI PIN immediately."
+            ],
+            "similarity_score": 0.5925,
+            "ticket_count": 5
+        },
+        {
+            "rank": 2,
+            "case_id": "CASE_0015",
+            "source": "01_support_tickets.csv",
+            "categories": [
+                "Fraud/Unauthorized"
+            ],
+            "historical_query": "My card was charged ₹15,000 by an unknown merchant",
+            "historical_resolutions": [
+                "Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹15,000 applied. Merchant notified for chargeback."
+            ],
+            "similarity_score": 0.5846,
+            "ticket_count": 1
+        }
+    ],
+    "retrieval_time_ms": 69.71,
+    "generation_time_seconds": 3.7857,
+    "total_time_seconds": 3.8566,
+    "prompt_tokens": 1287,
+    "completion_tokens": 208,
+    "finish_reason": "stop"
+}

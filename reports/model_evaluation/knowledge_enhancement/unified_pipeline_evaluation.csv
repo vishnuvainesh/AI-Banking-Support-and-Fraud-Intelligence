@@ -1,0 +1,136 @@
+﻿session_id,query,resolved_query,response,response_type,active_sub_intent,conversation_mode,context_used,transaction_amount,currency,incident_status,knowledge_route,retrieved_chunk_ids,cited_chunk_ids,supporting_subsections,llm_used,fallback_used,fallback_reason,validation_passed,validation_errors,final_safety_checks_passed,total_response_time_seconds,automatic_action,requires_human_review,test_group,turn
+2b7b3c57-37da-45f9-b680-8442b975283b,Someone is trying to access my account,Someone is trying to access my account,"Contact verified bank support immediately to secure your account.
+
+Recommended next steps:
+1. Change your banking password using a secure device.
+2. Ask the bank to restrict suspicious account access.
+3. Review recent account activity.
+4. Report unauthorized transactions immediately.
+5. Never share OTPs, PINs or passwords.
+
+Have you received suspicious login alerts or noticed unauthorized transactions?",Direct action guidance,suspected_account_takeover,Standalone query,False,,INR,Unknown,Security Action,"['CHUNK_0002', 'CHUNK_0006', 'CHUNK_0003']",[],[],False,False,,,[],True,0.2727,False,True,Multi-turn,1.0
+2b7b3c57-37da-45f9-b680-8442b975283b,What if they take 10k?,"What should a customer do if an unauthorized transaction of ₹10,000 occurs after suspected account access?","If an unauthorized transaction of ₹10,000 occurs, immediately report it to your bank, request assistance securing your account and raise a dispute.
+
+Has the money already been deducted, or are you asking as a precaution?",Conditional security guidance,suspected_account_takeover,Hypothetical unauthorized transaction,True,10000.0,INR,Hypothetical,Contextual Policy RAG,"['CHUNK_0003', 'CHUNK_0008', 'CHUNK_0009']",[],[],False,False,,,[],True,0.0335,False,True,Multi-turn,2.0
+2b7b3c57-37da-45f9-b680-8442b975283b,That money has been taken,"An unauthorized transaction of ₹10,000 has occurred without my permission.","Since you have reported an unauthorized transaction of ₹10,000, contact your bank's official fraud support channel immediately.
+
+1. Request assistance securing your account and affected payment instruments.
+2. Raise a transaction dispute and obtain a complaint reference number.
+3. Preserve transaction alerts and other relevant evidence.
+4. Never share your OTP, PIN or password.
+
+When did the transaction occur, and was it an ATM withdrawal, card payment, UPI transfer or another transaction?",Contextual security guidance,unauthorized_transaction,Reported unauthorized transaction,True,10000.0,INR,Reported incident,Contextual Policy RAG,"['CHUNK_0002', 'CHUNK_0003', 'CHUNK_0005']",[],[],False,False,,,[],True,0.0139,False,True,Multi-turn,3.0
+2b7b3c57-37da-45f9-b680-8442b975283b,How long will it take to get that money back?,"What is the recovery and investigation timeline for an unauthorized transaction of ₹10,000?","For the unauthorized transaction of ₹10,000 you discussed, recovery depends on the investigation, reporting time and applicable policy.
+
+According to the supplied demonstration fraud policy:
+
+- Investigation completion: 30-45 working days.
+- Final Resolution: Refund or rejection notice within 45 working days.
+
+An investigation deadline is not a guaranteed refund deadline.
+
+Have you already raised a complaint with your bank?",Contextual recovery guidance,unauthorized_transaction,Transaction recovery inquiry,True,10000.0,INR,Reported incident,Contextual Policy RAG,"['CHUNK_0004', 'CHUNK_0007', 'CHUNK_0006']",['CHUNK_0004'],"[{'chunk_id': 'CHUNK_0004', 'source': 'fraud_handling_policy.txt', 'subsection': '4.4', 'content': 'Investigation completion: 30-45 working days.'}, {'chunk_id': 'CHUNK_0004', 'source': 'fraud_handling_policy.txt', 'subsection': '4.5', 'content': 'Final Resolution: Refund or rejection notice within 45 working days.'}]",False,False,,,[],True,0.0124,False,True,Multi-turn,4.0
+2b7b3c57-37da-45f9-b680-8442b975283b,How can I apply for a new ATM card?,How can I apply for a new ATM card?,"Check the card services section of your official banking application or website.
+
+Recommended next steps:
+1. Look for a debit card application option.
+2. Check available card types and applicable charges.
+3. Complete the bank's identity verification process.
+4. Contact customer support or visit a branch if online application is unavailable.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Are you applying for your first ATM card or replacing an existing card?",Direct action guidance,new_atm_card_application,Standalone query,False,,INR,Unknown,Action Knowledge,[],[],[],False,False,,,[],True,0.0399,False,True,Multi-turn,5.0
+00cb8c0f-2ba1-4d2f-930d-9ddb7560e5cd,My ATM card is stolen,My ATM card is stolen,"Immediately block or freeze the stolen card through official banking channels.
+
+Recommended next steps:
+1. Raise a complaint regarding the stolen card.
+2. Obtain a complaint reference number.
+3. Check recent transactions for unauthorized activity.
+4. Report any unauthorized transactions immediately.
+5. Request a replacement ATM card.
+
+Have you already blocked your card, and have you noticed any unauthorized transactions?",Direct action guidance,stolen_atm_card,Standalone query,False,,INR,Reported incident,Security Action,"['CHUNK_0006', 'CHUNK_0003', 'CHUNK_0008']",[],[],False,False,,,[],True,0.0384,False,True,Standalone,
+d299f1cc-d584-4cfe-8a57-9cb71620f62c,My debit card is damaged,My debit card is damaged,"Request a replacement card through official banking channels.
+
+Recommended next steps:
+1. Check the card replacement option in mobile banking.
+2. Confirm applicable replacement charges.
+3. Verify your delivery address with the bank.
+4. Contact the branch if online replacement is unavailable.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Would you like guidance on requesting a replacement card online or through your bank branch?",Direct action guidance,atm_card_replacement,Standalone query,False,,INR,Unknown,Action Knowledge,[],[],[],False,False,,,[],True,0.0258,False,True,Standalone,
+a038a581-c2fe-4235-8b71-1e6c78ffa0f8,How can I change my registered mobile number?,How can I change my registered mobile number?,"Use the bank's official profile or contact details update service, if available.
+
+Recommended next steps:
+1. Check mobile banking or net banking settings.
+2. Follow the bank's identity verification process.
+3. Visit a branch with valid identification if online updating is unavailable.
+4. Confirm that the new number is registered.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Do you still have access to your old registered mobile number?",Direct action guidance,registered_mobile_number_update,Standalone query,False,,INR,Unknown,Action Knowledge,[],[],[],False,False,,,[],True,0.0283,False,True,Standalone,
+a9db68e7-6a71-4584-ac33-e70e6f132055,What is the minimum CIBIL score for a personal loan?,What is the minimum CIBIL score for a personal loan?,"According to the supplied demonstration loan policy, the minimum CIBIL score for a personal loan is 720. Meeting this requirement does not guarantee loan approval.",Direct policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0019', 'CHUNK_0023', 'CHUNK_0025']",['CHUNK_0019'],[],False,False,,True,[],True,0.0447,False,True,Standalone,
+58a1ef81-0c62-4ae4-9453-e837a5d84056,What documents are required for KYC?,What documents are required for KYC?,"According to the supplied demonstration KYC policy, the document provisions for individual customers are:
+
+- Aadhaar (mandatory for resident Indians)
+- Passport
+- Driving Licence
+- Voter's Identity Card
+- NREGA Job Card
+- PAN Card (for financial transactions > ₹50,000)
+
+The policy also states: Full KYC: Mandatory for all other accounts. Requires OVD + photograph.
+
+These provisions include alternative identity documents and conditional requirements. They do not mean that every listed document must be submitted.
+
+These are demonstration policy requirements, not independently verified current banking regulations. Confirm the actual requirements with your bank.",Subsection policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0011', 'CHUNK_0012', 'CHUNK_0016']","['CHUNK_0011', 'CHUNK_0012']","[{'chunk_id': 'CHUNK_0011', 'source': 'kyc_policy.txt', 'subsection': '2.1', 'content': ""Officially Valid Documents (OVDs) for Individuals:\n  - Aadhaar (mandatory for resident Indians)\n  - Passport\n  - Driving Licence\n  - Voter's Identity Card\n  - NREGA Job Card\n  - PAN Card (for financial transactions > ₹50,000)""}, {'chunk_id': 'CHUNK_0012', 'source': 'kyc_policy.txt', 'subsection': '3.2', 'content': 'Full KYC: Mandatory for all other accounts. Requires OVD + photograph.'}]",False,False,,True,[],True,0.0424,False,True,Standalone,
+cde03260-f813-40e2-9780-cb98e25e3177,What documents are required for corporate KYC?,What documents are required for corporate KYC?,"According to the supplied demonstration KYC policy, the document provisions for corporate customers are:
+
+- Certificate of Incorporation
+- Memorandum and Articles of Association
+- Board Resolution
+- PAN of entity and all directors/partners
+- Proof of registered office address
+
+These are demonstration policy requirements, not independently verified current banking regulations. Confirm the actual requirements with your bank.",Subsection policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0011', 'CHUNK_0012', 'CHUNK_0016']",['CHUNK_0011'],"[{'chunk_id': 'CHUNK_0011', 'source': 'kyc_policy.txt', 'subsection': '2.2', 'content': 'Documents for Non-Individuals (Companies/Firms):\n  - Certificate of Incorporation\n  - Memorandum and Articles of Association\n  - Board Resolution\n  - PAN of entity and all directors/partners\n  - Proof of registered office address'}]",False,False,,True,[],True,0.0401,False,True,Standalone,
+c3a29b29-b288-4a43-9b8c-1375a9eeec22,How long does a fraud investigation take?,How long does a fraud investigation take?,"According to the supplied demonstration fraud policy:
+
+- Investigation completion: 30-45 working days.
+- Final Resolution: Refund or rejection notice within 45 working days.
+
+The investigation period is not a guaranteed refund deadline. The final outcome depends on the investigation.",Subsection policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0004', 'CHUNK_0008', 'CHUNK_0003']",['CHUNK_0004'],"[{'chunk_id': 'CHUNK_0004', 'source': 'fraud_handling_policy.txt', 'subsection': '4.4', 'content': 'Investigation completion: 30-45 working days.'}, {'chunk_id': 'CHUNK_0004', 'source': 'fraud_handling_policy.txt', 'subsection': '4.5', 'content': 'Final Resolution: Refund or rejection notice within 45 working days.'}]",False,False,,True,[],True,0.0398,False,True,Standalone,
+4f005f3a-1c8c-4300-afae-7bd7970b19d0,What is the refund timeline for failed UPI payments?,What is the refund timeline for failed UPI payments?,"According to the supplied demonstration refund policy:
+
+UPI failed transactions: Auto-reversal within T+1 business day
+
+If the applicable reversal period has passed, contact your bank and raise a dispute using the transaction reference number.",Subsection policy extraction,failed_upi_transaction,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0028', 'CHUNK_0027', 'CHUNK_0031']",['CHUNK_0028'],"[{'chunk_id': 'CHUNK_0028', 'source': 'refund_dispute_policy.txt', 'subsection': '2.1', 'content': 'UPI failed transactions: Auto-reversal within T+1 business day'}]",False,False,,True,[],True,0.0419,False,True,Standalone,
+5afbad56-c46b-45b6-939e-ab4554bd462a,My UPI payment failed but money was deducted,My UPI payment failed but money was deducted,"Check the transaction status in your official UPI application and report the failed payment.
+
+Recommended next steps:
+1. Save the UPI transaction reference number.
+2. Confirm whether the recipient received the payment.
+3. Avoid repeating the payment until its status is clear.
+4. Raise a dispute if the amount remains unreversed.
+5. Ask the bank about the applicable reversal timeline.
+
+Exact procedures, charges and processing times depend on your bank.
+
+Has the deducted amount been credited back to your account?",Direct action guidance,failed_upi_transaction,Standalone query,False,,INR,Reported incident,Action Knowledge,[],[],[],False,False,,,[],True,0.0284,False,True,Standalone,
+a657e03c-487b-4b11-bcbb-b3fed2402cda,When will I receive provisional credit?,When will I receive provisional credit?,"According to the supplied demonstration fraud policy:
+
+Provisional Credit: Within 10 working days for CNP fraud.
+
+Provisional credit is not the same as a final refund. Confirm whether your transaction qualifies with your bank.",Subsection policy extraction,,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0004', 'CHUNK_0007', 'CHUNK_0003']",['CHUNK_0004'],"[{'chunk_id': 'CHUNK_0004', 'source': 'fraud_handling_policy.txt', 'subsection': '4.3', 'content': 'Provisional Credit: Within 10 working days for CNP fraud.'}]",False,False,,True,[],True,0.0481,False,True,Standalone,
+3ccb3ce2-5b35-4510-adb9-58fa14c5997b,What is the weather today?,What is the weather today?,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",Clarification response,,Standalone query,False,,INR,Unknown,Clarification,[],[],[],False,False,,,[],True,0.0408,False,True,Standalone,
+17c4a5d1-571c-4571-a816-b857b4b026b0,I need another bank card,I need another bank card,"Do you want an additional card, or are you replacing a lost, damaged or expired card?",Clarification response,,Standalone query,False,,INR,Unknown,Clarification,[],[],[],False,False,,,[],True,0.0393,False,True,Standalone,
+b0d45738-53a5-4e00-a592-3bc7e41927f8,What are the interest rates for education loans?,What are the interest rates for education loans?,Could you provide more details about your banking problem?,Clarification response,,Standalone query,False,,INR,Unknown,Clarification,[],[],[],False,False,,,[],True,0.0415,False,True,Standalone,
+90b80ed2-3166-4e2d-8033-0b0fefd112e4,What are the foreclosure charges for fixed rate personal loans?,What are the foreclosure charges for fixed rate personal loans?,I could not verify a sufficiently supported answer from the available policy evidence. Please confirm the requirements with your bank.,Policy fallback,loan_foreclosure,Standalone query,False,,INR,Unknown,Policy RAG,"['CHUNK_0025', 'CHUNK_0023', 'CHUNK_0026']",[],[],True,True,Unterminated string starting at: line 2 column 13 (char 14),False,['Unterminated string starting at: line 2 column 13 (char 14)'],True,7.5151,False,True,Standalone,
+f4d2540a-0dc6-4289-93ae-e5892fca9ea2,How frequently should high-risk customers update KYC?,How frequently should high-risk customers update KYC?,"I can assist with banking services, account security, loans, KYC and transaction-related problems.
+
+Could you describe the banking service or problem you need assistance with?",Clarification response,,Standalone query,False,,INR,Unknown,Clarification,[],[],[],False,False,,,[],True,0.0565,False,True,Standalone,

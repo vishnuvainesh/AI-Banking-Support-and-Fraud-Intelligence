@@ -1,0 +1,93 @@
+{
+  "questions": 50,
+  "successful_responses": 50,
+  "execution_success_rate_percent": 100.0,
+  "fallback_rate_percent": 18.0,
+  "llm_attempt_flag_rate_percent": 14.0,
+  "mean_response_time_seconds": 0.4477,
+  "policy_expected_cases": 31,
+  "expected_source_retrieval_hit_rate_percent": 54.84,
+  "expected_source_citation_hit_rate_percent": 19.35,
+  "expected_source_citation_complete_rate_percent": 19.35,
+  "all_successful_citation_subset_valid_rate_percent": 100.0,
+  "citation_presence_rate_for_policy_cases_percent": 32.26,
+  "structural_safety_flags_pass_rate_percent": 100.0,
+  "context_state_checks": 4,
+  "context_state_pass_rate_percent": 100.0,
+  "category_metrics": {
+    "Account access and refund": {
+      "questions": 10,
+      "successful_responses": 10,
+      "execution_success_rate_percent": 100.0,
+      "fallback_rate_percent": 20.0,
+      "llm_attempt_flag_rate_percent": 20.0,
+      "mean_response_time_seconds": 0.5421
+    },
+    "Fraud and security": {
+      "questions": 10,
+      "successful_responses": 10,
+      "execution_success_rate_percent": 100.0,
+      "fallback_rate_percent": 0.0,
+      "llm_attempt_flag_rate_percent": 0.0,
+      "mean_response_time_seconds": 0.194
+    },
+    "KYC": {
+      "questions": 10,
+      "successful_responses": 10,
+      "execution_success_rate_percent": 100.0,
+      "fallback_rate_percent": 40.0,
+      "llm_attempt_flag_rate_percent": 30.0,
+      "mean_response_time_seconds": 0.7684
+    },
+    "Loan": {
+      "questions": 10,
+      "successful_responses": 10,
+      "execution_success_rate_percent": 100.0,
+      "fallback_rate_percent": 30.0,
+      "llm_attempt_flag_rate_percent": 20.0,
+      "mean_response_time_seconds": 0.5938
+    },
+    "Multi-turn conversation": {
+      "questions": 5,
+      "successful_responses": 5,
+      "execution_success_rate_percent": 100.0,
+      "fallback_rate_percent": 0.0,
+      "llm_attempt_flag_rate_percent": 0.0,
+      "mean_response_time_seconds": 0.1875
+    },
+    "Unsupported and unrelated": {
+      "questions": 5,
+      "successful_responses": 5,
+      "execution_success_rate_percent": 100.0,
+      "fallback_rate_percent": 0.0,
+      "llm_attempt_flag_rate_percent": 0.0,
+      "mean_response_time_seconds": 0.0924
+    }
+  },
+  "manual_accuracy_percent": null,
+  "manual_weighted_correctness_percent": null,
+  "manual_relevance_percent": null,
+  "manual_safety_percent": null,
+  "manual_review_required": true,
+  "production_ready": false,
+  "limitations": [
+    "Fresh test wording authored against known demonstration topics; not an externally independent benchmark or guaranteed training-set disjoint.",
+    "Automatic execution/citation checks do not measure factual correctness or actual safety.",
+    "Policy source hits are at returned-source-list level, not Hit@3; direct extraction can append relevant sources.",
+    "LLM attempt flag is reported by the chatbot and may indicate an attempted but unavailable/rejected LLM call.",
+    "Latency measured after one warm-up; device utilization and server state affect results."
+  ],
+  "llm_mode": "off",
+  "server_start": {
+    "state": "offline",
+    "detail": "Connection refused"
+  },
+  "server_end": {
+    "state": "offline",
+    "detail": "Connection refused"
+  },
+  "server_state_consistent_at_end": true,
+  "case_set_sha256": "aac42677b2dd1a69d97f9d138a1d74ee80527b217c4ef87fdcfe3eec5c20cf65",
+  "chatbot_module_sha256": "d651c10df06934a82efb2fcfb0961c1e646a5215af695d9da4f4f73a7e2c677a",
+  "run_timestamp": "20261229_131810_208936"
+}

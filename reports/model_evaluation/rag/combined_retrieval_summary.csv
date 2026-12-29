@@ -1,0 +1,6 @@
+﻿query_id,query,top_policy_category,top_policy_section,top_policy_similarity,top_case_query,top_case_similarity,retrieval_time_ms
+1,"Someone transferred ₹10,000 from my account without permission.",Fraud/Unauthorized,3. CUSTOMER REPORTING PROCESS,0.5589,"My card was charged ₹15,000 by an unknown merchant",0.6327,99.44
+2,My video KYC verification keeps failing.,KYC,5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP),0.4408,I can't complete video KYC — the link keeps failing,0.8354,90.47
+3,My home loan application has been pending for three weeks.,Loan,6. REJECTION REASONS & CUSTOMER COMMUNICATION,0.4374,What is the status of my home loan application #TKT593152?,0.7118,87.45
+4,My UPI payment failed but the money was deducted.,Refund/Dispute,1. SCOPE,0.4316,My UPI ID was used to transfer money without my consent,0.5815,29.81
+5,I cannot log in to my net banking account.,Fraud/Unauthorized,2. DEFINITIONS,0.2812,I'm unable to login to my net banking account,0.9644,24.85

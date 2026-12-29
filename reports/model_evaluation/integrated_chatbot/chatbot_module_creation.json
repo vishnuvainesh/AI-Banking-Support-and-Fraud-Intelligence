@@ -1,0 +1,16 @@
+{
+    "module_path": "D:\\Project5_GUVI\\src\\chatbot\\banking_chatbot.py",
+    "init_path": "D:\\Project5_GUVI\\src\\chatbot\\__init__.py",
+    "preserved_functions": 17,
+    "preserved_configurations": 11,
+    "total_module_lines": 2358,
+    "module_size_kb": 56.42,
+    "syntax_verified": true,
+    "lazy_initialization": true,
+    "shared_embedding_model": true,
+    "sentiment_device": "cpu",
+    "runtime_verified": true,
+    "model_retraining_required": false,
+    "production_ready": false,
+    "fresh_model_initialization_verified": false
+}

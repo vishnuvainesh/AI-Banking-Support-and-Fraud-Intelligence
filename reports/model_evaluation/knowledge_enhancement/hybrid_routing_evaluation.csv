@@ -1,0 +1,14 @@
+﻿query,sub_intent,decision,knowledge_route,policy_categories,use_action_knowledge,use_policy_retrieval,risk_level,urgency,route_reason,routing_time_ms,automatic_action,expected_route,route_correct
+My ATM card is stolen,stolen_atm_card,Recognized,Security Action,[],True,True,High,Immediate,Immediate security assistance takes priority.,97.95,False,Security Action,True
+Someone is trying to access my account,suspected_account_takeover,Recognized,Security Action,[],True,True,High,Immediate,Immediate security assistance takes priority.,89.37,False,Security Action,True
+Someone withdrew 13000 rupees without my permission,unauthorized_transaction,Recognized,Security Action,[],True,True,High,Immediate,Immediate security assistance takes priority.,91.56,False,Security Action,True
+What is the minimum CIBIL score for a personal loan?,,Uncertain,Policy RAG,['Loan'],False,True,Not assessed,Not assessed,Customer requests banking policy information.,68.55,False,Policy RAG,True
+What documents are required for KYC?,,Uncertain,Clarification,[],False,False,Not assessed,Not assessed,Additional customer context is required.,15.87,False,Policy RAG,False
+What is the refund timeline for failed UPI payments?,failed_upi_transaction,Recognized,Policy RAG,['Refund/Dispute'],True,True,Medium,Prompt,Customer requests banking policy information.,16.14,False,Policy RAG,True
+How long does a fraud investigation take?,,Uncertain,Policy RAG,['Fraud/Unauthorized'],False,True,Not assessed,Not assessed,Customer requests banking policy information.,19.22,False,Policy RAG,True
+How to change mobile no linked to my account,registered_mobile_number_update,Recognized,Action Knowledge,[],True,False,Medium,Routine,Relevant action-oriented guidance is available.,12.27,False,Action Knowledge,True
+How can I apply for a new ATM card?,new_atm_card_application,Recognized,Action Knowledge,[],True,False,Low,Routine,Relevant action-oriented guidance is available.,12.5,False,Action Knowledge,True
+My debit card is damaged,atm_card_replacement,Recognized,Action Knowledge,[],True,False,Low,Routine,Relevant action-oriented guidance is available.,15.21,False,Action Knowledge,True
+Why was my loan application rejected?,loan_rejection,Recognized,Existing RAG,[],False,True,Not assessed,Not assessed,Recognized problem requires existing banking knowledge retrieval.,14.71,False,Existing RAG,True
+I need another bank card,,Clarification required,Clarification,[],False,False,Not assessed,Not assessed,Additional customer context is required.,19.13,False,Clarification,True
+What is the weather today?,,Uncertain,Clarification,[],False,False,Not assessed,Not assessed,Additional customer context is required.,19.27,False,Clarification,True

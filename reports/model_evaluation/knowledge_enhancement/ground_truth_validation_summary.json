@@ -1,0 +1,13 @@
+{
+    "total_questions": 40,
+    "policy_questions": 32,
+    "resolved_ground_truth": 40,
+    "unresolved_ground_truth": 0,
+    "structural_validation_passed": 40,
+    "total_expected_evidence_mappings": 34,
+    "corrections_applied": 1,
+    "exact_development_overlap": 0,
+    "retrieval_configuration_unchanged": true,
+    "human_review_completed": false,
+    "retrieval_evaluation_executed": false
+}

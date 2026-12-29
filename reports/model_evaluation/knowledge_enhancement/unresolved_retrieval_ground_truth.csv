@@ -1,0 +1,2 @@
+﻿test_id,category,query,evaluation_type,expected_ids,expected_evidence_count,evidence_patterns,resolution_details,ground_truth_resolved,human_review_status,exact_query_overlap
+RET_028,Refund/Dispute,The ATM deducted money but gave me no cash. What is the automatic credit deadline?,Single-provision,"['POLICY_0098', 'POLICY_0103']",2,['atm cash.not.dispensed'],"[{'pattern': 'atm cash.not.dispensed', 'matched_ids': ['POLICY_0098', 'POLICY_0103'], 'match_count': 2}]",False,Pending,False

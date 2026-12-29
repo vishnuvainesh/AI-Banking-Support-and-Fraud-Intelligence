@@ -1,0 +1,2 @@
+﻿test_id,query,original_expected_ids,corrected_expected_ids,correction_reason,verified_content
+RET_028,The ATM deducted money but gave me no cash. What is the automatic credit deadline?,"['POLICY_0098', 'POLICY_0103']",['POLICY_0103'],POLICY_0098 describes policy scope. POLICY_0103 directly specifies the automatic credit deadline.,ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed)

@@ -1,0 +1,5 @@
+﻿document_id,filename,category,characters,words,lines
+DOC_001,fraud_handling_policy.txt,Fraud/Unauthorized,3235,468,73
+DOC_002,kyc_policy.txt,KYC,2515,378,64
+DOC_003,loan_processing_policy.txt,Loan,2958,466,71
+DOC_004,refund_dispute_policy.txt,Refund/Dispute,1993,292,43

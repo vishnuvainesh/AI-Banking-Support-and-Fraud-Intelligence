@@ -1,0 +1,150 @@
+{
+    "version": "1.0",
+    "recommendation_type": "Policy-based action rules",
+    "action_rules": {
+        "fraud_reporting": {
+            "customer_actions": [
+                "Report the suspected unauthorized transaction immediately through verified official banking channels.",
+                "Request blocking of the affected payment instrument if it may be compromised.",
+                "Keep transaction details and relevant evidence for the investigation.",
+                "Never disclose OTP, PIN, CVV or passwords."
+            ],
+            "staff_actions": [
+                "Register the reported fraud complaint.",
+                "Review the affected transaction and account security indicators.",
+                "Process blocking requests according to policy.",
+                "Assess dispute and investigation requirements."
+            ],
+            "policy_references": [
+                "CHUNK_0003",
+                "CHUNK_0004",
+                "CHUNK_0006",
+                "CHUNK_0008"
+            ]
+        },
+        "credential_security": {
+            "customer_actions": [
+                "Do not share OTP, PIN, CVV or banking passwords.",
+                "Stop communicating with the suspicious caller or sender.",
+                "Secure banking credentials using verified official banking channels.",
+                "Report the suspected security incident immediately."
+            ],
+            "staff_actions": [
+                "Escalate suspected credential compromise.",
+                "Assess account takeover and phishing indicators.",
+                "Review account security and protective measures."
+            ],
+            "policy_references": [
+                "CHUNK_0005",
+                "CHUNK_0006",
+                "CHUNK_0008"
+            ]
+        },
+        "kyc_support": {
+            "customer_actions": [
+                "Review the applicable KYC document requirements.",
+                "Submit required documents through verified official banking channels.",
+                "Visit an authorized branch if additional verification is required."
+            ],
+            "staff_actions": [
+                "Identify the applicable KYC category.",
+                "Provide the relevant document checklist.",
+                "Review verification and compliance requirements."
+            ],
+            "policy_references": [
+                "CHUNK_0011",
+                "CHUNK_0012",
+                "CHUNK_0013",
+                "CHUNK_0016"
+            ]
+        },
+        "loan_support": {
+            "customer_actions": [
+                "Review the applicable loan eligibility criteria.",
+                "Check the required documents and processing timeline.",
+                "Contact the official loan servicing team for application-specific information."
+            ],
+            "staff_actions": [
+                "Identify the applicable loan product.",
+                "Review eligibility and documentation requirements.",
+                "Verify application-specific information through authorized systems."
+            ],
+            "policy_references": [
+                "CHUNK_0018",
+                "CHUNK_0019",
+                "CHUNK_0020",
+                "CHUNK_0021",
+                "CHUNK_0022"
+            ]
+        },
+        "loan_repayment_support": {
+            "customer_actions": [
+                "Contact the official loan servicing team to explain the repayment difficulty.",
+                "Request information about available repayment options.",
+                "Do not assume that EMI payments are suspended without formal bank approval."
+            ],
+            "staff_actions": [
+                "Review the customer's repayment difficulty.",
+                "Check applicable repayment assistance policies.",
+                "Escalate to an authorized loan servicing officer."
+            ],
+            "policy_references": [
+                "CHUNK_0026"
+            ]
+        },
+        "payment_refund_support": {
+            "customer_actions": [
+                "Check the transaction and reversal status through official banking channels.",
+                "Keep the transaction reference and payment details.",
+                "Report the unresolved payment or refund issue."
+            ],
+            "staff_actions": [
+                "Identify the payment or dispute category.",
+                "Verify transaction and reversal status.",
+                "Review the applicable refund timeline.",
+                "Escalate unresolved cases according to policy."
+            ],
+            "policy_references": [
+                "CHUNK_0027",
+                "CHUNK_0028",
+                "CHUNK_0029",
+                "CHUNK_0031",
+                "CHUNK_0032"
+            ]
+        },
+        "account_access_support": {
+            "customer_actions": [
+                "Use the official banking application or website for account access and recovery.",
+                "Contact verified customer support if the problem remains unresolved.",
+                "Do not share passwords or verification codes."
+            ],
+            "staff_actions": [
+                "Verify customer identity through approved procedures.",
+                "Investigate the reported account access issue.",
+                "Refer the customer to authorized recovery procedures."
+            ],
+            "policy_references": []
+        },
+        "general_support": {
+            "customer_actions": [
+                "Provide additional non-sensitive details about the banking issue.",
+                "Contact verified official banking support if further assistance is required."
+            ],
+            "staff_actions": [
+                "Clarify the customer's request.",
+                "Identify the applicable banking policy.",
+                "Route the request to the appropriate department."
+            ],
+            "policy_references": []
+        }
+    },
+    "customer_staff_separation": true,
+    "automatic_banking_operations": false,
+    "limitations": [
+        "Synthetic banking policy documents",
+        "General operational guidance for account access",
+        "No specific loan restructuring policy",
+        "Rule-based category selection",
+        "Recommendations require contextual review"
+    ]
+}

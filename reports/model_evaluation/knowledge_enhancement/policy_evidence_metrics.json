@@ -1,0 +1,10 @@
+{
+    "evaluated_queries": 7,
+    "hit_at_1": 1.0,
+    "hit_at_3": 1.0,
+    "mean_reciprocal_rank": 1.0,
+    "candidate_evidence_coverage": 1.0,
+    "validation_method": "Preliminary pattern matching",
+    "human_validation_completed": false,
+    "independent_evaluation": false
+}

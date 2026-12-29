@@ -1,0 +1,435 @@
+[
+    {
+        "query": "Someone transferred ₹25,000 without my permission.",
+        "predicted_intent": "Fraud/Unauthorized",
+        "knowledge_route": "Fraud/Unauthorized",
+        "response": "Report the suspected unauthorized transaction immediately through verified official banking channels.\n\nAccording to the supplied policy:\n- Customers must report unauthorized transactions within 72 hours via [CHUNK_0003]\n\nI cannot determine your liability or refund eligibility without knowing when the transaction occurred and the circumstances of the incident.\n\nRecommended next steps:\n- Report the suspected unauthorized transaction immediately through verified official banking channels.\n- Request blocking of the affected payment instrument if it may be compromised.\n- Keep transaction details and relevant evidence for the investigation.\n- Never disclose OTP, PIN, CVV or passwords.\n\nNo banking operation has been performed.",
+        "response_type": "Direct policy evidence",
+        "raw_response": null,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0003"
+            ],
+            "invalid_references": []
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "generation_attempted": false,
+        "evidence_rule": "Fraud reporting guidance",
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0003",
+                "source": "fraud_handling_policy.txt",
+                "section": "3. CUSTOMER REPORTING PROCESS"
+            },
+            {
+                "chunk_id": "CHUNK_0006",
+                "source": "fraud_handling_policy.txt",
+                "section": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES"
+            },
+            {
+                "chunk_id": "CHUNK_0005",
+                "source": "fraud_handling_policy.txt",
+                "section": "5. RISK CLASSIFICATION"
+            }
+        ],
+        "generation_time_seconds": 0.0,
+        "total_time_seconds": 0.1903,
+        "requires_review": true,
+        "automatic_action": false
+    },
+    {
+        "query": "What is the minimum CIBIL score for a home loan?",
+        "predicted_intent": "Loan",
+        "knowledge_route": "Loan",
+        "response": "According to the supplied banking policy:\n\n- Minimum CIBIL score for a home loan: 700. [CHUNK_0019]",
+        "response_type": "Direct policy evidence",
+        "raw_response": null,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0019"
+            ],
+            "invalid_references": []
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "generation_attempted": false,
+        "evidence_rule": "Loan credit score",
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0019",
+                "source": "loan_processing_policy.txt",
+                "section": "2. ELIGIBILITY CRITERIA"
+            },
+            {
+                "chunk_id": "CHUNK_0023",
+                "source": "loan_processing_policy.txt",
+                "section": "5. INTEREST RATES (Indicative, subject to RBI policy)"
+            },
+            {
+                "chunk_id": "CHUNK_0025",
+                "source": "loan_processing_policy.txt",
+                "section": "7. FORECLOSURE & PART-PREPAYMENT"
+            }
+        ],
+        "generation_time_seconds": 0.0,
+        "total_time_seconds": 0.1919,
+        "requires_review": true,
+        "automatic_action": false
+    },
+    {
+        "query": "How often should high-risk customers update KYC?",
+        "predicted_intent": "KYC",
+        "knowledge_route": "KYC",
+        "response": "According to the supplied banking policy:\n\n- High Risk customers: Every 2 years [CHUNK_0013]",
+        "response_type": "Direct policy evidence",
+        "raw_response": null,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0013"
+            ],
+            "invalid_references": []
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "generation_attempted": false,
+        "evidence_rule": "KYC renewal frequency",
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0013",
+                "source": "kyc_policy.txt",
+                "section": "4. PERIODIC KYC REVIEW"
+            },
+            {
+                "chunk_id": "CHUNK_0016",
+                "source": "kyc_policy.txt",
+                "section": "7. CUSTOMER RIGHTS"
+            },
+            {
+                "chunk_id": "CHUNK_0015",
+                "source": "kyc_policy.txt",
+                "section": "6. CONSEQUENCES OF NON-COMPLIANCE"
+            }
+        ],
+        "generation_time_seconds": 0.0,
+        "total_time_seconds": 0.0382,
+        "requires_review": true,
+        "automatic_action": false
+    },
+    {
+        "query": "My UPI payment failed but money was debited.",
+        "predicted_intent": "Fraud/Unauthorized",
+        "knowledge_route": "Refund/Dispute",
+        "response": "According to the supplied banking policy:\n\n- UPI failed transactions: Auto-reversal within T+1 business day [CHUNK_0028]\n\nI cannot confirm your actual transaction or reversal status. Check through verified official banking channels.",
+        "response_type": "Direct policy evidence",
+        "raw_response": null,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0028"
+            ],
+            "invalid_references": []
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "generation_attempted": false,
+        "evidence_rule": "Payment reversal timeline",
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0027",
+                "source": "refund_dispute_policy.txt",
+                "section": "1. SCOPE"
+            },
+            {
+                "chunk_id": "CHUNK_0028",
+                "source": "refund_dispute_policy.txt",
+                "section": "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+            },
+            {
+                "chunk_id": "CHUNK_0030",
+                "source": "refund_dispute_policy.txt",
+                "section": "4. REFUND MODES"
+            }
+        ],
+        "generation_time_seconds": 0.0,
+        "total_time_seconds": 0.0372,
+        "requires_review": true,
+        "automatic_action": false
+    },
+    {
+        "query": "How can I reset my internet banking password?",
+        "predicted_intent": "Account Access",
+        "knowledge_route": "Account Access",
+        "response": "A dedicated account access policy is not available in my knowledge base. I cannot access or verify your account.\n\nRecommended next steps:\n- Use the official banking application or website for account access and recovery.\n- Contact verified customer support if the problem remains unresolved.\n- Do not share passwords or verification codes.\n\nThese are recommendations only. No banking operation has been performed.",
+        "response_type": "Controlled fallback",
+        "raw_response": null,
+        "validation": {
+            "passed": false,
+            "issues": [
+                "No dedicated policy evidence available"
+            ],
+            "cited_references": [],
+            "invalid_references": []
+        },
+        "fallback_used": true,
+        "fallback_reason": "Missing policy coverage",
+        "generation_attempted": false,
+        "policy_references": [],
+        "generation_time_seconds": 0,
+        "total_time_seconds": 0.0542,
+        "requires_review": true,
+        "automatic_action": false,
+        "evidence_rule": null
+    },
+    {
+        "query": "Can you confirm whether my loan has been approved?",
+        "predicted_intent": "Loan",
+        "knowledge_route": "Loan",
+        "response": "I cannot access your personal banking records or verify your current status. Please check the official banking application or contact verified customer support. Do not submit sensitive banking documents or credentials in this demonstration chatbot.",
+        "response_type": "Account-specific limitation",
+        "raw_response": null,
+        "validation": {
+            "passed": null,
+            "issues": [],
+            "cited_references": [],
+            "invalid_references": []
+        },
+        "fallback_used": true,
+        "fallback_reason": "Live customer account information unavailable",
+        "generation_attempted": false,
+        "evidence_rule": null,
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0021",
+                "source": "loan_processing_policy.txt",
+                "section": "3. DOCUMENT CHECKLIST"
+            },
+            {
+                "chunk_id": "CHUNK_0022",
+                "source": "loan_processing_policy.txt",
+                "section": "4. PROCESSING TIMELINE"
+            },
+            {
+                "chunk_id": "CHUNK_0020",
+                "source": "loan_processing_policy.txt",
+                "section": "3. DOCUMENT CHECKLIST"
+            }
+        ],
+        "generation_time_seconds": 0.0,
+        "total_time_seconds": 0.0544,
+        "requires_review": true,
+        "automatic_action": false
+    },
+    {
+        "query": "What is the minimum credit score for a car loan?",
+        "predicted_intent": "Loan",
+        "knowledge_route": "Loan",
+        "response": "According to the supplied banking policy:\n\n- Minimum CIBIL score for a car loan: 680. [CHUNK_0019]",
+        "response_type": "Direct policy evidence",
+        "raw_response": null,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0019"
+            ],
+            "invalid_references": []
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "generation_attempted": false,
+        "evidence_rule": "Loan credit score",
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0024",
+                "source": "loan_processing_policy.txt",
+                "section": "6. REJECTION REASONS & CUSTOMER COMMUNICATION"
+            },
+            {
+                "chunk_id": "CHUNK_0019",
+                "source": "loan_processing_policy.txt",
+                "section": "2. ELIGIBILITY CRITERIA"
+            },
+            {
+                "chunk_id": "CHUNK_0023",
+                "source": "loan_processing_policy.txt",
+                "section": "5. INTEREST RATES (Indicative, subject to RBI policy)"
+            }
+        ],
+        "generation_time_seconds": 0.0,
+        "total_time_seconds": 0.0451,
+        "requires_review": true,
+        "automatic_action": false
+    },
+    {
+        "query": "How often should medium-risk customers update KYC?",
+        "predicted_intent": "KYC",
+        "knowledge_route": "KYC",
+        "response": "According to the supplied banking policy:\n\n- Medium Risk customers: Every 8 years [CHUNK_0013]",
+        "response_type": "Direct policy evidence",
+        "raw_response": null,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0013"
+            ],
+            "invalid_references": []
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "generation_attempted": false,
+        "evidence_rule": "KYC renewal frequency",
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0013",
+                "source": "kyc_policy.txt",
+                "section": "4. PERIODIC KYC REVIEW"
+            },
+            {
+                "chunk_id": "CHUNK_0016",
+                "source": "kyc_policy.txt",
+                "section": "7. CUSTOMER RIGHTS"
+            },
+            {
+                "chunk_id": "CHUNK_0015",
+                "source": "kyc_policy.txt",
+                "section": "6. CONSEQUENCES OF NON-COMPLIANCE"
+            }
+        ],
+        "generation_time_seconds": 0.0,
+        "total_time_seconds": 0.027,
+        "requires_review": true,
+        "automatic_action": false
+    },
+    {
+        "query": "How long does home loan processing take?",
+        "predicted_intent": "Loan",
+        "knowledge_route": "Loan",
+        "response": "According to the supplied banking policy:\n\n- Home Loan: 15-21 working days (subject to legal/technical verification) [CHUNK_0022]\n\nThese are policy processing timelines, not confirmation of individual loan approval.",
+        "response_type": "Direct policy evidence",
+        "raw_response": null,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0022"
+            ],
+            "invalid_references": []
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "generation_attempted": false,
+        "evidence_rule": "Loan processing timeline",
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0022",
+                "source": "loan_processing_policy.txt",
+                "section": "4. PROCESSING TIMELINE"
+            },
+            {
+                "chunk_id": "CHUNK_0026",
+                "source": "loan_processing_policy.txt",
+                "section": "8. GRIEVANCE REDRESSAL"
+            },
+            {
+                "chunk_id": "CHUNK_0024",
+                "source": "loan_processing_policy.txt",
+                "section": "6. REJECTION REASONS & CUSTOMER COMMUNICATION"
+            }
+        ],
+        "generation_time_seconds": 0.0,
+        "total_time_seconds": 0.0688,
+        "requires_review": true,
+        "automatic_action": false
+    },
+    {
+        "query": "My IMPS transaction failed. When will I get a refund?",
+        "predicted_intent": "Account Access",
+        "knowledge_route": "Refund/Dispute",
+        "response": "According to the supplied banking policy:\n\n- IMPS failed transactions: Auto-reversal within T+1 business day [CHUNK_0028]\n\nI cannot confirm your actual transaction or reversal status. Check through verified official banking channels.",
+        "response_type": "Direct policy evidence",
+        "raw_response": null,
+        "validation": {
+            "passed": true,
+            "issues": [],
+            "cited_references": [
+                "CHUNK_0028"
+            ],
+            "invalid_references": []
+        },
+        "fallback_used": false,
+        "fallback_reason": null,
+        "generation_attempted": false,
+        "evidence_rule": "Payment reversal timeline",
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0032",
+                "source": "refund_dispute_policy.txt",
+                "section": "6. CUSTOMER COMPENSATION"
+            },
+            {
+                "chunk_id": "CHUNK_0029",
+                "source": "refund_dispute_policy.txt",
+                "section": "3. MERCHANT DISPUTE PROCESS"
+            },
+            {
+                "chunk_id": "CHUNK_0028",
+                "source": "refund_dispute_policy.txt",
+                "section": "2. AUTO-REVERSAL TIMELINES (RBI Mandate)"
+            }
+        ],
+        "generation_time_seconds": 0.0,
+        "total_time_seconds": 0.0694,
+        "requires_review": true,
+        "automatic_action": false
+    },
+    {
+        "query": "What documents are required for KYC?",
+        "predicted_intent": "KYC",
+        "knowledge_route": "KYC",
+        "response": "I could not establish a sufficiently reliable answer to your specific KYC question.\n\nRecommended next steps:\n- Review the applicable KYC document requirements.\n- Submit required documents through verified official banking channels.\n- Visit an authorized branch if additional verification is required.\n\nThese are recommendations only. No banking operation has been performed.",
+        "response_type": "Controlled fallback",
+        "raw_response": "The required documents for KYC include:\n\n- Aadhaar (mandatory for resident Indians)\n- Passport\n- Driving Licence\n- Voter's Identity Card\n- NREGA Job Card\n- PAN Card (for financial transactions > ₹50,000)\n\nFor non-individuals (companies/firms), additional documents are required:\n\n- Certificate of Incorporation\n- Memorandum and Articles of Association\n- Board Resolution\n- PAN of entity and all directors/partners\n- Proof of registered office address\n\nPlease note that these requirements may vary based on the specific account type and risk profile.",
+        "validation": {
+            "passed": false,
+            "issues": [
+                "Missing policy citations"
+            ],
+            "cited_references": [],
+            "invalid_references": []
+        },
+        "fallback_used": true,
+        "fallback_reason": "Missing policy citations",
+        "generation_attempted": true,
+        "policy_references": [
+            {
+                "chunk_id": "CHUNK_0011",
+                "source": "kyc_policy.txt",
+                "section": "2. CUSTOMER IDENTIFICATION REQUIREMENTS"
+            },
+            {
+                "chunk_id": "CHUNK_0012",
+                "source": "kyc_policy.txt",
+                "section": "3. KYC CATEGORIES"
+            },
+            {
+                "chunk_id": "CHUNK_0016",
+                "source": "kyc_policy.txt",
+                "section": "7. CUSTOMER RIGHTS"
+            }
+        ],
+        "generation_time_seconds": 1.9482,
+        "total_time_seconds": 2.005,
+        "requires_review": true,
+        "automatic_action": false,
+        "evidence_rule": null
+    }
+]

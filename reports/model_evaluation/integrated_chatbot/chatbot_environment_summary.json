@@ -1,0 +1,34 @@
+{
+    "project_directory": "D:\\Project5_GUVI",
+    "python_version": "3.13.15",
+    "python_executable": "c:\\Users\\Vishnupriyan\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "operating_system": "Windows",
+    "pytorch_version": "2.15.0+cu134",
+    "total_ram_gb": 7.6776,
+    "available_ram_gb": 0.5499,
+    "ram_utilization_percent": 92.8,
+    "cuda_available": true,
+    "gpu_information": {
+        "gpu_name": "NVIDIA GeForce RTX 2050",
+        "cuda_version": "13.4",
+        "total_vram_gb": 3.9996,
+        "available_vram_gb": 3.2307
+    },
+    "available_disk_gb": 119.9733,
+    "required_resources": 31,
+    "available_resources": 31,
+    "missing_resources": 0,
+    "library_verification": {
+        "numpy": true,
+        "pandas": true,
+        "sklearn": true,
+        "joblib": true,
+        "torch": true,
+        "transformers": true,
+        "sentence_transformers": true,
+        "faiss": true,
+        "requests": true,
+        "psutil": true
+    },
+    "models_loaded": false
+}

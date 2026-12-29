@@ -1,0 +1,42 @@
+{
+    "version": "1.0",
+    "response_strategy": "Hybrid evidence-grounded RAG",
+    "evidence_rules": [
+        {
+            "name": "Loan credit score",
+            "route": "Loan",
+            "query_pattern": "\\b(?:cibil|credit score)\\b",
+            "section_pattern": "eligibility criteria",
+            "type": "loan_credit_score"
+        },
+        {
+            "name": "KYC renewal frequency",
+            "route": "KYC",
+            "query_pattern": "\\b(?:how often|frequency|periodic|renew|renewal|update|review)\\b",
+            "section_pattern": "periodic kyc review",
+            "type": "kyc_frequency"
+        },
+        {
+            "name": "Payment reversal timeline",
+            "route": "Refund/Dispute",
+            "query_pattern": "\\b(?:failed|failure|reversal|refund|debited|dispense|dispensed)\\b",
+            "section_pattern": "auto-reversal timelines",
+            "type": "payment_reversal"
+        },
+        {
+            "name": "Loan processing timeline",
+            "route": "Loan",
+            "query_pattern": "\\b(?:how long|processing time|timeline|how many days)\\b",
+            "section_pattern": "processing timeline",
+            "type": "loan_timeline"
+        }
+    ],
+    "direct_policy_extraction": true,
+    "llm_generation_available": true,
+    "account_specific_status_handling": true,
+    "fraud_assumption_prevention": true,
+    "safe_fallback_enabled": true,
+    "policy_values_hardcoded": false,
+    "automatic_banking_actions": false,
+    "production_ready": false
+}

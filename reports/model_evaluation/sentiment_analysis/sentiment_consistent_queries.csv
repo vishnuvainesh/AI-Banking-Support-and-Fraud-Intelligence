@@ -1,0 +1,32 @@
+clean_query,Angry,Anxious,Confused,Frustrated,Neutral,Urgent,total_labels,unique_labels,majority_count,consensus_ratio,majority_sentiment
+"i found a duplicate charge of ₹1,500 on my statement",0,0,0,0,1,0,1,1,1,1.0,Neutral
+"i found a duplicate charge of ₹2,000 on my statement",0,0,0,0,0,1,1,1,1,1.0,Urgent
+"i found a duplicate charge of ₹25,000 on my statement",0,0,0,1,0,0,1,1,1,1.0,Frustrated
+"i found a duplicate charge of ₹7,500 on my statement",0,0,0,0,0,1,1,1,1,1.0,Urgent
+i found a duplicate charge of ₹999 on my statement,0,1,0,0,0,0,1,1,1,1.0,Anxious
+"i got a message that ₹1,500 was debited but i didn't shop",1,0,0,0,0,0,1,1,1,1.0,Angry
+"i got a message that ₹15,000 was debited but i didn't shop",0,0,0,0,1,0,1,1,1,1.0,Neutral
+"i got a message that ₹25,000 was debited but i didn't shop",0,0,1,0,0,0,1,1,1,1.0,Confused
+"i got a message that ₹3,500 was debited but i didn't shop",0,0,1,0,0,0,1,1,1,1.0,Confused
+"i got a message that ₹7,500 was debited but i didn't shop",0,0,0,0,0,1,1,1,1,1.0,Urgent
+"i never signed up for this subscription but ₹25,000 is charged monthly",0,0,0,1,0,0,1,1,1,1.0,Frustrated
+"i never signed up for this subscription but ₹5,000 is charged monthly",0,0,0,0,0,1,1,1,1,1.0,Urgent
+i never signed up for this subscription but ₹500 is charged monthly,1,0,0,0,0,0,1,1,1,1.0,Angry
+"i see a transaction of ₹25,000 i didn't make on 24-dec-2023",0,0,0,0,1,0,1,1,1,1.0,Neutral
+"i see a transaction of ₹25,000 i didn't make on 24-jan-2023",0,0,0,1,0,0,1,1,1,1.0,Frustrated
+i see a transaction of ₹500 i didn't make on 16-sep-2023,0,0,0,0,1,0,1,1,1,1.0,Neutral
+i see a transaction of ₹999 i didn't make on 16-may-2023,0,0,1,0,0,0,1,1,1,1.0,Confused
+i see a transaction of ₹999 i didn't make on 25-apr-2023,0,0,0,0,0,1,1,1,1,1.0,Urgent
+"my card was charged ₹15,000 by an unknown merchant",1,0,0,0,0,0,1,1,1,1.0,Angry
+"my card was charged ₹25,000 by an unknown merchant",0,1,0,0,0,0,1,1,1,1.0,Anxious
+my card was charged ₹999 by an unknown merchant,0,0,0,1,0,0,1,1,1,1.0,Frustrated
+"there's an atm withdrawal of ₹15,000 from hyderabad but i'm in chandigarh",0,0,0,0,1,0,1,1,1,1.0,Neutral
+"there's an atm withdrawal of ₹2,000 from hyderabad but i'm in jaipur",0,0,0,0,0,1,1,1,1,1.0,Urgent
+"there's an atm withdrawal of ₹5,000 from bangalore but i'm in ahmedabad",0,0,1,0,0,0,1,1,1,1.0,Confused
+there's an atm withdrawal of ₹500 from hyderabad but i'm in ahmedabad,1,0,0,0,0,0,1,1,1,1.0,Angry
+"there's an atm withdrawal of ₹7,500 from hyderabad but i'm in chandigarh",0,0,0,0,1,0,1,1,1,1.0,Neutral
+what is the status of my home loan application #tkt128276?,0,0,0,0,1,0,1,1,1,1.0,Neutral
+what is the status of my home loan application #tkt497519?,0,1,0,0,0,0,1,1,1,1.0,Anxious
+what is the status of my home loan application #tkt593152?,0,0,0,0,0,1,1,1,1,1.0,Urgent
+what is the status of my home loan application #tkt904150?,0,1,0,0,0,0,1,1,1,1.0,Anxious
+what is the status of my home loan application #tkt979995?,0,0,1,0,0,0,1,1,1,1.0,Confused

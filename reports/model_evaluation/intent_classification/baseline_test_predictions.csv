@@ -1,0 +1,15 @@
+﻿query_text,refined_template,category,predicted_category,correct_prediction
+I see a transaction of ₹999 I didn't make on 25-Apr-2023,i see a transaction of AMOUNT i didn't make on date,Fraud/Unauthorized,Fraud/Unauthorized,True
+I see a transaction of ₹500 I didn't make on 16-Sep-2023,i see a transaction of AMOUNT i didn't make on date,Fraud/Unauthorized,Fraud/Unauthorized,True
+"I see a transaction of ₹25,000 I didn't make on 24-Dec-2023",i see a transaction of AMOUNT i didn't make on date,Fraud/Unauthorized,Fraud/Unauthorized,True
+I see a transaction of ₹999 I didn't make on 16-May-2023,i see a transaction of AMOUNT i didn't make on date,Fraud/Unauthorized,Fraud/Unauthorized,True
+"I see a transaction of ₹25,000 I didn't make on 24-Jan-2023",i see a transaction of AMOUNT i didn't make on date,Fraud/Unauthorized,Fraud/Unauthorized,True
+I received an OTP but never requested it,i received an otp but never requested it,Fraud/Unauthorized,Loan,False
+My UPI ID was used to transfer money without my consent,my upi id was used to transfer money without my consent,Fraud/Unauthorized,Account Access,False
+What is the status of my home loan application #TKT497519?,what is the status of my home loan application #tkt497519?,Loan,Loan,True
+What is the status of my home loan application #TKT593152?,what is the status of my home loan application #tkt593152?,Loan,Loan,True
+Why was my loan application rejected?,why was my loan application rejected?,Loan,Loan,True
+My account is frozen because of KYC but I submitted documents,my account is frozen because of kyc but i submitted documents,KYC,KYC,True
+I can't link my Aadhaar due to name mismatch,i can't link my aadhaar due to name mismatch,KYC,KYC,True
+My fixed deposit matured but amount not credited,my fixed deposit matured but amount not credited,Account Access,Account Access,True
+I want to add my wife as a joint account holder,i want to add my wife as a joint account holder,Account Access,KYC,False
